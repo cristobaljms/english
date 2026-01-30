@@ -1,5 +1,6 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import Link from 'next/link';
 
 interface Section {
   id: string;
@@ -166,6 +167,14 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white text-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="mb-6">
+          <Link 
+            href="/advanced" 
+            className="text-blue-600 hover:text-blue-800 hover:underline text-sm"
+          >
+            Ver guía C1-C2 →
+          </Link>
+        </div>
         <div className="flex flex-col lg:flex-row gap-8">
           {/* Índice lateral */}
           <aside className="lg:w-64 lg:sticky lg:top-8 lg:h-screen lg:overflow-y-auto">
