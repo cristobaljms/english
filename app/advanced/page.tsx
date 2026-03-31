@@ -154,13 +154,13 @@ export default function AdvancedGuide() {
   const fileContent = readFileSync(filePath, 'utf-8');
   const { sections, html } = parseMarkdown(fileContent);
 
-  // Filtrar solo las secciones principales (PARTE I, PARTE II, etc.)
   const mainSections = sections.filter(s => 
     s.level === 1 && (
       s.title.startsWith('PARTE ') || 
       s.title.startsWith('ÍNDICE') ||
       s.title.startsWith('RESUMEN FINAL') ||
-      s.title.startsWith('Guía Completa')
+      s.title.startsWith('Guía Completa') ||
+      s.title.startsWith('APÉNDICE')
     )
   );
 
