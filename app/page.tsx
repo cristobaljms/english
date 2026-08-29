@@ -16,6 +16,13 @@ export default function Home() {
           >
             Ver guía C1-C2 →
           </Link>
+          <span className="mx-2 text-gray-300">|</span>
+          <Link
+            href="/software-engineering"
+            className="text-blue-600 hover:text-blue-800 hover:underline text-sm"
+          >
+            Inglés para ingeniería de software →
+          </Link>
         </div>
         <div className="flex flex-col lg:flex-row gap-8">
           <aside className="lg:w-64 lg:sticky lg:top-8 lg:h-screen lg:overflow-y-auto">
