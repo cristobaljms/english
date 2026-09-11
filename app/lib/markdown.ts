@@ -7,6 +7,14 @@ export interface Section {
   level: number;
 }
 
+export interface GuideChapter {
+  id: string;
+  title: string;
+  preview: string;
+  html: string;
+  sections: Section[];
+}
+
 export function readGuideContent(directory: string): string {
   const guideDirectory = join(process.cwd(), 'content', directory);
   return readdirSync(guideDirectory)
@@ -14,6 +22,13 @@ export function readGuideContent(directory: string): string {
     .sort()
     .map((fileName) => readFileSync(join(guideDirectory, fileName), 'utf-8'))
     .join('\n');
+}
+
+function getGuideFiles(directory: string): string[] {
+  const guideDirectory = join(process.cwd(), 'content', directory);
+  return readdirSync(guideDirectory)
+    .filter((fileName) => fileName.endsWith('.md'))
+    .sort();
 }
 
 function generateId(text: string): string {
@@ -30,6 +45,37 @@ function processInlineMarkdown(text: string): string {
     .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
     .replace(/`(.*?)`/g, '<code>$1</code>')
     .replace(/\*(.*?)\*/g, '<em>$1</em>');
+}
+
+function stripMarkdown(text: string): string {
+  return text
+    .replace(/^#+\s+/gm, '')
+    .replace(/\*\*(.*?)\*\*/g, '$1')
+    .replace(/`(.*?)`/g, '$1')
+    .replace(/\*(.*?)\*/g, '$1')
+    .replace(/^[-*]\s+/gm, '')
+    .replace(/^\d+\.\s+/gm, '')
+    .replace(/\[(.*?)\]\((.*?)\)/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function getChapterPreview(content: string, fallbackTitle: string): string {
+  const previewLine = content
+    .split('\n')
+    .map((line) => line.trim())
+    .find((line) => line && !line.startsWith('#') && line !== '---' && !line.startsWith('|'));
+
+  if (!previewLine) {
+    return `Resumen rapido de ${fallbackTitle.toLowerCase()}.`;
+  }
+
+  const preview = stripMarkdown(previewLine);
+  if (preview.length <= 140) {
+    return preview;
+  }
+
+  return `${preview.slice(0, 137).trimEnd()}...`;
 }
 
 export function parseMarkdown(content: string) {
@@ -145,6 +191,34 @@ export function parseMarkdown(content: string) {
   closeList();
 
   return { sections, html: processedLines.join('\n') };
+}
+
+export function readGuideChapters(directory: string): GuideChapter[] {
+  const guideDirectory = join(process.cwd(), 'content', directory);
+
+  return getGuideFiles(directory).map((fileName) => {
+    const content = readFileSync(join(guideDirectory, fileName), 'utf-8');
+    const { sections, html } = parseMarkdown(content);
+    const chapterTitle = sections.find((section) => section.level === 1)?.title ?? fileName;
+
+    return {
+      id: sections.find((section) => section.level === 1)?.id ?? generateId(fileName),
+      title: chapterTitle,
+      preview: getChapterPreview(content, chapterTitle),
+      html,
+      sections,
+    };
+  });
+}
+
+export function buildGuide(directory: string) {
+  const chapters = readGuideChapters(directory);
+
+  return {
+    chapters,
+    sections: chapters.flatMap((chapter) => chapter.sections),
+    html: chapters.map((chapter) => chapter.html).join('\n'),
+  };
 }
 
 export function getMainSections(sections: Section[], includeAppendix = false): Section[] {
