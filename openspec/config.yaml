@@ -1,0 +1,27 @@
+schema: spec-driven
+
+context: |
+  Product:
+  - Plataforma de práctica de inglés B2-C2 para profesionales de software.
+  - Los ejercicios se organizan por nivel CEFR y tópico profesional.
+  - La aplicación debe sentirse profesional, directa y técnica.
+  - No debe diseñarse como una aplicación infantil.
+
+  Product principles:
+  - La práctica contextual tiene prioridad sobre la memorización.
+  - Cada respuesta incorrecta debe producir feedback útil.
+  - El contenido debe ser fácil de extender y validar.
+  - Las reglas de negocio deben permanecer independientes de la interfaz.
+  - La arquitectura debe permitir una futura aplicación móvil.
+
+  Current scope:
+  - Aplicación web responsive.
+  - Sin autenticación.
+  - Sin progreso persistente.
+  - Puntuación calculada al finalizar cada sesión.
+  - Contenido enfocado en profesionales de software.
+
+  Non-goals:
+  - No implementar vidas, corazones, monedas o tienda.
+  - No implementar rankings o ligas.
+  - No implementar backend en el MVP.

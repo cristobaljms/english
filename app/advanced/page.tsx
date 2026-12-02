@@ -1,20 +1,5 @@
-import { GuidePage } from '../components/guide-page';
-import { guideConfigs } from '../lib/guides';
-import { buildGuide, getMainSections } from '../lib/markdown';
+import { redirect } from 'next/navigation';
 
 export default function AdvancedGuide() {
-  const config = guideConfigs.advanced;
-  const { chapters, sections, html } = buildGuide(config.directory);
-
-  return (
-    <GuidePage
-      title={config.title}
-      subtitle={config.subtitle}
-      eyebrow={config.eyebrow}
-      html={html}
-      chapters={chapters}
-      mainSections={getMainSections(sections, config.includeAppendix)}
-      navLinks={config.navLinks}
-    />
-  );
+  redirect('/reference/guides/c1-c2');
 }

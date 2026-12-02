@@ -97,7 +97,7 @@ export function parseMarkdown(content: string) {
 
   function closeTable() {
     if (inTable) {
-      processedLines.push('</table>');
+      processedLines.push('</table></div>');
       inTable = false;
       tableRowCount = 0;
     }
@@ -141,7 +141,7 @@ export function parseMarkdown(content: string) {
     } else if (trimmed.startsWith('|')) {
       closeList();
       if (!inTable) {
-        processedLines.push('<table>');
+        processedLines.push('<div class="table-scroll" role="region" aria-label="Tabla desplazable" tabindex="0"><table>');
         inTable = true;
         tableRowCount = 0;
       }

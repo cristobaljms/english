@@ -18,8 +18,9 @@ export const guideConfigs: Record<string, GuideConfig> = {
       'La guia ahora prioriza una ruta de estudio visible: primero el mapa general, despues los modulos y al final el detalle completo de cada tema.',
     eyebrow: 'B1-B2',
     navLinks: [
-      { href: '/advanced', label: 'Guia C1-C2' },
-      { href: '/software-engineering', label: 'Ingles para software engineering' },
+      { href: '/', label: 'Practicar' },
+      { href: '/reference/guides/c1-c2', label: 'Guia C1-C2' },
+      { href: '/reference/guides/software-engineering', label: 'Ingles para software engineering' },
     ],
   },
   advanced: {
@@ -30,8 +31,9 @@ export const guideConfigs: Record<string, GuideConfig> = {
     eyebrow: 'C1-C2',
     includeAppendix: true,
     navLinks: [
-      { href: '/', label: 'Guia B1-B2' },
-      { href: '/software-engineering', label: 'Ingles para software engineering' },
+      { href: '/', label: 'Practicar' },
+      { href: '/reference/guides/b1-b2', label: 'Guia B1-B2' },
+      { href: '/reference/guides/software-engineering', label: 'Ingles para software engineering' },
     ],
   },
   softwareEngineering: {
@@ -41,8 +43,9 @@ export const guideConfigs: Record<string, GuideConfig> = {
       'La informacion se presenta como un plan de estudio operativo: detecta modulos prioritarios, entra al bloque correcto y usa el articulo completo como referencia de trabajo.',
     eyebrow: 'Software Engineering',
     navLinks: [
-      { href: '/', label: 'Guia B1-B2' },
-      { href: '/advanced', label: 'Guia C1-C2' },
+      { href: '/', label: 'Practicar' },
+      { href: '/reference/guides/b1-b2', label: 'Guia B1-B2' },
+      { href: '/reference/guides/c1-c2', label: 'Guia C1-C2' },
     ],
   },
 };

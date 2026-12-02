@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Guía Completa de Inglés: De B1 a B2",
-  description: "Guía completa de gramática inglesa para pasar de nivel B1 a B2",
+  title: "Fluent Engineer | English practice for software professionals",
+  description: "Práctica contextual de inglés B2-C1 para profesionales de software",
 };
 
 export default function RootLayout({

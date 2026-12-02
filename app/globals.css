@@ -156,13 +156,18 @@ body {
   margin-bottom: 0.55rem;
 }
 
-.guide-article table {
+.guide-article .table-scroll {
   width: 100%;
-  border-collapse: collapse;
   margin: 1.5rem 0;
-  overflow: hidden;
+  overflow-x: auto;
   border-radius: 1rem;
   box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.16);
+  -webkit-overflow-scrolling: touch;
+}
+
+.guide-article table {
+  min-width: 42rem;
+  border-collapse: collapse;
 }
 
 .guide-article table th,
@@ -196,13 +201,29 @@ body {
 @media (max-width: 640px) {
   .guide-article {
     font-size: 1rem;
+    line-height: 1.75;
   }
 
   .guide-article h1 {
-    font-size: 2rem;
+    margin-top: 2.25rem;
+    font-size: 1.75rem;
   }
 
   .guide-article h2 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
+  }
+
+  .guide-article h3 {
+    font-size: 1.2rem;
+  }
+
+  .guide-article ul,
+  .guide-article ol {
+    margin-left: 1.1rem;
+  }
+
+  .guide-article table th,
+  .guide-article table td {
+    padding: 0.65rem;
   }
 }
