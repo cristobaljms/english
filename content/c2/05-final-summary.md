@@ -1,31 +1,31 @@
-# RESUMEN FINAL
+# FINAL SUMMARY
 
-¡Con esto ya tienes el kit completo para dominar los niveles C1 y C2! Hemos cubierto:
+You now have the complete toolkit to master the C1 and C2 levels! We have covered:
 
-1. **Estructuras Avanzadas** (Inversion, Cleft Sentences, Advanced Conditionals, Subjunctive, Advanced Passive)
-2. **Modales Avanzados** (Semi-modals, Modal Perfects complejos)
-3. **Reported Speech Avanzado** (Reporting verbs complejos)
-4. **Relative Clauses Avanzadas** (Reduced clauses, prepositions)
-5. **Gerunds e Infinitivos Avanzados** (Perfect, Passive)
-6. **Discourse Markers** (Hedging, Boosting, Organización del discurso)
-7. **Phrasal Verbs Avanzados** (Separables, Inseparables, Three-part)
-8. **Idioms y Expresiones** (Collocations, Fixed expressions)
-9. **Registro y Estilo** (Formal vs Informal, Academic, Business)
-10. **Errores Comunes** (Qué evitar en C1/C2)
+1. **Advanced Structures** (Inversion, Cleft Sentences, Advanced Conditionals, Subjunctive, Advanced Passive)
+2. **Advanced Modals** (Semi-modals, complex Modal Perfects)
+3. **Advanced Reported Speech** (Complex reporting verbs)
+4. **Advanced Relative Clauses** (Reduced clauses, prepositions)
+5. **Advanced Gerunds and Infinitives** (Perfect, Passive)
+6. **Discourse Markers** (Hedging, Boosting, Organizing discourse)
+7. **Advanced Phrasal Verbs** (Separable, Inseparable, Three-part)
+8. **Idioms and Expressions** (Collocations, Fixed expressions)
+9. **Register and Style** (Formal vs Informal, Academic, Business)
+10. **Common Mistakes** (What to avoid at C1/C2)
 
-**Consejos finales para C1/C2:**
+**Final tips for C1/C2:**
 
-- **Lee textos auténticos:** Periódicos, literatura, artículos académicos, blogs profesionales.
-- **Escucha variedad de acentos:** Podcasts, series, conferencias, debates.
-- **Escribe en diferentes registros:** Emails formales, informes, ensayos, mensajes informales.
-- **Practica la precisión:** En C1/C2, no es solo comunicarse, es hacerlo con precisión y naturalidad.
-- **Aprende collocations:** No solo palabras sueltas, sino cómo se combinan.
-- **Domina los phrasal verbs:** Son esenciales para sonar natural.
-- **Presta atención al registro:** Adapta tu lenguaje al contexto.
+- **Read authentic texts:** Newspapers, literature, academic articles, professional blogs.
+- **Listen to a variety of accents:** Podcasts, TV series, lectures, debates.
+- **Write in different registers:** Formal emails, reports, essays, informal messages.
+- **Practice precision:** At C1/C2, it's not just about communicating; it's about doing it precisely and naturally.
+- **Learn collocations:** Not just individual words, but how they combine.
+- **Master phrasal verbs:** They are essential for sounding natural.
+- **Pay attention to register:** Adapt your language to the context.
 
-**La diferencia entre C1 y C2:**
+**The difference between C1 and C2:**
 
-- **C1:** Puedes expresarte con fluidez y espontaneidad. Manejas temas complejos con claridad.
-- **C2:** Puedes expresarte espontáneamente, con fluidez y precisión. Diferencias sutiles de significado incluso en situaciones complejas.
+- **C1:** You can express yourself fluently and spontaneously. You handle complex topics clearly.
+- **C2:** You can express yourself spontaneously, fluently, and precisely. You can convey subtle differences in meaning, even in complex situations.
 
-¡Ahora tienes todo lo necesario para alcanzar la maestría en inglés!
+You now have everything you need to reach mastery in English!

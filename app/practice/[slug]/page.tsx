@@ -43,7 +43,7 @@ export default async function PracticePage({ params }: PracticePageProps) {
       <AppHeader />
       <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
         <Link href="/" className="text-sm font-semibold text-[var(--accent)]">
-          ← Volver al catálogo
+          ← Back to catalog
         </Link>
         <div className="mb-7 mt-6">
           <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.14em]">
@@ -57,7 +57,7 @@ export default async function PracticePage({ params }: PracticePageProps) {
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-5xl">{section.title}</h1>
           <p className="mt-4 text-lg leading-8 text-[var(--text-secondary)]">{section.description}</p>
           <p className="mt-3 text-sm text-[var(--text-muted)]">
-            {exercises.length} ejercicios · {section.estimatedMinutes} minutos
+            {exercises.length} exercises · {section.estimatedMinutes} minutes
           </p>
         </div>
         <PracticeRunner section={section} exercises={exercises} references={references} />

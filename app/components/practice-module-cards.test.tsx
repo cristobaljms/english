@@ -17,7 +17,7 @@ describe('PracticeModuleCards', () => {
       '/modules/c2',
       '/modules/software-engineering',
     ]);
-    expect(screen.getByRole('link', { name: /Software Engineering/ }).textContent).toContain('6 secciones');
-    expect(document.querySelector('a[href="/modules/b1"]')?.textContent).toContain('9 secciones');
+    expect(screen.getByRole('link', { name: /Software Engineering/ }).textContent).toContain('6 sections');
+    expect(document.querySelector('a[href="/modules/b1"]')?.textContent).toContain('9 sections');
   });
 });

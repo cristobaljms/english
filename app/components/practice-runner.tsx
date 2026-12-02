@@ -58,20 +58,20 @@ function Results({
     <section aria-labelledby="result-title" className="space-y-6">
       <div className="rounded-2xl border border-[var(--border-accent)] bg-[var(--surface)] p-6 text-center sm:p-9">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent-text)]">
-          Sesión completada
+          Session complete
         </p>
         <h2 id="result-title" className="mt-3 text-3xl font-semibold text-[var(--text-primary)]">
-          {result.percentage}% de precisión
+          {result.percentage}% accuracy
         </h2>
         <p className="mt-3 text-[var(--text-secondary)]">
-          {result.score} / {result.maximumScore} puntos · {result.correctAnswers} de {result.totalExercises}{' '}
-          respuestas correctas
+          {result.score} / {result.maximumScore} points · {result.correctAnswers} of {result.totalExercises}{' '}
+          correct answers
         </p>
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
-          <h3 className="font-semibold text-[var(--text-primary)]">Fortalezas</h3>
+          <h3 className="font-semibold text-[var(--text-primary)]">Strengths</h3>
           {strengths.length ? (
             <ul className="mt-3 space-y-2 text-sm text-[var(--text-secondary)]">
               {strengths.map((item) => (
@@ -79,11 +79,11 @@ function Results({
               ))}
             </ul>
           ) : (
-            <p className="mt-3 text-sm text-[var(--text-secondary)]">Repite la sección para consolidar los conceptos.</p>
+            <p className="mt-3 text-sm text-[var(--text-secondary)]">Repeat the section to consolidate these concepts.</p>
           )}
         </div>
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
-          <h3 className="font-semibold text-[var(--text-primary)]">Para repasar</h3>
+          <h3 className="font-semibold text-[var(--text-primary)]">To review</h3>
           {review.length ? (
             <ul className="mt-3 space-y-2 text-sm text-[var(--text-secondary)]">
               {review.map((item) => (
@@ -91,7 +91,7 @@ function Results({
               ))}
             </ul>
           ) : (
-            <p className="mt-3 text-sm text-[var(--text-secondary)]">Buen dominio de todas las competencias practicadas.</p>
+            <p className="mt-3 text-sm text-[var(--text-secondary)]">Solid command of every skill you practiced.</p>
           )}
         </div>
       </div>
@@ -102,13 +102,13 @@ function Results({
           onClick={onRepeat}
           className="rounded-xl bg-[var(--surface-contrast)] px-5 py-3 font-semibold text-[var(--text-inverse)]"
         >
-          Repetir sección
+          Repeat section
         </button>
         <Link
           href="/"
           className="rounded-xl border border-[var(--border-strong)] px-5 py-3 font-semibold text-[var(--text-primary)]"
         >
-          Volver al catálogo
+          Back to catalog
         </Link>
       </div>
     </section>
@@ -156,7 +156,7 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
   if (!session) {
     return (
       <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8">
-        <h2 className="text-2xl font-semibold text-[var(--text-primary)]">Objetivos</h2>
+        <h2 className="text-2xl font-semibold text-[var(--text-primary)]">Objectives</h2>
         <ul className="mt-4 space-y-2 text-[var(--text-secondary)]">
           {section.objectives.map((objective) => (
             <li key={objective}>✓ {objective}</li>
@@ -170,9 +170,9 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
           onClick={startSession}
           className="mt-7 rounded-xl bg-[var(--surface-contrast)] px-6 py-3 font-semibold text-[var(--text-inverse)]"
         >
-          Comenzar {exercises.length} ejercicios
+          Start {exercises.length} {exercises.length === 1 ? 'exercise' : 'exercises'}
         </button>
-        <p className="mt-3 text-sm text-[var(--text-muted)]">La sesión no se guarda al salir o recargar.</p>
+        <p className="mt-3 text-sm text-[var(--text-muted)]">Your session is not saved if you leave or reload the page.</p>
       </div>
     );
   }
@@ -190,13 +190,13 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
     <section aria-labelledby="exercise-title" className="space-y-5">
       <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-7">
         <div className="flex items-center justify-between gap-4 text-sm text-[var(--text-secondary)]">
-          <span>Ejercicio {currentIndex + 1} de {exercises.length}</span>
-          <span>{currentExercise.points} puntos</span>
+          <span>Exercise {currentIndex + 1} of {exercises.length}</span>
+          <span>{currentExercise.points} points</span>
         </div>
         <div
           className="mt-3 h-2 overflow-hidden rounded-full bg-[var(--module-badge)]"
           role="progressbar"
-          aria-label="Progreso de la sesión"
+          aria-label="Session progress"
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(progress)}
@@ -213,7 +213,7 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
 
         {currentExercise.type === 'multiple-choice' ? (
           <fieldset className="mt-6 grid gap-3" disabled={Boolean(feedback)}>
-            <legend className="sr-only">Opciones de respuesta</legend>
+            <legend className="sr-only">Answer options</legend>
             {currentExercise.options.map((option) => (
               <label
                 key={option.id}
@@ -233,7 +233,7 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
           </fieldset>
         ) : (
           <label className="mt-6 grid gap-2 text-sm font-medium text-[var(--text-secondary)]">
-            Tu respuesta
+            Your answer
             <textarea
               value={answer}
               onChange={(event) => setAnswer(event.target.value)}
@@ -251,7 +251,7 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
             disabled={!answer.trim()}
             className="mt-6 rounded-xl bg-[var(--surface-contrast)] px-5 py-3 font-semibold text-[var(--text-inverse)] disabled:cursor-not-allowed disabled:opacity-40"
           >
-            Comprobar respuesta
+            Check answer
           </button>
         ) : (
           <div
@@ -264,10 +264,10 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
             aria-live="polite"
           >
             <h3 className="font-semibold text-[var(--text-primary)]">
-              {feedback.isCorrect ? 'Respuesta correcta' : 'Revisa esta respuesta'}
+              {feedback.isCorrect ? 'Correct answer' : 'Review this answer'}
             </h3>
             <p className="mt-2 text-sm text-[var(--text-secondary)]">
-              <strong>Respuesta esperada:</strong> {feedback.expectedAnswer}
+              <strong>Expected answer:</strong> {feedback.expectedAnswer}
             </p>
             <p className="mt-2 text-sm leading-6 text-[var(--text-secondary)]">{feedback.explanation}</p>
             <div className="mt-3">
@@ -278,7 +278,7 @@ export function PracticeRunner({ section, exercises, references }: PracticeRunne
               onClick={continueSession}
               className="mt-5 rounded-xl bg-[var(--surface-contrast)] px-5 py-3 font-semibold text-[var(--text-inverse)]"
             >
-              {currentIndex === exercises.length - 1 ? 'Ver resultado' : 'Continuar'}
+              {currentIndex === exercises.length - 1 ? 'See results' : 'Continue'}
             </button>
           </div>
         )}

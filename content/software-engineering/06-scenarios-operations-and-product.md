@@ -1,27 +1,27 @@
-# PARTE VI: ESCENARIOS ADICIONALES DE INGENIERÍA
+# PART VI: ADDITIONAL ENGINEERING SCENARIOS
 
-Puntuación: 0.80
+Score: 0.80
 
-Estos ejemplos cubren situaciones que no siempre aparecen en cursos generales: incidentes, on-call, documentación, coordinación con producto y diseño, entrevistas técnicas, QA, seguridad, performance, mensajes async y comunicación con stakeholders. No sustituyen la terminología técnica ni Agile; los complementan con contextos reales.
+These examples cover situations that do not always appear in general courses: incidents, on-call, documentation, coordination with product and design, technical interviews, QA, security, performance, async messages, and communication with stakeholders. They do not replace the technical terminology or Agile sections; they complement them with real contexts.
 
-## 1. Incidentes y on-call
+## 1. Incidents and on-call
 
-### Vocabulario clave
+### Key vocabulary
 
-| Inglés | Español práctico | Ejemplo |
+| Term | Meaning | Example |
 | --- | --- | --- |
-| incident | incidente | We are investigating an incident in production. |
-| severity / SEV | severidad | This is a SEV-2 because checkout is partially affected. |
-| alert | alerta | The alert fired after error rates increased. |
-| mitigation | mitigación | The mitigation is to disable the feature flag. |
-| root cause | causa raíz | The root cause was a bad configuration value. |
-| postmortem | análisis posterior | We will write a postmortem after the incident. |
-| impact | impacto | The impact was limited to new signups. |
-| degraded | degradado | The service is degraded but still available. |
-| resolved | resuelto | The incident is resolved. |
-| follow-up action | acción de seguimiento | We created follow-up actions to improve monitoring. |
+| incident | an unplanned disruption or degradation of a service | We are investigating an incident in production. |
+| severity / SEV | how serious an incident is, on a numbered scale | This is a SEV-2 because checkout is partially affected. |
+| alert | an automatic notification that something is wrong | The alert fired after error rates increased. |
+| mitigation | an action that reduces the impact of a problem | The mitigation is to disable the feature flag. |
+| root cause | the underlying reason a problem happened | The root cause was a bad configuration value. |
+| postmortem | a written review after an incident | We will write a postmortem after the incident. |
+| impact | the effect on users or the business | The impact was limited to new signups. |
+| degraded | working, but worse than normal | The service is degraded but still available. |
+| resolved | fixed and back to normal | The incident is resolved. |
+| follow-up action | a task created to prevent the problem from happening again | We created follow-up actions to improve monitoring. |
 
-### Frases durante el incidente
+### Phrases during the incident
 
 1. We are seeing elevated error rates on the checkout endpoint.
 2. The issue started right after the latest deployment.
@@ -39,7 +39,7 @@ Estos ejemplos cubren situaciones que no siempre aparecen en cursos generales: i
 14. I will post updates every fifteen minutes.
 15. The incident is mitigated, but not fully understood yet.
 
-### Actualizaciones de estado
+### Status updates
 
 1. Update: we found that the new worker version is processing duplicate jobs.
 2. Update: rollback is complete and traffic is back to normal.
@@ -52,7 +52,7 @@ Estos ejemplos cubren situaciones que no siempre aparecen en cursos generales: i
 9. Update: we are preparing a hotfix and will deploy it to staging first.
 10. Update: the incident is resolved; postmortem will follow.
 
-### Postmortem breve
+### Short postmortem
 
 Summary:
 
@@ -66,9 +66,9 @@ Follow-up actions:
 
 We will add idempotency keys, improve alerting around provider errors, and add a regression test for duplicate submissions.
 
-## 2. Documentación técnica
+## 2. Technical documentation
 
-### Frases para escribir documentación
+### Phrases for writing documentation
 
 1. This document explains how the authentication flow works.
 2. Use this endpoint to create a new payment attempt.
@@ -86,7 +86,7 @@ We will add idempotency keys, improve alerting around provider errors, and add a
 14. The script is safe to run multiple times.
 15. The examples below use staging values.
 
-### Frases para README o onboarding
+### Phrases for a README or onboarding
 
 1. Clone the repository and install the dependencies.
 2. Copy the example environment file and update the required values.
@@ -99,13 +99,13 @@ We will add idempotency keys, improve alerting around provider errors, and add a
 9. Check the troubleshooting section if the login flow fails.
 10. Contact the platform team if you need access to staging.
 
-### Texto de documentación completo
+### Complete documentation text
 
 The export service generates CSV files asynchronously. When a user requests an export, the API creates an export record and enqueues a job. The worker fetches the required data, writes the CSV file, uploads it to storage, and updates the export status. If the job fails, it is retried up to three times. After the file is ready, the user receives an email with a download link.
 
-## 3. Tickets y acceptance criteria
+## 3. Tickets and acceptance criteria
 
-### Frases para crear tickets
+### Phrases for creating tickets
 
 1. As a user, I want to reset my password so that I can recover access to my account.
 2. Add validation for missing email and invalid password values.
@@ -131,24 +131,24 @@ The export service generates CSV files asynchronously. When a user requests an e
 9. Given an expired session, when the user calls the API, then the API returns 401.
 10. Given a user without permission, when they open the admin page, then access is denied.
 
-## 4. QA, testing y bugs
+## 4. QA, testing, and bugs
 
-### Vocabulario útil
+### Useful vocabulary
 
-| Inglés | Español práctico | Ejemplo |
+| Term | Meaning | Example |
 | --- | --- | --- |
-| test case | caso de prueba | This test case covers empty responses. |
-| test coverage | cobertura de tests | We need more test coverage around refunds. |
-| regression test | test de regresión | I added a regression test for the bug. |
-| edge case | caso límite | This edge case happens when the list is empty. |
-| happy path | flujo exitoso | The happy path is already covered. |
-| failure path | flujo de error | We should test the failure path too. |
-| steps to reproduce | pasos para reproducir | Could you share the steps to reproduce? |
-| expected behavior | comportamiento esperado | What is the expected behavior here? |
-| actual behavior | comportamiento actual | The actual behavior is a blank page. |
-| test data | datos de prueba | I need test data for a premium user. |
+| test case | a single scenario that a test checks | This test case covers empty responses. |
+| test coverage | how much of the code or behavior is tested | We need more test coverage around refunds. |
+| regression test | a test that makes sure a fixed bug does not come back | I added a regression test for the bug. |
+| edge case | an unusual or extreme input or situation | This edge case happens when the list is empty. |
+| happy path | the normal flow where everything succeeds | The happy path is already covered. |
+| failure path | the flow where something goes wrong | We should test the failure path too. |
+| steps to reproduce | the exact actions that make a bug appear | Could you share the steps to reproduce? |
+| expected behavior | what should happen | What is the expected behavior here? |
+| actual behavior | what really happens | The actual behavior is a blank page. |
+| test data | sample data used for testing | I need test data for a premium user. |
 
-### Frases de QA
+### QA phrases
 
 1. Could you share the steps to reproduce the issue?
 2. What was the expected behavior?
@@ -166,9 +166,9 @@ The export service generates CSV files asynchronously. When a user requests an e
 14. The end-to-end test verifies the full checkout flow.
 15. This failure looks unrelated to the current change.
 
-## 5. Performance y escalabilidad
+## 5. Performance and scalability
 
-### Frases de performance
+### Performance phrases
 
 1. The page takes too long to load on mobile.
 2. The API response time increased after the last deploy.
@@ -186,13 +186,13 @@ The export service generates CSV files asynchronously. When a user requests an e
 14. This optimization adds complexity without clear benefit.
 15. We need load testing before increasing the rollout percentage.
 
-### Explicación completa
+### Complete explanation
 
 The current endpoint fetches all transactions for the user and filters them in memory. This works for small accounts, but it will not scale for larger customers. We should move the filtering to the database, add an index on the created date, and return paginated results. That would reduce memory usage and improve response time.
 
-## 6. Seguridad y privacidad
+## 6. Security and privacy
 
-### Frases importantes
+### Important phrases
 
 1. We should not log sensitive data.
 2. The token should expire after a short period.
@@ -210,9 +210,9 @@ The current endpoint fetches all transactions for the user and filters them in m
 14. The webhook signature must be verified before processing the payload.
 15. We should encrypt this value at rest.
 
-## 7. Producto, diseño y stakeholders
+## 7. Product, design, and stakeholders
 
-### Coordinar con producto
+### Coordinating with product
 
 1. What problem are we trying to solve for the user?
 2. Is this requirement part of the MVP?
@@ -225,7 +225,7 @@ The current endpoint fetches all transactions for the user and filters them in m
 9. What metric are we trying to improve?
 10. Can we clarify this acceptance criterion?
 
-### Coordinar con diseño
+### Coordinating with design
 
 1. Should this action be primary or secondary?
 2. What should the loading state look like?
@@ -238,7 +238,7 @@ The current endpoint fetches all transactions for the user and filters them in m
 9. Should the modal close after a successful action?
 10. What should happen if the list is empty?
 
-### Actualizar stakeholders
+### Updating stakeholders
 
 1. The fix is in progress and should be ready today.
 2. The release is delayed because we found a blocker in staging.
@@ -251,9 +251,9 @@ The current endpoint fetches all transactions for the user and filters them in m
 9. We need one more day to complete testing.
 10. The issue is resolved and no further action is needed from users.
 
-## 8. Comunicación async
+## 8. Async communication
 
-### Pedir algo sin sonar brusco
+### Asking for something without sounding abrupt
 
 1. When you have a chance, could you review this PR?
 2. Could you take a look at this ticket today?
@@ -266,7 +266,7 @@ The current endpoint fetches all transactions for the user and filters them in m
 9. Could you confirm the rollout date?
 10. Could you help me understand the expected edge cases?
 
-### Dar contexto async
+### Giving async context
 
 1. Context: this started failing after yesterday's deployment.
 2. Context: this endpoint is used by the mobile app and the web app.
@@ -279,7 +279,7 @@ The current endpoint fetches all transactions for the user and filters them in m
 9. Context: we need this before enabling the flag for more users.
 10. Context: the old endpoint will be deprecated next quarter.
 
-### Cerrar loops
+### Closing loops
 
 1. Closing the loop: this has been fixed and deployed to staging.
 2. Closing the loop: the issue was caused by missing test data.

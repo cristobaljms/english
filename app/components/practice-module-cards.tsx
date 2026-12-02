@@ -22,12 +22,12 @@ export function PracticeModuleCards({ modules, sections }: PracticeModuleCardsPr
               className="flex flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 transition hover:border-[var(--accent)] hover:bg-[var(--accent-soft)]"
             >
               <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent-text)]">
-                {module.kind === 'cefr' ? `Nivel ${module.level}` : 'Módulo profesional'}
+                {module.kind === 'cefr' ? `Level ${module.level}` : 'Professional module'}
               </span>
               <span className="mt-3 text-2xl font-semibold text-[var(--text-primary)]">{module.title}</span>
               <span className="mt-2 text-sm leading-6 text-[var(--text-secondary)]">{module.description}</span>
               <span className="mt-auto pt-5 text-sm text-[var(--text-muted)]">
-                {count > 0 ? `${count} ${count === 1 ? 'sección' : 'secciones'}` : 'Próximamente'}
+                {count > 0 ? `${count} ${count === 1 ? 'section' : 'sections'}` : 'Coming soon'}
               </span>
             </Link>
           );

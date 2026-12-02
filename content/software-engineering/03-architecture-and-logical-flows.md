@@ -1,25 +1,25 @@
-# PARTE III: DESCRIPCIÓN DE ARQUITECTURA Y FLUJOS LÓGICOS
+# PART III: DESCRIBING ARCHITECTURE AND LOGICAL FLOWS
 
-Puntuación: 0.75
+Score: 0.75
 
-Este tema conecta con contenidos que ya existen en la guía: <a href="/#parte-ix-linking-words-connectors">Linking Words / Connectors B1-B2</a> y <a href="/advanced#parte-vi-discourse-markers-y-conectors-avanzados">Discourse Markers y Connectors Avanzados C1-C2</a>. Aquí el foco es aplicarlos a sistemas: flujos de datos, arquitectura, requests, eventos, jobs, colas, caché, despliegues y fallos.
+This topic builds on content that already exists in the guide: <a href="/reference/guides/b2/connectors">Linking Words / Connectors B1-B2</a> and <a href="/reference/guides/c1/discourse-markers-and-advanced-connectors">Discourse Markers and Advanced Connectors C1-C2</a>. Here the focus is on applying them to systems: data flows, architecture, requests, events, jobs, queues, caching, deployments, and failures.
 
-## 1. Conectores para explicar sistemas
+## 1. Connectors for explaining systems
 
-| Función | Conectores | Ejemplo técnico |
+| Function | Connectors | Technical example |
 | --- | --- | --- |
-| Secuencia | first, then, next, after that, finally | First, the client sends a request. Then, the API validates the payload. |
-| Causa | because, since, due to, as a result of | The job failed because the token expired. |
-| Resultado | therefore, so, as a result, this means that | The cache was stale, so users saw old prices. |
-| Contraste | however, although, whereas, on the other hand | The API is fast; however, the database query is slow. |
-| Condición | if, unless, as long as, provided that | If the payment fails, the order remains pending. |
-| Propósito | to, in order to, so that | We added retries so that temporary failures do not break the flow. |
-| Ejemplo | for example, such as, including | The worker handles async tasks, such as exports and notifications. |
-| Énfasis | especially, mainly, in particular | This affects mobile users in particular. |
+| Sequence | first, then, next, after that, finally | First, the client sends a request. Then, the API validates the payload. |
+| Cause | because, since, due to, as a result of | The job failed because the token expired. |
+| Result | therefore, so, as a result, this means that | The cache was stale, so users saw old prices. |
+| Contrast | however, although, whereas, on the other hand | The API is fast; however, the database query is slow. |
+| Condition | if, unless, as long as, provided that | If the payment fails, the order remains pending. |
+| Purpose | to, in order to, so that | We added retries so that temporary failures do not break the flow. |
+| Example | for example, such as, including | The worker handles async tasks, such as exports and notifications. |
+| Emphasis | especially, mainly, in particular | This affects mobile users in particular. |
 
-## 2. Verbos para arquitectura
+## 2. Verbs for architecture
 
-| Verbo | Ejemplo |
+| Verb | Example |
 | --- | --- |
 | receive | The API receives a request from the client. |
 | validate | The service validates the payload before processing it. |
@@ -37,7 +37,7 @@ Este tema conecta con contenidos que ya existen en la guía: <a href="/#parte-ix
 | aggregate | The service aggregates data from multiple sources. |
 | expose | The service exposes a REST endpoint. |
 
-## 3. Fórmulas para explicar flujos
+## 3. Formulas for explaining flows
 
 1. When X happens, Y triggers Z.
 2. The client sends X to Y.
@@ -55,21 +55,21 @@ Este tema conecta con contenidos que ya existen en la guía: <a href="/#parte-ix
 14. The feature flag controls whether X is enabled.
 15. The migration adds X without breaking Y.
 
-## 4. Ejemplos de explicación de arquitectura
+## 4. Examples of architecture explanations
 
-### Request síncrono
+### Synchronous request
 
 First, the client sends a POST request to the checkout endpoint. Then, the API validates the payload and checks whether the cart is still available. If the payload is valid, the payment service charges the customer. Finally, the order service persists the order and returns a confirmation id.
 
-### Flujo asíncrono con cola
+### Asynchronous flow with a queue
 
 When a user requests an export, the API creates an export record and enqueues a background job. The worker consumes the job from the queue, fetches the required data, generates the CSV file, and uploads it to storage. After that, the notification service sends an email with the download link.
 
-### Arquitectura basada en eventos
+### Event-driven architecture
 
 After an order is created, the order service publishes an `OrderCreated` event. The billing service subscribes to that event and creates an invoice. At the same time, the notification service sends a confirmation email. This keeps the services decoupled because the order service does not call them directly.
 
-### Caché
+### Cache
 
 The product service reads product details from the database and stores the response in cache. On the next request, the API returns the cached value instead of querying the database again. When a product is updated, the service invalidates the cache so users do not see stale data.
 
@@ -77,7 +77,7 @@ The product service reads product details from the database and stores the respo
 
 The new recommendation widget is behind a feature flag. If the flag is enabled, the frontend fetches recommendations from the new endpoint. If the flag is disabled, the page keeps using the existing layout. This allows us to roll out the feature gradually and roll it back quickly if metrics get worse.
 
-## 5. Frases para explicar problemas
+## 5. Phrases for explaining problems
 
 1. The issue happens when the user submits the form twice.
 2. The failure occurs only when the cache is empty.
@@ -95,7 +95,7 @@ The new recommendation widget is behind a feature flag. If the flag is enabled, 
 14. The request fails silently because the error is swallowed.
 15. The service crashes because the response body is empty.
 
-## 6. Frases para explicar soluciones
+## 6. Phrases for explaining solutions
 
 1. We can add validation before calling the service.
 2. We should return early if the payload is invalid.
@@ -113,16 +113,16 @@ The new recommendation widget is behind a feature flag. If the flag is enabled, 
 14. We should handle the error explicitly instead of swallowing it.
 15. We can add a regression test for this edge case.
 
-## 7. Mini presentaciones técnicas
+## 7. Mini technical presentations
 
-### Presentar una solución
+### Presenting a solution
 
 The main goal of this change is to make the checkout flow more reliable. The current implementation sends the payment request directly from the API handler. If the provider times out, the user sees an error even when the payment may still succeed later. The proposed solution is to create a payment attempt, enqueue a background job, and let the worker handle retries. This makes the flow more resilient and gives us better observability.
 
-### Explicar trade-offs
+### Explaining trade-offs
 
 This approach is simpler and faster to ship, but it couples the frontend to the provider response. The alternative is to add a backend abstraction first. That would take longer, but it would make future provider changes easier. I recommend the backend abstraction because payments are a high-risk area.
 
-### Explicar migración
+### Explaining a migration
 
 The migration adds a nullable column first, so it is safe to deploy before the application starts writing to it. After the new code is deployed, we can backfill the existing records. Once the backfill is complete, we can add the not-null constraint in a separate migration.

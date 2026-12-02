@@ -1,58 +1,58 @@
-# PARTE X: ERRORES COMUNES EN C1/C2
+# PART X: COMMON MISTAKES AT C1/C2
 
-## Errores Comunes en Estructuras Avanzadas
+## Common Mistakes with Advanced Structures
 
-### ❌ **Error 1: Inversión incorrecta**
+### ❌ **Mistake 1: Incorrect inversion**
 - ❌ Never I have seen such beauty.
 - ✅ **Never have I seen** such beauty.
 
-### ❌ **Error 2: Cleft sentences mal formadas**
+### ❌ **Mistake 2: Badly formed cleft sentences**
 - ❌ It was John called you.
 - ✅ **It was** John **who** called you.
 
-### ❌ **Error 3: Subjuntivo olvidado**
+### ❌ **Mistake 3: Forgetting the subjunctive**
 - ❌ I suggest that he is present.
 - ✅ I suggest that he **be** present.
 
-### ❌ **Error 4: Mixed conditionals incorrectos**
+### ❌ **Mistake 4: Incorrect mixed conditionals**
 - ❌ If I had studied, I will be a doctor.
 - ✅ If I **had studied**, I **would be** a doctor.
 
-### ❌ **Error 5: Passive reporting structures incorrectas**
+### ❌ **Mistake 5: Incorrect passive reporting structures**
 - ❌ It is said he is rich.
 - ✅ **It is said that** he is rich. / He **is said to be** rich.
 
-## Errores Comunes en Modales Avanzados
+## Common Mistakes with Advanced Modals
 
-### ❌ **Error 1: "Must have" vs "Should have"**
-- ❌ You must have told me. (Si quieres decir "deberías haber")
+### ❌ **Mistake 1: "Must have" vs "Should have"**
+- ❌ You must have told me. (When you mean "it was your duty to tell me")
 - ✅ You **should have** told me.
 
-### ❌ **Error 2: "Could have" mal usado**
-- ❌ I could have helped you yesterday. (Si quieres decir habilidad pasada)
-- ✅ I **was able to** help you yesterday. (Habilidad pasada real)
-- ✅ I **could have** helped you. (Tenía la capacidad pero no lo hice)
+### ❌ **Mistake 2: Misusing "Could have"**
+- ❌ I could have helped you yesterday. (When you mean an ability you actually used in the past)
+- ✅ I **was able to** help you yesterday. (A real past ability that was used)
+- ✅ I **could have** helped you. (I had the ability, but I didn't do it)
 
-### ❌ **Error 3: "Needn't have" vs "Didn't need to"**
-- ❌ I didn't need to buy milk, but I did. (Confuso)
-- ✅ I **needn't have bought** milk. (Lo compré pero no era necesario)
+### ❌ **Mistake 3: "Needn't have" vs "Didn't need to"**
+- ❌ I didn't need to buy milk, but I did. (Confusing)
+- ✅ I **needn't have bought** milk. (I bought it, but it wasn't necessary)
 
-## Errores Comunes en Phrasal Verbs
+## Common Mistakes with Phrasal Verbs
 
-### ❌ **Error 1: Separable phrasal verbs con pronombres**
+### ❌ **Mistake 1: Separable phrasal verbs with pronouns**
 - ❌ Turn on it.
 - ✅ **Turn it on**.
 
-### ❌ **Error 2: Preposiciones incorrectas en phrasal verbs**
+### ❌ **Mistake 2: Wrong prepositions in phrasal verbs**
 - ❌ I'm looking forward for the weekend.
 - ✅ I'm **looking forward to** the weekend.
 
-## Errores Comunes en Registro
+## Common Mistakes with Register
 
-### ❌ **Error 1: Mezclar formal e informal**
+### ❌ **Mistake 1: Mixing formal and informal**
 - ❌ I'm writing to inquire about your services. Hope to hear from you soon!
 - ✅ I'm writing to inquire about your services. **I look forward to** hearing from you.
 
-### ❌ **Error 2: Contracciones en textos formales**
+### ❌ **Mistake 2: Contractions in formal texts**
 - ❌ I can't attend the meeting.
 - ✅ I **cannot** attend the meeting. (Formal)

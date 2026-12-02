@@ -13,10 +13,10 @@ describe('parseMarkdown anchors', () => {
   });
 
   it('uses the override id for a matching heading title', () => {
-    const overrides = new Map([['Present Simple', 'presente-simple']]);
+    const overrides = new Map([['Present Simple', 'present-simple-anchor']]);
     const { sections, html } = parseMarkdown('## Present Simple\n', overrides);
-    expect(sections[0].id).toBe('presente-simple');
-    expect(html).toContain('id="presente-simple"');
+    expect(sections[0].id).toBe('present-simple-anchor');
+    expect(html).toContain('id="present-simple-anchor"');
   });
 });
 
@@ -47,7 +47,7 @@ describe('guide manifest', () => {
 
   it('rejects duplicate module ids', () => {
     const learningModule = guideManifest[0];
-    expect(() => validateGuideManifest([learningModule, learningModule])).toThrow(/Módulo duplicado/);
+    expect(() => validateGuideManifest([learningModule, learningModule])).toThrow(/Duplicate module/);
   });
 });
 
@@ -63,7 +63,7 @@ describe('loadGuideChapter', () => {
   });
 
   it('throws for an unregistered chapter', () => {
-    expect(() => loadGuideChapter('b1', 'no-existe')).toThrow(/no registrado/);
+    expect(() => loadGuideChapter('b1', 'no-existe')).toThrow(/Unregistered chapter/);
   });
 
   describe('with fixtures', () => {
@@ -84,34 +84,34 @@ describe('loadGuideChapter', () => {
 
     it('reports a missing source file', () => {
       expect(() => loadGuideChapter('b1', 'cap', manifestFor({ slug: 'cap', file: 'missing.md', title: 'Cap' }), root)).toThrow(
-        /ausente/,
+        /Missing chapter file/,
       );
     });
 
     it('reports a chapter without H1', () => {
-      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '## Solo subtitulo\n');
+      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '## Subtitle only\n');
       expect(() => loadGuideChapter('b1', 'cap', manifestFor({ slug: 'cap', file: 'cap.md', title: 'Cap' }), root)).toThrow(
         /H1/,
       );
     });
 
     it('reports an anchor that points to a missing heading', () => {
-      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Titulo\n\n## Real\n');
-      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { Fantasma: 'fantasma' } };
-      expect(() => loadGuideChapter('b1', 'cap', manifestFor(chapter), root)).toThrow(/inexistente/);
+      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Title\n\n## Real\n');
+      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { Ghost: 'ghost' } };
+      expect(() => loadGuideChapter('b1', 'cap', manifestFor(chapter), root)).toThrow(/missing heading/);
     });
 
     it('reports duplicate ids produced by anchor overrides', () => {
-      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Titulo\n\n## Uno\n\n## Dos\n');
-      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { Uno: 'titulo' } };
-      expect(() => loadGuideChapter('b1', 'cap', manifestFor(chapter), root)).toThrow(/duplicado/);
+      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Title\n\n## One\n\n## Two\n');
+      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { One: 'title' } };
+      expect(() => loadGuideChapter('b1', 'cap', manifestFor(chapter), root)).toThrow(/Duplicate anchor/);
     });
 
     it('applies anchor overrides to published headings', () => {
-      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Titulo\n\n## Present Simple\n');
-      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { 'Present Simple': 'presente-simple' } };
+      writeFileSync(join(root, 'content', 'fixture', 'cap.md'), '# Title\n\n## Present Simple\n');
+      const chapter = { slug: 'cap', file: 'cap.md', title: 'Cap', anchors: { 'Present Simple': 'present-simple-anchor' } };
       const loaded = loadGuideChapter('b1', 'cap', manifestFor(chapter), root);
-      expect(loaded.sections.map((section) => section.id)).toEqual(['titulo', 'presente-simple']);
+      expect(loaded.sections.map((section) => section.id)).toEqual(['title', 'present-simple-anchor']);
     });
   });
 });

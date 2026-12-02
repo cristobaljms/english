@@ -1,55 +1,55 @@
-# PARTE X: TABLAS COMPARATIVAS Y REFERENCIA RÁPIDA
+# PART X: COMPARISON TABLES AND QUICK REFERENCE
 
-## Tabla Comparativa de Tiempos Verbales
+## Verb Tense Comparison Table
 
-| Tiempo | Fórmula | Uso Principal | Palabras Clave |
+| Tense | Formula | Main Use | Keywords |
 | --- | --- | --- | --- |
-| **Present Simple** | Sujeto + Verbo (-s 3ª persona) | Hábitos, verdades | always, usually, every day |
-| **Present Continuous** | am/is/are + verb-ing | Ahora, planes futuros | now, at the moment, tomorrow |
-| **Past Simple** | Sujeto + Verbo pasado | Acción pasada específica | yesterday, last week, ago |
-| **Past Continuous** | was/were + verb-ing | Acción en progreso en el pasado | while, when, at 8 PM |
-| **Present Perfect** | have/has + participio | Experiencia, relevancia presente | already, yet, ever, for, since |
-| **Past Perfect** | had + participio | Pasado del pasado | before, by the time, when |
-| **Present Perfect Continuous** | have/has been + verb-ing | Duración hasta ahora | for, since, how long |
-| **Past Perfect Continuous** | had been + verb-ing | Duración hasta el pasado | for, since, before |
-| **Future (Will)** | will + infinitivo | Decisiones espontáneas | tomorrow, probably, I think |
-| **Future (Going to)** | am/is/are going to | Planes, evidencia | next week, look at... |
-| **Future Continuous** | will be + verb-ing | Acción en progreso futuro | at this time tomorrow |
-| **Future Perfect** | will have + participio | Acción completada antes de X | by, by the time |
-| **Future Perfect Continuous** | will have been + verb-ing | Duración hasta el futuro | by, for |
+| **Present Simple** | Subject + Verb (-s for 3rd person singular) | Habits, facts | always, usually, every day |
+| **Present Continuous** | am/is/are + verb-ing | Right now, future plans | now, at the moment, tomorrow |
+| **Past Simple** | Subject + Past verb | Specific past action | yesterday, last week, ago |
+| **Past Continuous** | was/were + verb-ing | Action in progress in the past | while, when, at 8 PM |
+| **Present Perfect** | have/has + past participle | Experience, present relevance | already, yet, ever, for, since |
+| **Past Perfect** | had + past participle | Past of the past | before, by the time, when |
+| **Present Perfect Continuous** | have/has been + verb-ing | Duration up to now | for, since, how long |
+| **Past Perfect Continuous** | had been + verb-ing | Duration up to a past moment | for, since, before |
+| **Future (Will)** | will + base verb | Spontaneous decisions | tomorrow, probably, I think |
+| **Future (Going to)** | am/is/are going to | Plans, evidence | next week, look at... |
+| **Future Continuous** | will be + verb-ing | Action in progress in the future | at this time tomorrow |
+| **Future Perfect** | will have + past participle | Action completed before X | by, by the time |
+| **Future Perfect Continuous** | will have been + verb-ing | Duration up to a future moment | by, for |
 
-## Tabla Comparativa de Modales
+## Modal Comparison Table
 
-| Modal | Uso Principal | Ejemplo |
+| Modal | Main Use | Example |
 | --- | --- | --- |
-| **Can** | Habilidad presente, permiso | I can swim. Can I go? |
-| **Could** | Habilidad pasada, cortesía | I could run fast. Could you help? |
-| **Must** | Obligación personal, deducción (90%) | I must go. He must be tired. |
-| **Have to** | Obligación externa | I have to work tomorrow. |
-| **Should** | Consejo | You should study more. |
-| **Ought to** | Consejo (más formal) | You ought to exercise. |
-| **May** | Posibilidad (50%), permiso formal | It may rain. May I come in? |
-| **Might** | Posibilidad baja (30%) | It might snow. |
-| **Will** | Futuro, promesas | I will help you. |
-| **Would** | Condicionales, cortesía | I would like coffee. |
+| **Can** | Present ability, permission | I can swim. Can I go? |
+| **Could** | Past ability, politeness | I could run fast. Could you help? |
+| **Must** | Personal obligation, deduction (90%) | I must go. He must be tired. |
+| **Have to** | External obligation | I have to work tomorrow. |
+| **Should** | Advice | You should study more. |
+| **Ought to** | Advice (more formal) | You ought to exercise. |
+| **May** | Possibility (50%), formal permission | It may rain. May I come in? |
+| **Might** | Low possibility (30%) | It might snow. |
+| **Will** | Future, promises | I will help you. |
+| **Would** | Conditionals, politeness | I would like coffee. |
 
-## Tabla Comparativa de Condicionales
+## Conditional Comparison Table
 
-| Tipo | Uso | If Clause | Main Clause |
+| Type | Use | If Clause | Main Clause |
 | --- | --- | --- | --- |
-| **Zero** | Verdades universales | Present Simple | Present Simple |
-| **1st** | Real/Futuro probable | Present Simple | Will + infinitivo |
-| **2nd** | Imaginario/Presente | Past Simple | Would + infinitivo |
-| **3rd** | Pasado/Imposible | Past Perfect | Would have + participio |
-| **Mixed 1** | Pasado → Presente | Past Perfect | Would + infinitivo |
-| **Mixed 2** | Presente → Pasado | Past Simple | Would have + participio |
+| **Zero** | Universal truths | Present Simple | Present Simple |
+| **1st** | Real/Likely future | Present Simple | Will + base verb |
+| **2nd** | Imaginary/Present | Past Simple | Would + base verb |
+| **3rd** | Past/Impossible | Past Perfect | Would have + past participle |
+| **Mixed 1** | Past → Present | Past Perfect | Would + base verb |
+| **Mixed 2** | Present → Past | Past Simple | Would have + past participle |
 
-## Referencia Rápida: Gerundio vs Infinitivo
+## Quick Reference: Gerund vs Infinitive
 
-| Verbo | Gerundio | Infinitivo |
+| Verb | Gerund | Infinitive |
 | --- | --- | --- |
 | **Enjoy** | ✅ I enjoy coding | ❌ |
 | **Want** | ❌ | ✅ I want to learn |
-| **Remember** | ✅ I remember meeting him (pasado) | ✅ Remember to call (futuro) |
-| **Stop** | ✅ I stopped smoking (dejar) | ✅ I stopped to buy (parar para) |
-| **Try** | ✅ Try using this (probar) | ✅ I tried to fix (intentar) |
+| **Remember** | ✅ I remember meeting him (past memory) | ✅ Remember to call (future task) |
+| **Stop** | ✅ I stopped smoking (quit) | ✅ I stopped to buy (paused in order to) |
+| **Try** | ✅ Try using this (experiment) | ✅ I tried to fix (attempt) |

@@ -1,33 +1,33 @@
-# PARTE V: RELATIVE CLAUSES
+# PART V: RELATIVE CLAUSES
 
-Las **Relative Clauses** (cláusulas de relativo) son el "pegamento" del nivel B2. Son las que te permiten dejar de hablar como un robot que dice frases cortas y empezar a crear oraciones complejas y fluidas.
+**Relative Clauses** are the "glue" of B2. They let you stop talking like a robot that says short sentences and start building complex, fluent sentences.
 
-Básicamente, sirven para dar información extra sobre una persona, cosa o lugar sin tener que empezar una frase nueva.
+Basically, they let you add extra information about a person, thing or place without having to start a new sentence.
 
-## 1. Pronombres Relativos (The Basics)
+## 1. Relative Pronouns (The Basics)
 
-Antes de ver las estructuras, repasemos los conectores:
+Before looking at the structures, let's review the connectors:
 
-* **Who:** Para personas.
-* **Which:** Para cosas o animales.
-* **That:** Para personas o cosas (más informal, solo en *Defining Clauses*).
-* **Whose:** Para posesión (cuyo/cuya).
-* **Where:** Para lugares.
-* **When:** Para momentos en el tiempo.
+* **Who:** For people.
+* **Which:** For things or animals.
+* **That:** For people or things (more informal, only in *Defining Clauses*).
+* **Whose:** For possession (the person or thing that something belongs to).
+* **Where:** For places.
+* **When:** For moments in time.
 
 ---
 
 ## 2. Defining Relative Clauses
 
-Estas son **esenciales**. Si quitas esta parte, la frase pierde su sentido original. No llevan comas.
+These are **essential**. If you remove this part, the sentence loses its original meaning. They don't take commas.
 
-* **Estructura:** `[Sujeto] + [Pronombre Relativo] + [Información necesaria]`
-* **Ejemplos:**
+* **Structure:** `[Subject] + [Relative Pronoun] + [Necessary information]`
+* **Examples:**
 1. The developer **who** wrote this code is a genius.
 2. This is the laptop **which** I bought last week.
 3. I'm looking for a restaurant **where** they serve vegan food.
 4. The person **whose** car is blocking the exit must move it.
 5. I remember the day **when** we first met.
 
-> **Tip B2:** En estas cláusulas, si el pronombre relativo (who/which/that) actúa como **objeto** de la frase, puedes omitirlo.
-> * *The book (that) I am reading is great.* (Puedo quitar el "that").
+> **B2 Tip:** In these clauses, if the relative pronoun (who/which/that) acts as the **object** of the clause, you can leave it out.
+> * *The book (that) I am reading is great.* (I can drop the "that").

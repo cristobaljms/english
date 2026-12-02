@@ -1,18 +1,18 @@
-# PARTE II: COMUNICACIÓN EN RITUALES DE TRABAJO / AGILE
+# PART II: COMMUNICATION IN TEAM RITUALS / AGILE
 
-Puntuación: 0.85
+Score: 0.85
 
-Este bloque aparece en reuniones, chats, tickets y pull requests. El objetivo no es hablar mucho, sino comunicar estado, riesgo, bloqueo y siguiente paso con precisión. En equipos internacionales, una frase breve y clara vale más que un párrafo perfecto.
+This block shows up in meetings, chats, tickets, and pull requests. The goal is not to talk a lot, but to communicate status, risk, blockers, and next steps precisely. In international teams, a short, clear sentence is worth more than a perfect paragraph.
 
 ## 1. Daily standup
 
-Estructura útil:
+Useful structure:
 
 1. Yesterday, I worked on X.
 2. Today, I am going to Y.
 3. I am blocked by Z / No blockers from my side.
 
-### Frases para decir qué hiciste ayer
+### Phrases to say what you did yesterday
 
 1. Yesterday, I worked on the login flow.
 2. I fixed the validation bug in the checkout form.
@@ -25,7 +25,7 @@ Estructura útil:
 9. I cleaned up the feature flag logic.
 10. I deployed the fix to staging.
 
-### Frases para decir qué harás hoy
+### Phrases to say what you will do today
 
 1. Today, I will finish the remaining tests.
 2. I am going to address the review comments.
@@ -38,7 +38,7 @@ Estructura útil:
 9. I will sync with design about the empty state.
 10. I am going to investigate why CI is flaky.
 
-### Frases para blockers
+### Phrases for blockers
 
 1. I am blocked by missing credentials for the staging environment.
 2. I need access to the production logs to continue.
@@ -51,7 +51,7 @@ Estructura útil:
 9. I need clarification on the expected behavior.
 10. No blockers from my side.
 
-### Dailies completos
+### Complete dailies
 
 Yesterday, I fixed the validation issue in the signup form and added tests for the error states. Today, I will address the review comments and deploy the change to staging. No blockers from my side.
 
@@ -61,14 +61,14 @@ Yesterday, I worked on the database migration for user preferences. Today, I wil
 
 ## 2. Pull request descriptions
 
-Buena estructura:
+A good structure:
 
 1. What changed?
 2. Why?
 3. How was it tested?
 4. Risk / rollout notes.
 
-### Plantilla
+### Template
 
 Summary:
 
@@ -86,7 +86,7 @@ Risk:
 
 Low/medium/high. The main risk is X.
 
-### Ejemplos de PR
+### PR examples
 
 1. This PR adds server-side validation for the signup payload. It prevents invalid emails from reaching the user service. I added unit tests for missing email, invalid email, and weak password cases.
 2. This PR refactors the checkout summary component without changing behavior. The goal is to separate formatting logic from rendering. I tested the existing checkout flows manually and updated the snapshot tests.
@@ -101,9 +101,9 @@ Low/medium/high. The main risk is X.
 
 ## 3. Code review feedback
 
-El feedback útil suele ser específico, accionable y respetuoso. Evita sonar absoluto cuando no estás seguro.
+Useful feedback is usually specific, actionable, and respectful. Avoid sounding absolute when you are not sure.
 
-### Pedir cambios
+### Requesting changes
 
 1. Could we rename this variable to make the intent clearer?
 2. Could you add a test for the empty response case?
@@ -116,7 +116,7 @@ El feedback útil suele ser específico, accionable y respetuoso. Evita sonar ab
 9. Could we avoid logging the full payload here?
 10. Could you check whether this change is backward compatible?
 
-### Dar sugerencias suaves
+### Giving soft suggestions
 
 1. Maybe we can simplify this by returning early.
 2. One option is to extract this into a helper.
@@ -129,7 +129,7 @@ El feedback útil suele ser específico, accionable y respetuoso. Evita sonar ab
 9. This reads a bit like business logic. Should it be in the service layer?
 10. We could make the error message more specific.
 
-### Aprobar o reconocer buen trabajo
+### Approving or recognizing good work
 
 1. Looks good to me.
 2. Nice cleanup. The flow is easier to follow now.
@@ -142,20 +142,20 @@ El feedback útil suele ser específico, accionable y respetuoso. Evita sonar ab
 9. Approved from my side.
 10. Thanks for splitting the PR; it is much easier to review now.
 
-## 4. Sprint planning y refinement
+## 4. Sprint planning and refinement
 
-| Situación | Frase útil |
+| Situation | Useful phrase |
 | --- | --- |
-| Pedir alcance | What is included in the scope of this ticket? |
-| Pedir criterio de aceptación | What are the acceptance criteria? |
-| Señalar dependencia | This depends on the API contract being finalized. |
-| Dividir tarea | We should split this into backend and frontend work. |
-| Estimar incertidumbre | The estimate is uncertain because we have not investigated the provider behavior yet. |
-| Proponer spike | We may need a spike before estimating this accurately. |
-| Aclarar edge case | What should happen if the user has no active subscription? |
-| Detectar riesgo | The risky part is the migration, not the UI change. |
-| Reducir alcance | Could we ship the basic flow first and add filters later? |
-| Confirmar salida | The output should be a CSV file with one row per transaction. |
+| Ask about scope | What is included in the scope of this ticket? |
+| Ask for acceptance criteria | What are the acceptance criteria? |
+| Point out a dependency | This depends on the API contract being finalized. |
+| Split a task | We should split this into backend and frontend work. |
+| Estimate under uncertainty | The estimate is uncertain because we have not investigated the provider behavior yet. |
+| Propose a spike | We may need a spike before estimating this accurately. |
+| Clarify an edge case | What should happen if the user has no active subscription? |
+| Flag a risk | The risky part is the migration, not the UI change. |
+| Reduce scope | Could we ship the basic flow first and add filters later? |
+| Confirm the output | The output should be a CSV file with one row per transaction. |
 
 ## 5. Retrospectives
 
@@ -170,7 +170,7 @@ El feedback útil suele ser específico, accionable y respetuoso. Evita sonar ab
 9. The PR was too large and hard to review.
 10. Next time, we should split the work earlier.
 
-## 6. Chat profesional
+## 6. Professional chat
 
 1. Quick update: the fix is ready, but CI is still running.
 2. I will be offline for 30 minutes, then I will finish the review.

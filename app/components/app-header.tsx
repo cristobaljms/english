@@ -1,7 +1,5 @@
 import Link from 'next/link';
 
-import { ThemeToggle } from './theme-toggle';
-
 export function AppHeader() {
   return (
     <header className="border-b border-[var(--border)] bg-[var(--surface)]">
@@ -9,20 +7,19 @@ export function AppHeader() {
         <Link href="/" className="text-lg font-semibold tracking-tight text-[var(--text-primary)]">
           DevLingo
         </Link>
-        <nav aria-label="Navegación principal" className="ml-auto flex flex-wrap items-center gap-2">
+        <nav aria-label="Main navigation" className="ml-auto flex flex-wrap items-center gap-2">
           <Link
             href="/"
             className="rounded-full px-3 py-1.5 text-sm font-medium text-[var(--text-secondary)] hover:bg-[var(--surface-muted)] hover:text-[var(--text-primary)]"
           >
-            Práctica
+            Practice
           </Link>
           <Link
             href="/reference/guides"
             className="rounded-full px-3 py-1.5 text-sm font-medium text-[var(--text-secondary)] hover:bg-[var(--surface-muted)] hover:text-[var(--text-primary)]"
           >
-            Guías
+            Guides
           </Link>
-          <ThemeToggle />
         </nav>
       </div>
     </header>

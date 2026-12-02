@@ -1,83 +1,83 @@
-# PARTE XI: ERRORES COMUNES
+# PART XI: COMMON MISTAKES
 
-## Errores Comunes en Tiempos Verbales
+## Common Verb Tense Mistakes
 
-### ❌ **Error 1: Present Perfect con tiempo específico**
+### ❌ **Mistake 1: Present Perfect with a specific time**
 - ❌ I have seen him yesterday.
 - ✅ I **saw** him yesterday. (Past Simple)
 
-### ❌ **Error 2: Past Simple con "for" y "since"**
-- ❌ I lived here for five years. (Si aún vives aquí)
+### ❌ **Mistake 2: Past Simple with "for" and "since"**
+- ❌ I lived here for five years. (If you still live here)
 - ✅ I **have lived** here for five years. (Present Perfect)
 
-### ❌ **Error 3: Present Continuous con stative verbs**
+### ❌ **Mistake 3: Present Continuous with stative verbs**
 - ❌ I am knowing the answer.
 - ✅ I **know** the answer. (Present Simple)
 
-### ❌ **Error 4: Confundir "will" y "going to"**
-- ❌ Look at those clouds! It will rain. (Evidencia visible)
+### ❌ **Mistake 4: Mixing up "will" and "going to"**
+- ❌ Look at those clouds! It will rain. (Visible evidence)
 - ✅ Look at those clouds! It **is going to** rain.
 
-### ❌ **Error 5: Past Perfect sin contexto**
-- ❌ I had finished my homework. (Sin otra acción pasada)
+### ❌ **Mistake 5: Past Perfect without context**
+- ❌ I had finished my homework. (No other past action)
 - ✅ I **finished** my homework. (Past Simple)
-- ✅ When she arrived, I **had finished** my homework. (Con contexto)
+- ✅ When she arrived, I **had finished** my homework. (With context)
 
-## Errores Comunes en Modales
+## Common Modal Mistakes
 
-### ❌ **Error 1: "Must" para deducción en pasado**
-- ❌ He must forgot. (Incorrecto)
+### ❌ **Mistake 1: "Must" for past deductions**
+- ❌ He must forgot. (Incorrect)
 - ✅ He **must have forgotten**. (Modal Perfect)
 
-### ❌ **Error 2: "Can" para habilidad en futuro**
-- ❌ I can help you tomorrow. (Técnicamente correcto pero menos formal)
-- ✅ I **will be able to** help you tomorrow. (Más formal y preciso)
+### ❌ **Mistake 2: "Can" for future ability**
+- ❌ I can help you tomorrow. (Technically correct, but less formal)
+- ✅ I **will be able to** help you tomorrow. (More formal and precise)
 
-### ❌ **Error 3: "Should" vs "Must"**
-- ❌ You should wear a seatbelt. (Es obligatorio, no solo consejo)
-- ✅ You **must** wear a seatbelt. (Obligación)
+### ❌ **Mistake 3: "Should" vs "Must"**
+- ❌ You should wear a seatbelt. (It is mandatory, not just advice)
+- ✅ You **must** wear a seatbelt. (Obligation)
 
-## Errores Comunes en Condicionales
+## Common Conditional Mistakes
 
-### ❌ **Error 1: "Will" en la cláusula "if"**
+### ❌ **Mistake 1: "Will" in the "if" clause**
 - ❌ If it will rain, I will stay home.
-- ✅ If it **rains**, I will stay home. (Present Simple en "if")
+- ✅ If it **rains**, I will stay home. (Present Simple in the "if" clause)
 
-### ❌ **Error 2: "Was" en Second Conditional**
+### ❌ **Mistake 2: "Was" in the Second Conditional**
 - ❌ If I was you, I would go.
-- ✅ If I **were** you, I would go. (Were para todas las personas)
+- ✅ If I **were** you, I would go. ("Were" for every person)
 
-### ❌ **Error 3: Mezclar tiempos incorrectamente**
+### ❌ **Mistake 3: Mixing tenses incorrectly**
 - ❌ If I had studied, I will pass.
-- ✅ If I **had studied**, I **would have passed**. (Third Conditional completo)
+- ✅ If I **had studied**, I **would have passed**. (Complete Third Conditional)
 
-## Errores Comunes en Relative Clauses
+## Common Relative Clause Mistakes
 
-### ❌ **Error 1: "That" en Non-Defining Clauses**
+### ❌ **Mistake 1: "That" in Non-Defining Clauses**
 - ❌ My car, that is blue, is fast.
 - ✅ My car, **which** is blue, is fast.
 
-### ❌ **Error 2: Olvidar comas en Non-Defining**
-- ❌ My brother who lives in London is a doctor. (Implica que tienes más hermanos)
-- ✅ My brother, **who** lives in London, is a doctor. (Solo tienes un hermano)
+### ❌ **Mistake 2: Forgetting the commas in Non-Defining Clauses**
+- ❌ My brother who lives in London is a doctor. (Implies you have more than one brother)
+- ✅ My brother, **who** lives in London, is a doctor. (You have only one brother)
 
-## Errores Comunes en Reported Speech
+## Common Reported Speech Mistakes
 
-### ❌ **Error 1: No cambiar tiempos verbales**
-- ❌ He said he is tired. (Si el contexto es pasado)
+### ❌ **Mistake 1: Not shifting the verb tense**
+- ❌ He said he is tired. (If the context is in the past)
 - ✅ He said he **was** tired.
 
-### ❌ **Error 2: "Say" con objeto indirecto**
+### ❌ **Mistake 2: "Say" with an indirect object**
 - ❌ He said me that...
-- ✅ He **told** me that... (Tell requiere objeto)
-- ✅ He **said** that... (Say no requiere objeto)
+- ✅ He **told** me that... ("Tell" needs an object)
+- ✅ He **said** that... ("Say" doesn't need an object)
 
-## Errores Comunes en Gerunds/Infinitives
+## Common Gerund/Infinitive Mistakes
 
-### ❌ **Error 1: Infinitivo después de preposición**
+### ❌ **Mistake 1: Infinitive after a preposition**
 - ❌ I'm interested in to learn.
-- ✅ I'm interested **in learning**. (Gerundio después de preposición)
+- ✅ I'm interested **in learning**. (Gerund after a preposition)
 
-### ❌ **Error 2: Gerundio con verbos que requieren infinitivo**
+### ❌ **Mistake 2: Gerund with verbs that need an infinitive**
 - ❌ I want learning English.
 - ✅ I want **to learn** English.

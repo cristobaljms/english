@@ -1,31 +1,31 @@
-# PARTE II: MODALES
+# PART II: MODALS
 
-## 3. Can/Could - Habilidad y Permiso
+## 3. Can/Could - Ability and Permission
 
-### **Can (Presente) - Habilidad, Permiso, Posibilidad**
+### **Can (Present) - Ability, Permission, Possibility**
 
-* **Habilidad:** I **can** speak three languages.
-* **Permiso:** **Can** I use your phone? (Informal)
-* **Posibilidad:** It **can** be dangerous to drive at night.
+* **Ability:** I **can** speak three languages.
+* **Permission:** **Can** I use your phone? (Informal)
+* **Possibility:** It **can** be dangerous to drive at night.
 
-### **Could (Pasado o Cortesía) - Habilidad Pasada, Permiso Cortés, Posibilidad**
+### **Could (Past or Politeness) - Past Ability, Polite Permission, Possibility**
 
-* **Habilidad pasada:** When I was young, I **could** run very fast.
-* **Permiso cortés:** **Could** I borrow your pen? (Más formal que "can")
-* **Posibilidad:** It **could** rain later. (Menos probable que "can")
+* **Past ability:** When I was young, I **could** run very fast.
+* **Polite permission:** **Could** I borrow your pen? (More formal than "can")
+* **Possibility:** It **could** rain later. (Less certain than "can")
 
-**Ejemplos:**
+**Examples:**
 
-1. I **can** code in Python and JavaScript. (Habilidad presente)
-2. When I was a child, I **could** swim very well. (Habilidad pasada)
-3. **Can** I leave early today? (Permiso informal)
-4. **Could** you help me with this? (Petición cortés)
-5. This **could** be the solution to our problem. (Posibilidad)
+1. I **can** code in Python and JavaScript. (Present ability)
+2. When I was a child, I **could** swim very well. (Past ability)
+3. **Can** I leave early today? (Informal permission)
+4. **Could** you help me with this? (Polite request)
+5. This **could** be the solution to our problem. (Possibility)
 
-### **Be able to (Alternativa más formal)**
+### **Be able to (A More Formal Alternative)**
 
-Se usa cuando "can" no es suficiente gramaticalmente (futuro, presente perfecto, etc.)
+Use it when "can" doesn't work grammatically (future, present perfect, infinitive, etc.).
 
-* **Futuro:** I **will be able to** help you tomorrow.
+* **Future:** I **will be able to** help you tomorrow.
 * **Present Perfect:** I **have been able to** solve the problem.
-* **Infinitivo:** I want **to be able to** speak fluently.
+* **Infinitive:** I want **to be able to** speak fluently.

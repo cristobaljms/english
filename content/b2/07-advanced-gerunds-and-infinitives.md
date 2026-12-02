@@ -1,52 +1,52 @@
-# PARTE VIII: GERUNDS VS INFINITIVES
+# PART VIII: GERUNDS VS INFINITIVES
 
-## Verbos que pueden ir con ambos (con cambio de significado)
+## Verbs That Can Take Both (With a Change in Meaning)
 
-Algunos verbos pueden ir con gerundio o infinitivo, pero el significado cambia:
+Some verbs can be followed by a gerund or an infinitive, but the meaning changes:
 
 ### **Remember**
 
-- **Remember + gerundio:** Recordar algo que ya pasó
-  - I **remember meeting** him. (Recuerdo que lo conocí)
-- **Remember + infinitivo:** Recordar hacer algo (futuro)
-  - **Remember to call** me. (No olvides llamarme)
+- **Remember + gerund:** to recall something that already happened
+  - I **remember meeting** him. (I have a memory of meeting him.)
+- **Remember + infinitive:** to not forget to do something (future)
+  - **Remember to call** me. (Don't forget to call me.)
 
 ### **Forget**
 
-- **Forget + gerundio:** Olvidar algo que ya pasó (raro)
-  - I'll never **forget visiting** Paris. (Nunca olvidaré haber visitado)
-- **Forget + infinitivo:** Olvidar hacer algo
-  - Don't **forget to buy** milk. (No olvides comprar)
+- **Forget + gerund:** to forget something that already happened (rare)
+  - I'll never **forget visiting** Paris. (The visit is a memory I will keep.)
+- **Forget + infinitive:** to forget to do something
+  - Don't **forget to buy** milk. (Make sure you buy it.)
 
 ### **Stop**
 
-- **Stop + gerundio:** Dejar de hacer algo
-  - I **stopped smoking**. (Dejé de fumar)
-- **Stop + infinitivo:** Parar para hacer algo
-  - I **stopped to buy** coffee. (Me detuve para comprar café)
+- **Stop + gerund:** to quit doing something
+  - I **stopped smoking**. (I don't smoke anymore.)
+- **Stop + infinitive:** to pause in order to do something
+  - I **stopped to buy** coffee. (I paused what I was doing so I could buy coffee.)
 
 ### **Try**
 
-- **Try + gerundio:** Experimentar, probar algo
-  - **Try using** this method. (Prueba usar este método)
-- **Try + infinitivo:** Intentar, hacer un esfuerzo
-  - I **tried to fix** it. (Intenté arreglarlo)
+- **Try + gerund:** to experiment, to test something out
+  - **Try using** this method. (Test this method and see if it works.)
+- **Try + infinitive:** to attempt, to make an effort
+  - I **tried to fix** it. (I made an effort to fix it.)
 
 ### **Mean**
 
-- **Mean + gerundio:** Implicar, significar
-  - This **means changing** the whole system. (Esto implica cambiar)
-- **Mean + infinitivo:** Tener la intención
-  - I **meant to call** you. (Tenía la intención de llamarte)
+- **Mean + gerund:** to involve, to imply
+  - This **means changing** the whole system. (This involves changing it.)
+- **Mean + infinitive:** to intend
+  - I **meant to call** you. (I intended to call you.)
 
-## Verbos seguidos de Objeto + Infinitivo
+## Verbs Followed by Object + Infinitive
 
-Algunos verbos requieren un objeto antes del infinitivo:
+Some verbs need an object before the infinitive:
 
-**Lista común:**
+**Common list:**
 tell, ask, want, need, expect, allow, encourage, force, help, invite, order, persuade, remind, teach, warn
 
-**Ejemplos:**
+**Examples:**
 
 1. She **told** me **to wait**.
 2. I **asked** him **to help** me.
@@ -54,11 +54,11 @@ tell, ask, want, need, expect, allow, encourage, force, help, invite, order, per
 4. He **encouraged** me **to apply**.
 5. We **reminded** them **to bring** the documents.
 
-## Preposiciones + Gerundio
+## Prepositions + Gerund
 
-Después de preposiciones, siempre se usa gerundio:
+After a preposition, always use a gerund:
 
-**Ejemplos:**
+**Examples:**
 
 1. I'm interested **in learning** English.
 2. She's good **at coding**.

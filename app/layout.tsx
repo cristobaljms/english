@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "DevLingo | English practice for software professionals",
-  description: "Práctica contextual de inglés B2-C1 para profesionales de software",
+  description: "Contextual B1-C2 English practice for software professionals",
 };
 
 export default function RootLayout({
@@ -24,27 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" suppressHydrationWarning>
-      <head>
-        <Script id="theme-init" strategy="beforeInteractive">
-          {`(() => {
-            try {
-              const storageKey = 'english-guide-theme';
-              const storedTheme = window.localStorage.getItem(storageKey);
-              const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-              const theme = storedTheme === 'dark' || storedTheme === 'light'
-                ? storedTheme
-                : (prefersDark ? 'dark' : 'light');
-
-              document.documentElement.dataset.theme = theme;
-              document.documentElement.style.colorScheme = theme;
-            } catch {
-              document.documentElement.dataset.theme = 'light';
-              document.documentElement.style.colorScheme = 'light';
-            }
-          })();`}
-        </Script>
-      </head>
+    <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

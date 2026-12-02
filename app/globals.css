@@ -1,48 +1,10 @@
 @import "tailwindcss";
 
 html {
-  color-scheme: light;
-}
-
-:root {
-  --background: #fffaf2;
-  --foreground: #0f172a;
-  --page-bg: radial-gradient(circle at top, #fff7ed 0%, #ffffff 42%, #f8fafc 100%);
-  --surface: rgba(255, 255, 255, 0.92);
-  --surface-subtle: #fffdf8;
-  --surface-muted: #f8fafc;
-  --surface-contrast: #0f172a;
-  --surface-contrast-soft: #172033;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --border-accent: #fde68a;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #94a3b8;
-  --text-inverse: #f8fafc;
-  --accent: #c2410c;
-  --accent-soft: #fff7ed;
-  --accent-strong: #fdba74;
-  --accent-text: #9a3412;
-  --module-badge: #f1f5f9;
-  --code-bg: #f8fafc;
-  --table-head: #fff7ed;
-  --table-row: #f8fafc;
-  --shadow-rgb: 15 23 42;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-html[data-theme='dark'] {
   color-scheme: dark;
 }
 
-html[data-theme='dark'] {
+:root {
   --background: #020617;
   --foreground: #e2e8f0;
   --page-bg: radial-gradient(circle at top, #1f2937 0%, #0f172a 42%, #020617 100%);
@@ -69,11 +31,17 @@ html[data-theme='dark'] {
   --shadow-rgb: 2 6 23;
 }
 
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
-  transition: background-color 200ms ease, color 200ms ease;
 }
 
 .guide-article {

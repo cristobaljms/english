@@ -22,9 +22,9 @@ export default async function GuideModulePage({ params }: GuideModulePageProps) 
 
   return (
     <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
-      <nav aria-label="Ruta de navegación" className="text-sm text-[var(--text-secondary)]">
+      <nav aria-label="Breadcrumb" className="text-sm text-[var(--text-secondary)]">
         <Link href={GUIDES_HOME_HREF} className="font-semibold text-[var(--accent)]">
-          Guías
+          Guides
         </Link>
         <span aria-hidden="true"> / </span>
         <span aria-current="page" className="text-[var(--text-primary)]">
@@ -32,7 +32,7 @@ export default async function GuideModulePage({ params }: GuideModulePageProps) 
         </span>
       </nav>
 
-      <p className="mt-7 text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent-text)]">Módulo {learningModule.title}</p>
+      <p className="mt-7 text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent-text)]">{learningModule.title} module</p>
       <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">{learningModule.description}</h1>
 
       <ol className="mt-8 space-y-3">

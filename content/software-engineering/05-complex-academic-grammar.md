@@ -1,36 +1,36 @@
-# PARTE V: GRAMÁTICA ACADÉMICA COMPLEJA
+# PART V: COMPLEX ACADEMIC GRAMMAR
 
-Puntuación: 0.15
+Score: 0.15
 
-Este tema ya está ampliamente cubierto en el temario general. Para ingeniería de software, la recomendación es no estudiarlo como prioridad alta: la claridad directa suele ser más valiosa que la sofisticación gramatical. Un mensaje técnicamente preciso con pequeños errores menores funciona mejor que una frase compleja que oculta la intención.
+This topic is already covered extensively in the general syllabus. For software engineering, the recommendation is not to study it as a high priority: direct clarity is usually more valuable than grammatical sophistication. A technically precise message with a few minor mistakes works better than a complex sentence that hides the intent.
 
-## Enlaces al temario existente
+## Links to the existing syllabus
 
-- <a href="/#parte-i-tiempos-verbales">Tiempos Verbales B1-B2</a>
-- <a href="/#parte-ii-modales">Modales B1-B2</a>
-- <a href="/#parte-iv-condicionales">Condicionales B1-B2</a>
-- <a href="/#parte-v-relative-clauses">Relative Clauses B1-B2</a>
-- <a href="/#parte-vi-reported-speech">Reported Speech B1-B2</a>
-- <a href="/advanced#parte-i-estructuras-avanzadas">Estructuras Avanzadas C1-C2</a>
-- <a href="/advanced#parte-ii-modales-avanzados">Modales Avanzados C1-C2</a>
-- <a href="/advanced#parte-ix-registro-y-estilo">Registro y Estilo C1-C2</a>
+- <a href="/reference/guides/b1/basic-verb-tenses">Verb Tenses B1-B2</a>
+- <a href="/reference/guides/b1/basic-modals">Modals B1-B2</a>
+- <a href="/reference/guides/b1/basic-conditionals">Conditionals B1-B2</a>
+- <a href="/reference/guides/b1/basic-relative-clauses">Relative Clauses B1-B2</a>
+- <a href="/reference/guides/b2/reported-speech">Reported Speech B1-B2</a>
+- <a href="/reference/guides/c1/advanced-structures">Advanced Structures C1-C2</a>
+- <a href="/reference/guides/c1/advanced-modals">Advanced Modals C1-C2</a>
+- <a href="/reference/guides/c2/register-and-style">Register and Style C1-C2</a>
 
-## Qué gramática sí priorizar para software
+## Which grammar to prioritize for software
 
-| Necesidad | Estructura | Ejemplo |
+| Need | Structure | Example |
 | --- | --- | --- |
-| Estado actual | Present simple / present continuous | The endpoint returns 500. I am investigating it. |
-| Trabajo terminado | Present perfect | I have fixed the failing test. |
-| Plan inmediato | Going to / will | I am going to deploy this to staging. |
-| Condiciones | If + present / modal | If CI passes, we can merge it. |
-| Recomendaciones | should / could / might | We should add a regression test. |
-| Causa | because / due to | The build failed because the snapshot changed. |
-| Incertidumbre | seems / looks like / may / might | It looks like a caching issue. |
-| Voz pasiva útil | is deployed / was introduced | The bug was introduced in the last release. |
+| Current state | Present simple / present continuous | The endpoint returns 500. I am investigating it. |
+| Finished work | Present perfect | I have fixed the failing test. |
+| Immediate plan | Going to / will | I am going to deploy this to staging. |
+| Conditions | If + present / modal | If CI passes, we can merge it. |
+| Recommendations | should / could / might | We should add a regression test. |
+| Cause | because / due to | The build failed because the snapshot changed. |
+| Uncertainty | seems / looks like / may / might | It looks like a caching issue. |
+| Useful passive voice | is deployed / was introduced | The bug was introduced in the last release. |
 
-## Reescritura: complejo vs claro
+## Rewriting: complex vs clear
 
-| Evita si no aporta | Mejor para el trabajo |
+| Avoid if it adds nothing | Better for work |
 | --- | --- |
 | Having been previously deployed, the service started exhibiting unexpected behavior. | After the deployment, the service started failing. |
 | It would appear that the implementation might not be entirely aligned with the desired outcome. | The implementation does not match the expected behavior. |
@@ -38,7 +38,7 @@ Este tema ya está ampliamente cubierto en el temario general. Para ingeniería 
 | Provided that the pipeline were to complete successfully, the branch could then be merged. | If the pipeline passes, we can merge the branch. |
 | The issue could potentially have been caused by an incorrectly configured environment variable. | The issue may be caused by a wrong environment variable. |
 
-## Frases simples que cubren la mayoría del trabajo
+## Simple phrases that cover most of the work
 
 1. The issue happens when the user clicks the button twice.
 2. The endpoint returns an empty response.
@@ -61,20 +61,20 @@ Este tema ya está ampliamente cubierto en el temario general. Para ingeniería 
 19. We should split this into smaller tickets.
 20. I will follow up after checking the logs.
 
-## Regla práctica
+## Rule of thumb
 
-Antes de usar una estructura compleja, pregúntate:
+Before using a complex structure, ask yourself:
 
-1. ¿Hace el mensaje más claro?
-2. ¿Reduce ambigüedad técnica?
-3. ¿Es normal en Slack, PRs, tickets o documentación de ingeniería?
+1. Does it make the message clearer?
+2. Does it reduce technical ambiguity?
+3. Is it normal in Slack, PRs, tickets, or engineering documentation?
 
-Si la respuesta es no, usa una frase más directa.
+If the answer is no, use a more direct sentence.
 
-## Prioridad recomendada
+## Recommended priority
 
-| Prioridad | Tema | Motivo |
+| Priority | Topic | Reason |
 | --- | --- | --- |
-| Alta | Vocabulario técnico + frases de daily/PR/review | Comunicación diaria crítica |
-| Media | Conectores, condicionales, modales de sugerencia | Explicar sistemas y decisiones |
-| Baja | Gramática académica avanzada | Útil para precisión, pero poco urgente |
+| High | Technical vocabulary + daily/PR/review phrases | Critical daily communication |
+| Medium | Connectors, conditionals, modals for suggestions | Explaining systems and decisions |
+| Low | Advanced academic grammar | Useful for precision, but not urgent |

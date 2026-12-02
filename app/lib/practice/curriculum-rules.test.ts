@@ -10,9 +10,9 @@ function exercise(index: number, overrides: Partial<Exercise> = {}): Exercise {
     id: `s1-${String(index).padStart(2, '0')}`,
     sectionId: 's1',
     type: (['multiple-choice', 'fill-blank', 'rewrite'] as const)[index % 3],
-    instruction: 'Elige la opción correcta.',
-    prompt: `Frase de prueba número ${index}`,
-    explanation: 'Explicación.',
+    instruction: 'Choose the correct option.',
+    prompt: `Test sentence number ${index}`,
+    explanation: 'Explanation.',
     points: 100,
     tags: ['tag'],
     referenceIds: ['ref-1'],
@@ -31,8 +31,8 @@ function fixture(items: readonly object[], section: Partial<PracticeSection> = {
       {
         id: 's1',
         slug: 's1',
-        title: 'Sección',
-        description: 'Descripción',
+        title: 'Section',
+        description: 'Description',
         moduleId: 'b1',
         level: 'B1',
         topicId: 't1',
@@ -76,7 +76,7 @@ describe('assertCurriculumQuality', () => {
 
   it('rejects duplicated prompts across sections', () => {
     const exercises = tenExercises().map((item, index) =>
-      index === 1 ? { ...item, prompt: '  frase de PRUEBA número 1 ' } : item,
+      index === 1 ? { ...item, prompt: '  test SENTENCE number 1 ' } : item,
     );
     expect(() => assertCurriculumQuality(fixture(exercises))).toThrow(/duplicates s1-01/);
   });

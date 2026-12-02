@@ -36,7 +36,7 @@ function validContent() {
       {
         id: 'review-guide',
         moduleId: 'software-engineering',
-        chapterSlug: 'comunicacion-agile',
+        chapterSlug: 'agile-communication',
         anchorId: '3-code-review-feedback',
         title: 'Review guide',
         summary: 'A short guide',

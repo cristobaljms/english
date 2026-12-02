@@ -17,8 +17,8 @@ function plainText(title: string): string {
 export function GuideChapterNav({ module, currentSlug, sections }: GuideChapterNavProps) {
   return (
     <div className="space-y-6">
-      <nav aria-label={`Capítulos de ${module.title}`}>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--text-muted)]">Capítulos</p>
+      <nav aria-label={`${module.title} chapters`}>
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--text-muted)]">Chapters</p>
         <ol className="mt-3 space-y-1">
           {module.chapters.map((chapter, index) => {
             const isCurrent = chapter.slug === currentSlug;
@@ -42,8 +42,8 @@ export function GuideChapterNav({ module, currentSlug, sections }: GuideChapterN
       </nav>
 
       {sections.length > 0 && (
-        <nav aria-label="En este capítulo">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--text-muted)]">En este capítulo</p>
+        <nav aria-label="In this chapter">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--text-muted)]">In this chapter</p>
           <ul className="mt-3 space-y-1">
             {sections.map((section) => (
               <li key={section.id} className={section.level === 3 ? 'pl-4' : undefined}>

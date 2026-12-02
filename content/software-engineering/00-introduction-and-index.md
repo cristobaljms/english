@@ -1,71 +1,71 @@
-# Guía Completa: Inglés para Ingeniería de Software
+# Complete Guide: English for Software Engineering
 
-Esta sección está pensada para dominar el inglés que realmente aparece en el trabajo diario de un software engineer: tickets, pull requests, code reviews, dailies, documentación técnica, incidentes, decisiones de arquitectura y conversaciones de equipo.
+This section is designed to help you master the English that actually shows up in a software engineer's daily work: tickets, pull requests, code reviews, dailies, technical documentation, incidents, architecture decisions, and team conversations.
 
-La puntuación de 0.0 a 1.0 indica impacto práctico: cuanto más alta, más urgente es dominar ese tema para trabajar, explicar problemas, desbloquear tareas y colaborar en equipos internacionales.
-
----
-
-## ÍNDICE
-
-**PARTE I: TERMINOLOGÍA TÉCNICA Y JERGA DE DESARROLLO**
-- Puntuación: 0.95
-- Foco: deployment, repository, pipeline, merge conflict, refactoring, technical debt, rollback, flaky test, breaking change.
-- Objetivo: entender y producir mensajes técnicos claros sin traducir palabra por palabra.
-
-**PARTE II: COMUNICACIÓN EN RITUALES DE TRABAJO / AGILE**
-- Puntuación: 0.85
-- Foco: daily standup, blockers, sprint planning, retrospectives, PR descriptions, code review feedback.
-- Objetivo: participar activamente en el equipo con frases naturales, breves y accionables.
-
-**PARTE III: DESCRIPCIÓN DE ARQUITECTURA Y FLUJOS LÓGICOS**
-- Puntuación: 0.75
-- Foco: conectores de secuencia, causa, contraste y resultado; verbos como trigger, fetch, parse, persist, deploy.
-- Objetivo: explicar cómo funciona un sistema, por qué falla y qué cambia una solución.
-
-**PARTE IV: INGLÉS CONVERSACIONAL / SMALL TALK**
-- Puntuación: 0.40
-- Foco: conversación ligera, rapport remoto, celebraciones, follow-ups humanos.
-- Objetivo: sonar amable y natural sin invertir demasiado tiempo en temas secundarios.
-
-**PARTE V: GRAMÁTICA ACADÉMICA COMPLEJA**
-- Puntuación: 0.15
-- Foco: reconocer cuándo no hace falta complejidad gramatical y priorizar claridad técnica.
-- Objetivo: usar la gramática necesaria, enlazando con el temario existente cuando el contenido ya está cubierto.
-
-**PARTE VI: ESCENARIOS ADICIONALES DE INGENIERÍA**
-- Puntuación: 0.80
-- Foco: incidentes, documentación, entrevistas técnicas, QA, producto, diseño, seguridad, performance y comunicación async.
-- Objetivo: tener frases listas para situaciones reales que no siempre aparecen en dailies o PRs.
+The score from 0.0 to 1.0 shows practical impact: the higher it is, the more urgent it is to master that topic so you can work, explain problems, unblock tasks, and collaborate in international teams.
 
 ---
 
-## Mapa de prioridad rápida
+## INDEX
 
-| Tema | Puntuación | Uso diario | Riesgo si falta |
+**PART I: TECHNICAL TERMINOLOGY AND DEVELOPMENT JARGON**
+- Score: 0.95
+- Focus: deployment, repository, pipeline, merge conflict, refactoring, technical debt, rollback, flaky test, breaking change.
+- Goal: understand and produce clear technical messages without translating word for word.
+
+**PART II: COMMUNICATION IN TEAM RITUALS / AGILE**
+- Score: 0.85
+- Focus: daily standup, blockers, sprint planning, retrospectives, PR descriptions, code review feedback.
+- Goal: take an active part in the team with natural, short, actionable phrases.
+
+**PART III: DESCRIBING ARCHITECTURE AND LOGICAL FLOWS**
+- Score: 0.75
+- Focus: connectors for sequence, cause, contrast, and result; verbs such as trigger, fetch, parse, persist, deploy.
+- Goal: explain how a system works, why it fails, and what a solution changes.
+
+**PART IV: CONVERSATIONAL ENGLISH / SMALL TALK**
+- Score: 0.40
+- Focus: light conversation, remote rapport, celebrations, human follow-ups.
+- Goal: sound friendly and natural without spending too much time on secondary topics.
+
+**PART V: COMPLEX ACADEMIC GRAMMAR**
+- Score: 0.15
+- Focus: recognizing when grammatical complexity is not needed and prioritizing technical clarity.
+- Goal: use the grammar you need, linking to the existing syllabus when the content is already covered.
+
+**PART VI: ADDITIONAL ENGINEERING SCENARIOS**
+- Score: 0.80
+- Focus: incidents, documentation, technical interviews, QA, product, design, security, performance, and async communication.
+- Goal: have ready-to-use phrases for real situations that do not always come up in dailies or PRs.
+
+---
+
+## Quick priority map
+
+| Topic | Score | Daily use | Risk if missing |
 | --- | --- | --- | --- |
-| Terminología técnica | 0.95 | Muy alto | Malentendidos en tareas, bugs, PRs e incidentes |
-| Rituales Agile | 0.85 | Alto | Participación débil, blockers mal comunicados |
-| Arquitectura y flujos | 0.75 | Alto | Explicaciones confusas de sistemas y soluciones |
-| Escenarios adicionales | 0.80 | Alto | Falta de recursos para incidentes, documentación, entrevistas y coordinación cross-team |
-| Small talk | 0.40 | Medio | Menos conexión social, pero poco impacto técnico directo |
-| Gramática compleja | 0.15 | Bajo | Poco impacto si el mensaje técnico es claro |
+| Technical terminology | 0.95 | Very high | Misunderstandings in tasks, bugs, PRs, and incidents |
+| Agile rituals | 0.85 | High | Weak participation, poorly communicated blockers |
+| Architecture and flows | 0.75 | High | Confusing explanations of systems and solutions |
+| Additional scenarios | 0.80 | High | Lack of tools for incidents, documentation, interviews, and cross-team coordination |
+| Small talk | 0.40 | Medium | Less social connection, but little direct technical impact |
+| Complex grammar | 0.15 | Low | Little impact if the technical message is clear |
 
 ---
 
-## Cómo estudiar esta sección
+## How to study this section
 
-1. Aprende primero las frases completas, no solo palabras sueltas.
-2. Copia ejemplos reales y cambia una pieza: el componente, el bug, el endpoint, el estado, el riesgo.
-3. Practica en voz alta mensajes cortos: daily update, PR summary, bug explanation, architecture walkthrough.
-4. Prioriza claridad: sujeto + acción + impacto + siguiente paso.
+1. Learn complete phrases first, not just isolated words.
+2. Copy real examples and change one piece: the component, the bug, the endpoint, the state, the risk.
+3. Practice short messages out loud: daily update, PR summary, bug explanation, architecture walkthrough.
+4. Prioritize clarity: subject + action + impact + next step.
 
-Plantilla universal:
+Universal template:
 
-| Propósito | Fórmula |
+| Purpose | Formula |
 | --- | --- |
-| Explicar avance | I worked on X and managed to Y. |
-| Explicar bloqueo | I am blocked by X because Y. |
-| Explicar causa | The issue happens when X, because Y. |
-| Proponer solución | We could X so that Y. |
-| Pedir revisión | Could you take a look at X when you have a chance? |
+| Explain progress | I worked on X and managed to Y. |
+| Explain a blocker | I am blocked by X because Y. |
+| Explain a cause | The issue happens when X, because Y. |
+| Propose a solution | We could X so that Y. |
+| Ask for a review | Could you take a look at X when you have a chance? |

@@ -7,12 +7,12 @@ import { getPracticeForChapter, referenceHref } from './guide-links';
 describe('referenceHref', () => {
   it('links to the chapter with the anchor fragment', () => {
     expect(
-      referenceHref({ moduleId: 'software-engineering', chapterSlug: 'comunicacion-agile', anchorId: 'dar-sugerencias-suaves' }),
-    ).toBe('/reference/guides/software-engineering/comunicacion-agile#dar-sugerencias-suaves');
+      referenceHref({ moduleId: 'software-engineering', chapterSlug: 'agile-communication', anchorId: 'giving-soft-suggestions' }),
+    ).toBe('/reference/guides/software-engineering/agile-communication#giving-soft-suggestions');
   });
 
   it('links to the chapter without a fragment when no anchor is set', () => {
-    expect(referenceHref({ moduleId: 'b1', chapterSlug: 'presente' })).toBe('/reference/guides/b1/presente');
+    expect(referenceHref({ moduleId: 'b1', chapterSlug: 'basic-verb-tenses' })).toBe('/reference/guides/b1/basic-verb-tenses');
   });
 });
 
@@ -34,7 +34,7 @@ describe('getPracticeForChapter', () => {
       practiceContent.sections,
       practiceContent.references,
       'software-engineering',
-      'arquitectura-y-flujos-logicos',
+      'architecture-and-logical-flows',
     );
     const slugs = sections.map((section) => section.slug);
     expect(slugs.length).toBeGreaterThan(0);
@@ -44,7 +44,7 @@ describe('getPracticeForChapter', () => {
   });
 
   it('returns nothing for a chapter without references', () => {
-    expect(getPracticeForChapter(practiceContent.sections, practiceContent.references, 'software-engineering', 'introduccion-e-indice')).toEqual([]);
+    expect(getPracticeForChapter(practiceContent.sections, practiceContent.references, 'software-engineering', 'introduction-and-index')).toEqual([]);
   });
 });
 

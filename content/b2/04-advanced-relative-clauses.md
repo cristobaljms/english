@@ -1,11 +1,11 @@
-# PARTE V: RELATIVE CLAUSES
+# PART V: RELATIVE CLAUSES
 
-## 3. Non-Defining Relative Clauses (Nivel Avanzado)
+## 3. Non-Defining Relative Clauses (Advanced Level)
 
-Estas añaden información **extra** que no es vital para entender de quién hablamos. **Siempre van entre comas.**
+These add **extra** information that is not essential to know who or what we are talking about. **They always go between commas.**
 
-* **Estructura:** `[Sujeto], [Pronombre Relativo] + [Información extra], [Resto de la frase]`
-* **Ejemplos:**
+* **Structure:** `[Subject], [Relative pronoun] + [Extra information], [Rest of the sentence]`
+* **Examples:**
 1. My boss, **who** is usually very strict, let us leave early today.
 2. Australia, **where** I plan to study, has amazing landscapes.
 3. Next.js, **which** is a React framework, is becoming very popular.
@@ -14,26 +14,26 @@ Estas añaden información **extra** que no es vital para entender de quién hab
 
 ---
 
-## 4. Diferencias clave para romper la barrera
+## 4. Key Differences to Break Through the Barrier
 
-Para llegar a B2, debes notar estas dos diferencias cruciales:
+To reach B2, you need to notice these two crucial differences:
 
-1. **That vs. Which:** En las frases con comas (*Non-defining*), **nunca** puedes usar "that". Debes usar "which" para cosas o "who" para personas.
-* *Incorrecto:* My car, **that** is blue, is fast.
-* *Correcto:* My car, **which** is blue, is fast.
+1. **That vs. Which:** In clauses with commas (*non-defining*), you can **never** use "that". Use "which" for things or "who" for people.
+* *Incorrect:* My car, **that** is blue, is fast.
+* *Correct:* My car, **which** is blue, is fast.
 
-2. **Whose:** Es el que más se olvida. Úsalo para conectar dueños con objetos.
+2. **Whose:** This is the one learners forget most often. Use it to connect owners with the things they own.
 * *The company **whose** CEO resigned is in trouble.*
 
 ---
 
-## Resumen de uso de pronombres
+## Pronoun Usage Summary
 
-| Pronombre | Se refiere a... | ¿Se puede usar en Non-defining? |
+| Pronoun | Refers to... | Can it be used in non-defining clauses? |
 | --- | --- | --- |
-| **Who** | Personas | Sí |
-| **Which** | Cosas / Ideas | Sí |
-| **That** | Personas / Cosas | **No** (Solo sin comas) |
-| **Whose** | Posesión | Sí |
-| **Where** | Lugares | Sí |
-| **When** | Tiempo | Sí (menos común) |
+| **Who** | People | Yes |
+| **Which** | Things / Ideas | Yes |
+| **That** | People / Things | **No** (only without commas) |
+| **Whose** | Possession | Yes |
+| **Where** | Places | Yes |
+| **When** | Time | Yes (less common) |

@@ -23,18 +23,18 @@ describe('PracticeRunner', () => {
     if (!correctOption) return;
 
     render(<PracticeRunner section={section} exercises={[exercise]} references={references} />);
-    fireEvent.click(screen.getByRole('button', { name: 'Comenzar 1 ejercicios' }));
-    expect(screen.getByText('Ejercicio 1 de 1')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Start 1 exercise' }));
+    expect(screen.getByText('Exercise 1 of 1')).toBeTruthy();
 
     fireEvent.click(screen.getByLabelText(correctOption.text));
-    fireEvent.click(screen.getByRole('button', { name: 'Comprobar respuesta' }));
-    expect(screen.getByRole('status').textContent).toContain('Respuesta correcta');
+    fireEvent.click(screen.getByRole('button', { name: 'Check answer' }));
+    expect(screen.getByRole('status').textContent).toContain('Correct answer');
 
-    fireEvent.click(screen.getByRole('button', { name: 'Ver resultado' }));
-    expect(screen.getByText('100% de precisión')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'See results' }));
+    expect(screen.getByText('100% accuracy')).toBeTruthy();
 
-    fireEvent.click(screen.getByRole('button', { name: 'Repetir sección' }));
-    expect(screen.getByText('Ejercicio 1 de 1')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Repeat section' }));
+    expect(screen.getByText('Exercise 1 of 1')).toBeTruthy();
     expect(screen.queryByRole('status')).toBeNull();
   });
 
@@ -47,14 +47,14 @@ describe('PracticeRunner', () => {
     expect(references.length).toBeGreaterThan(0);
 
     render(<PracticeRunner section={section} exercises={[exercise]} references={references} />);
-    fireEvent.click(screen.getByRole('button', { name: `Comenzar 1 ejercicios` }));
+    fireEvent.click(screen.getByRole('button', { name: `Start 1 exercise` }));
 
     if (exercise.type === 'multiple-choice') {
       fireEvent.click(screen.getByLabelText(exercise.options[0].text));
     } else {
-      fireEvent.change(screen.getByRole('textbox'), { target: { value: 'respuesta incorrecta' } });
+      fireEvent.change(screen.getByRole('textbox'), { target: { value: 'wrong answer' } });
     }
-    fireEvent.click(screen.getByRole('button', { name: 'Comprobar respuesta' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Check answer' }));
 
     const reference = references[0];
     const link = screen.getByRole('link', { name: `${reference.title} ↗` });

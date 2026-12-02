@@ -26,40 +26,40 @@ export function validateGuideManifest(manifest: readonly GuideModuleManifest[] =
 
   for (const learningModule of manifest) {
     if (moduleIds.has(learningModule.id)) {
-      issues.push(`Módulo duplicado: "${learningModule.id}".`);
+      issues.push(`Duplicate module: "${learningModule.id}".`);
     }
     moduleIds.add(learningModule.id);
 
     if (directories.has(learningModule.directory)) {
-      issues.push(`Directorio de guía duplicado: "${learningModule.directory}".`);
+      issues.push(`Duplicate guide directory: "${learningModule.directory}".`);
     }
     directories.add(learningModule.directory);
 
     if (learningModule.chapters.length === 0) {
-      issues.push(`El módulo "${learningModule.id}" no tiene capítulos.`);
+      issues.push(`Module "${learningModule.id}" has no chapters.`);
     }
 
     const slugs = new Set<string>();
     const files = new Set<string>();
     for (const chapter of learningModule.chapters) {
       if (slugs.has(chapter.slug)) {
-        issues.push(`Slug de capítulo duplicado en "${learningModule.id}": "${chapter.slug}".`);
+        issues.push(`Duplicate chapter slug in "${learningModule.id}": "${chapter.slug}".`);
       }
       slugs.add(chapter.slug);
 
       if (files.has(chapter.file)) {
-        issues.push(`Archivo de capítulo duplicado en "${learningModule.id}": "${chapter.file}".`);
+        issues.push(`Duplicate chapter file in "${learningModule.id}": "${chapter.file}".`);
       }
       files.add(chapter.file);
 
       if (!chapter.title.trim()) {
-        issues.push(`Capítulo sin título en "${learningModule.id}": "${chapter.slug}".`);
+        issues.push(`Chapter without a title in "${learningModule.id}": "${chapter.slug}".`);
       }
     }
   }
 
   if (issues.length > 0) {
-    throw new GuideContentError(`Manifest de guías inválido:\n- ${issues.join('\n- ')}`);
+    throw new GuideContentError(`Invalid guide manifest:\n- ${issues.join('\n- ')}`);
   }
 }
 
@@ -88,7 +88,7 @@ export function loadGuideChapter(
 ): GuideChapterContent {
   const found = findGuideChapter(moduleId, slug, manifest);
   if (!found) {
-    throw new GuideContentError(`Capítulo no registrado: ${moduleId}/${slug}.`);
+    throw new GuideContentError(`Unregistered chapter: ${moduleId}/${slug}.`);
   }
 
   const { module: learningModule, chapter } = found;
@@ -98,7 +98,7 @@ export function loadGuideChapter(
   try {
     content = readFileSync(filePath, 'utf-8');
   } catch {
-    throw new GuideContentError(`Archivo de capítulo ausente: ${filePath}.`);
+    throw new GuideContentError(`Missing chapter file: ${filePath}.`);
   }
 
   const anchors = new Map(Object.entries(chapter.anchors ?? {}));
@@ -107,20 +107,20 @@ export function loadGuideChapter(
 
   const h1 = sections.find((section) => section.level === 1);
   if (!h1) {
-    throw new GuideContentError(`El capítulo ${where} no tiene encabezado H1.`);
+    throw new GuideContentError(`Chapter ${where} has no H1 heading.`);
   }
 
   const headingTitles = new Set(sections.map((section) => section.title));
   for (const heading of Object.keys(chapter.anchors ?? {})) {
     if (!headingTitles.has(heading)) {
-      throw new GuideContentError(`Anchor de ${where} apunta a un encabezado inexistente: "${heading}".`);
+      throw new GuideContentError(`Anchor in ${where} points to a missing heading: "${heading}".`);
     }
   }
 
   const seenIds = new Set<string>();
   for (const section of sections) {
     if (seenIds.has(section.id)) {
-      throw new GuideContentError(`Anchor duplicado en ${where}: "${section.id}".`);
+      throw new GuideContentError(`Duplicate anchor in ${where}: "${section.id}".`);
     }
     seenIds.add(section.id);
   }

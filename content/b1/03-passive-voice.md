@@ -1,14 +1,14 @@
-# PARTE III: VOZ PASIVA
+# PART III: PASSIVE VOICE
 
-Entrar en la **Voz Pasiva** y los **Condicionales** es, literalmente, cruzar la frontera hacia el nivel B2. Estas estructuras te permiten dejar de hablar solo de ti mismo y empezar a hablar de procesos, hipótesis y situaciones complejas.
+Getting into the **Passive Voice** and **Conditionals** is literally crossing the border into B2. These structures let you stop talking only about yourself and start talking about processes, hypotheses and complex situations.
 
-## Voz Pasiva (Passive Voice)
+## Passive Voice
 
-En B2, la usamos para sonar más formales o cuando el **objeto** de la acción es más importante que quien la hace (común en reportes técnicos o noticias).
+At B2, we use it to sound more formal or when the **object** of the action is more important than who does it (common in technical reports and the news).
 
-* **Fórmula General:** `[Objeto] + [Verbo To Be (en el tiempo correcto)] + [Verbo en Participio]`
+* **General Formula:** `[Object] + [Verb To Be (in the correct tense)] + [Past Participle]`
 
-### **Ejemplos por tiempos:**
+### **Examples by Tense:**
 
 1. **Present Simple:** *The software **is updated** every night.*
 2. **Past Simple:** *The first iPhone **was launched** in 2007.*
@@ -19,18 +19,18 @@ En B2, la usamos para sonar más formales o cuando el **objeto** de la acción e
 7. **Past Continuous:** *The report **was being written** when the power went out.*
 8. **Future Perfect:** *The project **will have been completed** by next month.*
 
-### **Cuándo usar la Voz Pasiva:**
+### **When to Use the Passive Voice:**
 
-1. **Cuando el objeto es más importante que el sujeto:**
-   - The code was written in Python. (No importa quién lo escribió)
+1. **When the object is more important than the subject:**
+   - The code was written in Python. (It doesn't matter who wrote it)
 
-2. **Cuando no sabemos quién hizo la acción:**
-   - My bike was stolen. (No sabemos quién)
+2. **When we don't know who did the action:**
+   - My bike was stolen. (We don't know who did it)
 
-3. **En contextos formales o académicos:**
+3. **In formal or academic contexts:**
    - The experiment was conducted under controlled conditions.
 
-4. **Para describir procesos:**
+4. **To describe processes:**
    - The data is collected, then it is analyzed, and finally it is reported.
 
-> **Tip B2:** Usa la pasiva para describir procesos. En lugar de decir "I wrote the code", di "The code was written in Python to ensure scalability".
+> **B2 Tip:** Use the passive to describe processes. Instead of saying "I wrote the code", say "The code was written in Python to ensure scalability".

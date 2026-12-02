@@ -1,15 +1,15 @@
-# PARTE VIII: GERUNDS VS INFINITIVES
+# PART VIII: GERUNDS VS INFINITIVES
 
-Una de las áreas más confusas del inglés es saber cuándo usar el gerundio (-ing) y cuándo el infinitivo (to + verbo).
+One of the most confusing areas of English is knowing when to use the gerund (-ing) and when to use the infinitive (to + verb).
 
-## Verbos seguidos de Gerundio (-ing)
+## Verbs Followed by a Gerund (-ing)
 
-Estos verbos **siempre** van seguidos de gerundio:
+These verbs are **always** followed by a gerund:
 
-**Lista común:**
+**Common list:**
 enjoy, finish, avoid, consider, deny, mind, miss, practice, suggest, recommend, keep, stop, give up, can't help, can't stand, feel like, look forward to
 
-**Ejemplos:**
+**Examples:**
 
 1. I **enjoy coding** in Python.
 2. She **finished writing** the report.
@@ -17,14 +17,14 @@ enjoy, finish, avoid, consider, deny, mind, miss, practice, suggest, recommend, 
 4. Do you **mind closing** the window?
 5. I **can't stand waiting** in long queues.
 
-## Verbos seguidos de Infinitivo (to + verbo)
+## Verbs Followed by an Infinitive (to + verb)
 
-Estos verbos **siempre** van seguidos de infinitivo:
+These verbs are **always** followed by an infinitive:
 
-**Lista común:**
+**Common list:**
 want, need, decide, plan, hope, expect, agree, refuse, promise, offer, manage, fail, learn, choose, seem, appear, tend
 
-**Ejemplos:**
+**Examples:**
 
 1. I **want to learn** English.
 2. She **decided to quit** her job.

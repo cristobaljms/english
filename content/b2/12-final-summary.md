@@ -1,26 +1,26 @@
-# RESUMEN FINAL
+# FINAL SUMMARY
 
-¡Con esto ya tienes el kit completo de los pilares del B2! Hemos cubierto:
+With this, you now have the complete toolkit of B2 essentials! We have covered:
 
-1. **Tiempos Verbales** (Presente, Pasado, Perfectos, Perfect Continuous, Futuro y todas sus variantes)
-2. **Modales y Modales Perfectos** (Incluyendo Can/Could, Would, Used to)
-3. **Voz Pasiva** (Todos los tiempos)
-4. **Condicionales** (Zero, 1st, 2nd, 3rd, Mixed)
-5. **Relative Clauses** (Defining y Non-Defining)
-6. **Reported Speech** (Estilo indirecto completo)
-7. **Wish / If only** (Deseos y arrepentimientos)
-8. **Gerunds vs Infinitives** (Cuándo usar cada uno)
-9. **Linking Words** (Conectores para textos fluidos)
-10. **Stative Verbs** (Verbos que no se usan en continuous)
-11. **Comparaciones clave** (Present Perfect vs Past Simple, etc.)
-12. **Tablas comparativas** (Referencia rápida)
-13. **Errores comunes** (Qué evitar)
+1. **Verb Tenses** (Present, Past, Perfect, Perfect Continuous, Future, and all their variations)
+2. **Modals and Modal Perfects** (Including Can/Could, Would, Used to)
+3. **Passive Voice** (All tenses)
+4. **Conditionals** (Zero, 1st, 2nd, 3rd, Mixed)
+5. **Relative Clauses** (Defining and Non-Defining)
+6. **Reported Speech** (Complete indirect speech)
+7. **Wish / If only** (Wishes and regrets)
+8. **Gerunds vs Infinitives** (When to use each one)
+9. **Linking Words** (Connectors for fluent writing)
+10. **Stative Verbs** (Verbs not used in continuous forms)
+11. **Key Comparisons** (Present Perfect vs Past Simple, etc.)
+12. **Comparison Tables** (Quick reference)
+13. **Common Mistakes** (What to avoid)
 
-**Consejos finales para B2:**
+**Final tips for B2:**
 
-- **Practica mezclando estructuras:** Usa pasiva en condicionales, modales en reported speech, etc.
-- **Presta atención a los matices:** La diferencia entre "I worked" e "I have been working" marca la diferencia.
-- **Lee textos formales:** Noticias, artículos académicos, reportes técnicos para ver estas estructuras en contexto.
-- **Escribe regularmente:** Usa estas estructuras en emails profesionales, documentación técnica, etc.
+- **Practice combining structures:** Use the passive in conditionals, modals in reported speech, etc.
+- **Pay attention to nuance:** The difference between "I worked" and "I have been working" really matters.
+- **Read formal texts:** News, academic articles, and technical reports, to see these structures in context.
+- **Write regularly:** Use these structures in professional emails, technical documentation, etc.
 
-¡Ahora tienes todo lo necesario para dominar el nivel B2!
+Now you have everything you need to master the B2 level!

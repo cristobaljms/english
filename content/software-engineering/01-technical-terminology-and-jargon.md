@@ -1,67 +1,67 @@
-# PARTE I: TERMINOLOGÍA TÉCNICA Y JERGA DE DESARROLLO
+# PART I: TECHNICAL TERMINOLOGY AND DEVELOPMENT JARGON
 
-Puntuación: 0.95
+Score: 0.95
 
-Este es el bloque más importante porque concentra las palabras que llevan el significado técnico. En ingeniería de software, una palabra como `deploy`, `rollback`, `merge conflict` o `breaking change` puede resumir una acción, un riesgo y una decisión. Si entiendes la gramática pero no estas palabras, entiendes la forma del mensaje, pero no el trabajo.
+This is the most important block because it gathers the words that carry the technical meaning. In software engineering, a word like `deploy`, `rollback`, `merge conflict`, or `breaking change` can sum up an action, a risk, and a decision. If you understand the grammar but not these words, you understand the shape of the message, but not the work.
 
-## 1. Vocabulario esencial por categoría
+## 1. Essential vocabulary by category
 
-| Inglés | Español práctico | Ejemplo |
+| Term | Meaning | Example |
 | --- | --- | --- |
-| repository / repo | repositorio | I pushed the changes to the repository. |
-| branch | rama | Please create a new branch for this fix. |
-| commit | commit / cambio guardado | This commit updates the validation logic. |
-| pull request / PR | solicitud de cambios | I opened a PR for the login bug. |
-| merge | fusionar | We can merge this once CI passes. |
-| merge conflict | conflicto de merge | There is a merge conflict in the config file. |
-| deployment | despliegue | The deployment failed in staging. |
-| rollback | reversión | We should roll back the release. |
-| pipeline | pipeline de CI/CD | The pipeline is failing on the test step. |
-| build | compilación / build | The build is green now. |
-| release | lanzamiento / versión | The release is scheduled for Friday. |
-| hotfix | arreglo urgente | We need a hotfix for production. |
-| bug | error | This bug affects checkout. |
-| regression | regresión | The new change introduced a regression. |
-| flaky test | test inestable | This looks like a flaky test. |
-| refactoring | refactorización | This PR is mostly refactoring. |
-| technical debt | deuda técnica | This module has a lot of technical debt. |
-| breaking change | cambio incompatible | This is a breaking change for API clients. |
-| backward compatible | compatible hacia atrás | The new field is backward compatible. |
-| endpoint | endpoint | The endpoint returns a 403. |
-| payload | cuerpo de datos | The payload is missing the user id. |
-| schema | esquema | The database schema needs a migration. |
-| migration | migración | The migration adds a nullable column. |
-| cache | caché | The cache is returning stale data. |
-| race condition | condición de carrera | The failure may be caused by a race condition. |
-| bottleneck | cuello de botella | The query is the main bottleneck. |
-| outage | caída del servicio | We had a short outage after the deploy. |
+| repository / repo | the storage location for a project's code and history | I pushed the changes to the repository. |
+| branch | an independent line of development | Please create a new branch for this fix. |
+| commit | a saved snapshot of changes | This commit updates the validation logic. |
+| pull request / PR | a request to review and merge changes | I opened a PR for the login bug. |
+| merge | to combine one branch into another | We can merge this once CI passes. |
+| merge conflict | competing changes Git cannot combine automatically | There is a merge conflict in the config file. |
+| deployment | releasing code to an environment | The deployment failed in staging. |
+| rollback | returning to a previous version | We should roll back the release. |
+| pipeline | the automated CI/CD sequence of steps | The pipeline is failing on the test step. |
+| build | the compiled/packaged result of the code | The build is green now. |
+| release | a version made available to users | The release is scheduled for Friday. |
+| hotfix | an urgent fix, usually for production | We need a hotfix for production. |
+| bug | a defect or error in the code | This bug affects checkout. |
+| regression | something that used to work and broke again | The new change introduced a regression. |
+| flaky test | a test that passes or fails unpredictably | This looks like a flaky test. |
+| refactoring | restructuring code without changing behavior | This PR is mostly refactoring. |
+| technical debt | the future cost of shortcuts in the code | This module has a lot of technical debt. |
+| breaking change | a change that breaks existing clients or usage | This is a breaking change for API clients. |
+| backward compatible | still works with older versions or clients | The new field is backward compatible. |
+| endpoint | a URL/route that an API exposes | The endpoint returns a 403. |
+| payload | the data sent in a request or response body | The payload is missing the user id. |
+| schema | the structure definition of data | The database schema needs a migration. |
+| migration | a scripted change to a database or system | The migration adds a nullable column. |
+| cache | fast temporary storage for reused data | The cache is returning stale data. |
+| race condition | a bug caused by the timing of concurrent operations | The failure may be caused by a race condition. |
+| bottleneck | the slowest point that limits the whole system | The query is the main bottleneck. |
+| outage | a period when a service is unavailable | We had a short outage after the deploy. |
 
-## 2. Verbos técnicos de alta frecuencia
+## 2. High-frequency technical verbs
 
-| Verbo | Uso típico | Ejemplo |
+| Verb | Typical use | Example |
 | --- | --- | --- |
-| deploy | subir a un entorno | We deployed the fix to production. |
-| fetch | obtener datos | The client fetches the user profile. |
-| parse | interpretar datos | The service parses the JSON payload. |
-| render | mostrar UI | The component renders the empty state. |
-| persist | guardar de forma duradera | We persist the session in Redis. |
-| trigger | disparar | This event triggers a notification. |
-| validate | validar | The API validates the request body. |
-| mock | simular | We mock the payment provider in tests. |
-| retry | reintentar | The job retries after five minutes. |
-| throttle | limitar frecuencia | We throttle requests from the same IP. |
-| debounce | retrasar ejecución | The search input is debounced. |
-| deprecate | marcar como obsoleto | We deprecated the old endpoint. |
-| migrate | migrar | We migrated the service to Node 20. |
-| reproduce | reproducir | I cannot reproduce the bug locally. |
-| investigate | investigar | I am investigating the root cause. |
-| unblock | desbloquear | This change should unblock the release. |
-| ship | entregar / lanzar | We can ship this behind a feature flag. |
-| roll out | desplegar gradualmente | We will roll it out to 10% of users first. |
-| roll back | revertir despliegue | We rolled back because errors spiked. |
-| clean up | limpiar | I cleaned up unused imports. |
+| deploy | push code to an environment | We deployed the fix to production. |
+| fetch | get data | The client fetches the user profile. |
+| parse | interpret data | The service parses the JSON payload. |
+| render | display UI | The component renders the empty state. |
+| persist | save durably | We persist the session in Redis. |
+| trigger | set off an action | This event triggers a notification. |
+| validate | check that data is correct | The API validates the request body. |
+| mock | simulate a dependency | We mock the payment provider in tests. |
+| retry | try again | The job retries after five minutes. |
+| throttle | limit frequency | We throttle requests from the same IP. |
+| debounce | delay execution until input stops | The search input is debounced. |
+| deprecate | mark as obsolete | We deprecated the old endpoint. |
+| migrate | move to a new version or system | We migrated the service to Node 20. |
+| reproduce | make a bug happen again on purpose | I cannot reproduce the bug locally. |
+| investigate | look into a problem | I am investigating the root cause. |
+| unblock | remove an obstacle | This change should unblock the release. |
+| ship | deliver / launch | We can ship this behind a feature flag. |
+| roll out | release gradually | We will roll it out to 10% of users first. |
+| roll back | revert a deployment | We rolled back because errors spiked. |
+| clean up | tidy up, remove leftovers | I cleaned up unused imports. |
 
-## 3. Frases listas para usar
+## 3. Ready-to-use phrases
 
 1. I pushed the latest changes to the feature branch.
 2. The PR is ready for review.
@@ -94,48 +94,48 @@ Este es el bloque más importante porque concentra las palabras que llevan el si
 29. The fix is deployed to staging and ready for QA.
 30. I added logging to make the failure easier to diagnose.
 
-## 4. Patrones de frase por intención
+## 4. Phrase patterns by intent
 
-| Intención | Patrón | Ejemplo |
+| Intent | Pattern | Example |
 | --- | --- | --- |
-| Reportar estado | X is passing/failing. | The pipeline is passing now. |
-| Explicar causa | X fails because Y. | The build fails because the snapshot is outdated. |
-| Explicar impacto | This affects X. | This affects users who sign in with Google. |
-| Pedir acción | Could you X? | Could you review the migration? |
-| Reducir riesgo | We should X before Y. | We should test this in staging before production. |
-| Proponer alternativa | Another option is to X. | Another option is to cache the response. |
-| Confirmar alcance | This only changes X. | This only changes the error message. |
-| Marcar incertidumbre | It looks like X. | It looks like a caching issue. |
+| Report status | X is passing/failing. | The pipeline is passing now. |
+| Explain a cause | X fails because Y. | The build fails because the snapshot is outdated. |
+| Explain impact | This affects X. | This affects users who sign in with Google. |
+| Request action | Could you X? | Could you review the migration? |
+| Reduce risk | We should X before Y. | We should test this in staging before production. |
+| Propose an alternative | Another option is to X. | Another option is to cache the response. |
+| Confirm scope | This only changes X. | This only changes the error message. |
+| Signal uncertainty | It looks like X. | It looks like a caching issue. |
 
-## 5. Mensajes técnicos completos
+## 5. Complete technical messages
 
-### Bug report corto
+### Short bug report
 
 The checkout endpoint returns a 500 when the cart contains a discounted item. I can reproduce it locally with the attached payload. The logs show a null reference in the pricing service. I think the discount field is missing from the mock response.
 
-### Actualización de PR
+### PR update
 
 This PR adds validation for the signup payload, updates the error messages, and adds unit tests for missing email and invalid password cases. There are no database changes. The pipeline is green and the change is backward compatible.
 
-### Incidente
+### Incident
 
 After the latest deployment, error rates increased on the payment endpoint. We rolled back the release and the errors returned to normal. The likely cause is the new retry logic, which sends duplicate requests when the provider times out.
 
-### Deuda técnica
+### Technical debt
 
 The current implementation works, but it is difficult to extend because validation, parsing, and persistence are mixed in the same function. We should split the logic into smaller units before adding more payment methods.
 
-## 6. Mini diccionario de confusiones comunes
+## 6. Mini dictionary of common confusions
 
-| No digas | Di | Por qué |
+| Don't say | Say | Why |
 | --- | --- | --- |
-| I uploaded the code to production. | I deployed the code to production. | `Deploy` es el verbo natural para producción. |
-| The test is red. | The test is failing. | `Red` se entiende, pero `failing` es más claro. |
-| I made a PR. | I opened a PR. | `Open a PR` es la colocación común. |
-| I will correct the bug. | I will fix the bug. | `Fix` es más natural en software. |
-| The deploy broke production. | The deployment caused a production issue. | Más profesional y preciso. |
-| I have a doubt. | I have a question. | `Doubt` suele sonar a desconfianza. |
-| The page does not charge. | The page does not load. | `Load`, no `charge`. |
-| I revised your code. | I reviewed your code. | `Review` para code review. |
-| The code has debts. | The code has technical debt. | Es una frase fija. |
-| I will actualize the package. | I will update the package. | `Update`, no `actualize`. |
+| I uploaded the code to production. | I deployed the code to production. | `Deploy` is the natural verb for production. |
+| The test is red. | The test is failing. | `Red` is understood, but `failing` is clearer. |
+| I made a PR. | I opened a PR. | `Open a PR` is the common collocation. |
+| I will correct the bug. | I will fix the bug. | `Fix` is more natural in software. |
+| The deploy broke production. | The deployment caused a production issue. | More professional and precise. |
+| I have a doubt. | I have a question. | `Doubt` often sounds like distrust. |
+| The page does not charge. | The page does not load. | `Charge` is about money or batteries; pages `load`. |
+| I revised your code. | I reviewed your code. | Use `review` for code review. |
+| The code has debts. | The code has technical debt. | It is a fixed phrase. |
+| I will actualize the package. | I will update the package. | `Actualize` means "make real"; use `update` for new versions. |

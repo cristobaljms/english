@@ -40,9 +40,9 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
 
   return (
     <div className="mx-auto w-full max-w-7xl px-3 py-4 sm:px-6 sm:py-8 lg:px-8">
-      <nav aria-label="Ruta de navegación" className="flex flex-wrap items-center gap-2 text-sm text-[var(--text-secondary)]">
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-[var(--text-secondary)]">
         <Link href={GUIDES_HOME_HREF} className="font-semibold text-[var(--accent)]">
-          Guías
+          Guides
         </Link>
         <span aria-hidden="true">/</span>
         <Link href={guideModuleHref(module.id)} className="font-semibold text-[var(--accent)]">
@@ -57,7 +57,7 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
       <div className="mt-5 grid min-w-0 gap-6 lg:grid-cols-[280px_minmax(0,1fr)] lg:items-start">
         <details className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 lg:hidden">
           <summary className="cursor-pointer text-sm font-semibold text-[var(--text-primary)]">
-            Capítulos y contenido de este capítulo
+            Chapters and contents of this chapter
           </summary>
           <div className="mt-4">
             <GuideChapterNav module={module} currentSlug={chapter.slug} sections={tocSections} />
@@ -79,7 +79,7 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
           {relatedPractice.length > 0 ? (
             <section aria-labelledby="related-practice" className="mt-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
               <h2 id="related-practice" className="text-lg font-semibold text-[var(--text-primary)]">
-                Práctica relacionada
+                Related practice
               </h2>
               <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                 {relatedPractice.map((section) => (
@@ -97,13 +97,13 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
             </section>
           ) : null}
 
-          <nav aria-label="Capítulos anterior y siguiente" className="mt-6 grid gap-3 sm:grid-cols-2">
+          <nav aria-label="Previous and next chapters" className="mt-6 grid gap-3 sm:grid-cols-2">
             {previous ? (
               <Link
                 href={guideChapterHref(module.id, previous.slug)}
                 className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-5 py-4 transition hover:border-[var(--accent)]"
               >
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">Anterior</span>
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">Previous</span>
                 <span className="mt-1 block font-semibold text-[var(--text-primary)]">{previous.title}</span>
               </Link>
             ) : (
@@ -114,7 +114,7 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
                 href={guideChapterHref(module.id, next.slug)}
                 className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-5 py-4 text-left transition hover:border-[var(--accent)] sm:text-right"
               >
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">Siguiente</span>
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">Next</span>
                 <span className="mt-1 block font-semibold text-[var(--text-primary)]">{next.title}</span>
               </Link>
             ) : (

@@ -1,96 +1,96 @@
-# PARTE II: MODALES AVANZADOS
+# PART II: ADVANCED MODALS
 
 ## 1. Advanced Modal Uses
 
-### **Must vs Have to (Matices Avanzados)**
+### **Must vs Have to (Advanced Nuances)**
 
-**Must:** Obligación interna, deducción lógica, reglas escritas.
-**Have to:** Obligación externa, necesidad objetiva.
+**Must:** Internal obligation, logical deduction, written rules.
+**Have to:** External obligation, objective necessity.
 
-**Ejemplos:**
+**Examples:**
 
-1. I **must** finish this today. (Obligación personal)
-2. I **have to** work tomorrow. (Obligación externa - mi jefe lo requiere)
-3. You **must** be tired. (Deducción - 90% seguro)
-4. Students **must** wear uniforms. (Regla escrita)
+1. I **must** finish this today. (Personal obligation)
+2. I **have to** work tomorrow. (External obligation - my boss requires it)
+3. You **must** be tired. (Deduction - 90% sure)
+4. Students **must** wear uniforms. (Written rule)
 
 ### **Should vs Ought to vs Had better**
 
-**Should:** Consejo general, expectativa.
-**Ought to:** Consejo más formal, obligación moral.
-**Had better:** Advertencia, consecuencia negativa si no se hace.
+**Should:** General advice, expectation.
+**Ought to:** More formal advice, moral obligation.
+**Had better:** Warning; something bad will happen if you don't do it.
 
-**Ejemplos:**
+**Examples:**
 
-1. You **should** study more. (Consejo general)
-2. You **ought to** respect your elders. (Obligación moral)
-3. You **had better** hurry, or you'll be late. (Advertencia - hay consecuencia)
+1. You **should** study more. (General advice)
+2. You **ought to** respect your elders. (Moral obligation)
+3. You **had better** hurry, or you'll be late. (Warning - there is a consequence)
 
-### **May vs Might (Matices)**
+### **May vs Might (Nuances)**
 
-**May:** Posibilidad más probable (50%), permiso formal.
-**Might:** Posibilidad menos probable (30%), sugerencia cortés.
+**May:** More likely possibility (50%), formal permission.
+**Might:** Less likely possibility (30%), polite suggestion.
 
-**Ejemplos:**
+**Examples:**
 
-1. It **may** rain later. (50% probable)
-2. It **might** rain later. (30% probable)
-3. **May** I come in? (Permiso formal)
-4. You **might** want to check this. (Sugerencia cortés)
+1. It **may** rain later. (50% likely)
+2. It **might** rain later. (30% likely)
+3. **May** I come in? (Formal permission)
+4. You **might** want to check this. (Polite suggestion)
 
-### **Can vs Could vs Be able to (Avanzado)**
+### **Can vs Could vs Be able to (Advanced)**
 
-**Can:** Habilidad presente, permiso informal.
-**Could:** Habilidad pasada, posibilidad, cortesía.
-**Be able to:** Usado cuando "can" no es gramaticalmente posible.
+**Can:** Present ability, informal permission.
+**Could:** Past ability, possibility, politeness.
+**Be able to:** Used when "can" is not grammatically possible.
 
-**Ejemplos:**
+**Examples:**
 
-1. I **can** speak English. (Habilidad presente)
-2. When I was young, I **could** run fast. (Habilidad pasada)
-3. I **will be able to** help you tomorrow. (Futuro - no se puede usar "can")
-4. I **have been able to** solve the problem. (Present Perfect - no se puede usar "can")
+1. I **can** speak English. (Present ability)
+2. When I was young, I **could** run fast. (Past ability)
+3. I **will be able to** help you tomorrow. (Future - "can" is not possible here)
+4. I **have been able to** solve the problem. (Present Perfect - "can" is not possible here)
 
 ---
 
-## 2. Modal Perfects Avanzados
+## 2. Advanced Modal Perfects
 
-### **Should have / Ought to have (Arrepentimiento y Crítica)**
+### **Should have / Ought to have (Regret and Criticism)**
 
-**Ejemplos:**
+**Examples:**
 
-1. You **should have studied** harder. (Crítica/arrepentimiento)
-2. I **ought to have called** you earlier. (Arrepentimiento)
+1. You **should have studied** harder. (Criticism/regret)
+2. I **ought to have called** you earlier. (Regret)
 3. They **shouldn't have left** so early.
 
-### **Could have / Might have (Posibilidades Pasadas)**
+### **Could have / Might have (Past Possibilities)**
 
-**Could have:** Posibilidad que no se realizó, habilidad pasada no usada.
-**Might have:** Posibilidad incierta en el pasado.
+**Could have:** A possibility that didn't happen; an ability in the past that wasn't used.
+**Might have:** An uncertain possibility in the past.
 
-**Ejemplos:**
+**Examples:**
 
-1. I **could have helped** you. (Tenía la capacidad pero no lo hice)
-2. You **could have told** me! (Era posible pero no lo hiciste)
-3. She **might have forgotten**. (Posible pero incierto)
-4. He **might have been** there. (No estoy seguro)
+1. I **could have helped** you. (I was able to, but I didn't)
+2. You **could have told** me! (It was possible, but you didn't)
+3. She **might have forgotten**. (Possible but uncertain)
+4. He **might have been** there. (I'm not sure)
 
 ### **Needn't have / Didn't need to**
 
-**Needn't have:** Hiciste algo pero no era necesario.
-**Didn't need to:** No era necesario (puede que lo hayas hecho o no).
+**Needn't have:** You did something, but it wasn't necessary.
+**Didn't need to:** It wasn't necessary (you may or may not have done it).
 
-**Ejemplos:**
+**Examples:**
 
-1. You **needn't have bought** flowers. (Las compraste pero no era necesario)
-2. I **didn't need to** buy milk. (No era necesario - puede que lo haya comprado o no)
+1. You **needn't have bought** flowers. (You bought them, but it wasn't necessary)
+2. I **didn't need to** buy milk. (It wasn't necessary - I may or may not have bought it)
 
-### **Would have (Condicionales y Cortesía Pasada)**
+### **Would have (Conditionals and Past Politeness)**
 
-**Ejemplos:**
+**Examples:**
 
 1. I **would have helped** if you had asked. (Third Conditional)
-2. I **would have liked** to come. (Cortesía - deseaba pero no pude)
+2. I **would have liked** to come. (Politeness - I wanted to, but I couldn't)
 
 ---
 
@@ -98,57 +98,57 @@
 
 ### **Had better**
 
-Advertencia con consecuencia negativa.
+A warning with a negative consequence.
 
-**Ejemplos:**
+**Examples:**
 
 1. You **had better** study, or you'll fail.
 2. We **had better** leave now, or we'll be late.
-3. **Hadn't** you **better** call her? (Interrogativo)
+3. **Hadn't** you **better** call her? (Question form)
 
 ### **Be supposed to**
 
-Expectativa, obligación, planes.
+Expectation, obligation, plans.
 
-**Ejemplos:**
+**Examples:**
 
-1. You **are supposed to** be here at 9. (Obligación/expectativa)
-2. I **was supposed to** call you yesterday. (Plan que no se cumplió)
-3. This **is supposed to** be easy. (Se espera que sea fácil)
+1. You **are supposed to** be here at 9. (Obligation/expectation)
+2. I **was supposed to** call you yesterday. (A plan that didn't happen)
+3. This **is supposed to** be easy. (It is expected to be easy)
 
 ### **Be meant to**
 
-Destinado a, se supone que.
+Intended or destined to; what is expected to happen.
 
-**Ejemplos:**
+**Examples:**
 
 1. This **was meant to** be a surprise.
-2. I **was meant to** be a doctor. (Destino que no se cumplió)
+2. I **was meant to** be a doctor. (A destiny that didn't come true)
 
 ### **Be to**
 
-Formal, planes oficiales, órdenes.
+Formal: official plans, orders.
 
-**Ejemplos:**
+**Examples:**
 
-1. The Prime Minister **is to** visit next week. (Plan oficial)
-2. You **are to** report immediately. (Orden formal)
-3. The meeting **was to** start at 10. (Plan que no se cumplió)
+1. The Prime Minister **is to** visit next week. (Official plan)
+2. You **are to** report immediately. (Formal order)
+3. The meeting **was to** start at 10. (A plan that didn't happen)
 
 ### **Be bound to**
 
-Seguro que va a pasar.
+Something is certain to happen.
 
-**Ejemplos:**
+**Examples:**
 
-1. It's **bound to** rain. (Seguro que lloverá)
-2. He's **bound to** succeed. (Seguro que tendrá éxito)
+1. It's **bound to** rain. (It will definitely rain)
+2. He's **bound to** succeed. (He is sure to succeed)
 
 ### **Be likely to / Unlikely to**
 
-Probabilidad.
+Probability.
 
-**Ejemplos:**
+**Examples:**
 
-1. It's **likely to** rain. (Probable que llueva)
-2. She's **unlikely to** come. (Poco probable que venga)
+1. It's **likely to** rain. (Rain is probable)
+2. She's **unlikely to** come. (She probably won't come)

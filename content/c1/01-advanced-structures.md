@@ -1,16 +1,16 @@
-# PARTE I: ESTRUCTURAS AVANZADAS
+# PART I: ADVANCED STRUCTURES
 
-## 1. Inversion (Inversión)
+## 1. Inversion
 
-La inversión es una estructura avanzada donde se invierte el orden normal sujeto-verbo para dar énfasis o crear un efecto estilístico.
+Inversion is an advanced structure in which the normal subject-verb order is reversed to add emphasis or create a stylistic effect.
 
-### **Inversión con "Never", "Rarely", "Seldom", "Hardly", "Scarcely", "Little"**
+### **Inversion with "Never", "Rarely", "Seldom", "Hardly", "Scarcely", "Little"**
 
-Cuando estas palabras negativas o de frecuencia baja están al inicio de la frase, se invierte el orden.
+When one of these negative or low-frequency words comes at the start of the sentence, the auxiliary moves in front of the subject.
 
-* **Fórmula:** `[Palabra negativa] + [Auxiliar] + [Sujeto] + [Verbo principal]`
+* **Formula:** `[Negative word] + [Auxiliary] + [Subject] + [Main verb]`
 
-**Ejemplos:**
+**Examples:**
 
 1. **Never** **have I seen** such a beautiful sunset.
 2. **Rarely** **does she make** mistakes.
@@ -18,29 +18,29 @@ Cuando estas palabras negativas o de frecuencia baja están al inicio de la fras
 4. **Hardly** **had I arrived** when it started raining.
 5. **Little** **did I know** what was about to happen.
 
-### **Inversión con "Not only", "Not until", "No sooner"**
+### **Inversion with "Not only", "Not until", "No sooner"**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Not only** **did he finish** the project, but he also exceeded expectations.
 2. **Not until** **did I arrive** did I realize the problem.
 3. **No sooner** **had she left** than the phone rang.
 4. **Not only** **is he talented**, but he's also very dedicated.
 
-### **Inversión con "Only"**
+### **Inversion with "Only"**
 
-Cuando "only" está seguido de una expresión de tiempo, lugar o manera al inicio de la frase.
+Used when "only" is followed by an expression of time, place or manner at the start of the sentence.
 
-**Ejemplos:**
+**Examples:**
 
 1. **Only then** **did I understand** the situation.
 2. **Only after** **finishing** the exam **did I feel** relieved.
 3. **Only in London** **have I seen** such diversity.
 4. **Only by working hard** **can you achieve** your goals.
 
-### **Inversión con "So", "Such", "Neither", "Nor"**
+### **Inversion with "So", "Such", "Neither", "Nor"**
 
-**Ejemplos:**
+**Examples:**
 
 1. She loves music, and **so do I**.
 2. He didn't come, and **neither did she**.
@@ -48,11 +48,11 @@ Cuando "only" está seguido de una expresión de tiempo, lugar o manera al inici
 4. **So beautiful was** the painting that everyone stopped to admire it.
 5. **Such was** the impact of the news that the market crashed.
 
-### **Inversión con Condicionales (Formal)**
+### **Inversion in Conditionals (Formal)**
 
-En condicionales formales, especialmente en escritura académica.
+Used in formal conditionals, especially in academic writing.
 
-**Ejemplos:**
+**Examples:**
 
 1. **Had I known**, I would have helped. (= If I had known)
 2. **Were I** you, I would accept the offer. (= If I were you)
@@ -60,27 +60,27 @@ En condicionales formales, especialmente en escritura académica.
 
 ---
 
-## 2. Cleft Sentences (Oraciones Escindidas)
+## 2. Cleft Sentences
 
-Las cleft sentences dividen una oración en dos partes para dar énfasis a un elemento específico.
+Cleft sentences split a sentence into two parts to put the focus on one specific element.
 
 ### **It-Cleft Sentences**
 
-* **Fórmula:** `It + be + [Elemento enfatizado] + that/who/which + [Resto]`
+* **Formula:** `It + be + [Emphasized element] + that/who/which + [Rest of the sentence]`
 
-**Ejemplos:**
+**Examples:**
 
-1. **It was** John **who** called you. (Enfatiza que fue John, no otra persona)
-2. **It was** yesterday **that** I saw her. (Enfatiza el tiempo)
+1. **It was** John **who** called you. (Stresses that it was John, not someone else)
+2. **It was** yesterday **that** I saw her. (Stresses the time)
 3. **It is** the quality **that** matters, not the price.
 4. **It was** in Paris **that** they first met.
 5. **It's** not the money **that** I care about.
 
 ### **What-Cleft Sentences (Pseudo-Cleft)**
 
-* **Fórmula:** `What + [Verbo] + be + [Elemento enfatizado]`
+* **Formula:** `What + [Verb] + be + [Emphasized element]`
 
-**Ejemplos:**
+**Examples:**
 
 1. **What** I need **is** more time.
 2. **What** surprised me **was** his reaction.
@@ -90,7 +90,7 @@ Las cleft sentences dividen una oración en dos partes para dar énfasis a un el
 
 ### **All-Cleft Sentences**
 
-**Ejemplos:**
+**Examples:**
 
 1. **All** I want **is** to be happy.
 2. **All** we need **is** a little patience.
@@ -98,37 +98,37 @@ Las cleft sentences dividen una oración en dos partes para dar énfasis a un el
 
 ### **The Thing / The Person / The Place**
 
-**Ejemplos:**
+**Examples:**
 
 1. **The thing** I hate most **is** waiting.
 2. **The person** who called **was** my boss.
-3. **The place** where we met **was** a café.
+3. **The place** where we met **was** a cafe.
 
 ---
 
 ## 3. Advanced Conditionals
 
-### **Mixed Conditionals (Avanzados)**
+### **Mixed Conditionals (Advanced)**
 
-Ya vimos Mixed Conditionals básicos. Aquí están las variaciones más complejas:
+We have already covered basic mixed conditionals. Here are the more complex variations:
 
-**Tipo 1: Past → Present**
+**Type 1: Past → Present**
 - If I **had studied** medicine, I **would be** a doctor now.
 
-**Tipo 2: Present → Past**
+**Type 2: Present → Past**
 - If I **were** better at languages, I **would have gotten** that job.
 
-**Tipo 3: Past → Future**
+**Type 3: Past → Future**
 - If she **hadn't missed** the train, she **would be** arriving now.
 
-**Tipo 4: Present → Future**
+**Type 4: Present → Future**
 - If I **knew** the answer, I **would tell** you tomorrow.
 
-### **Inverted Conditionals (Sin "If")**
+### **Inverted Conditionals (Without "If")**
 
-En estilo formal, se puede omitir "if" usando inversión.
+In formal style, you can drop "if" by using inversion.
 
-**Ejemplos:**
+**Examples:**
 
 1. **Had I known**, I would have helped. (= If I had known)
 2. **Were it not** for your help, I would have failed. (= If it were not)
@@ -137,20 +137,20 @@ En estilo formal, se puede omitir "if" usando inversión.
 
 ### **As if / As though**
 
-Para comparaciones hipotéticas.
+Used for hypothetical comparisons.
 
-**Ejemplos:**
+**Examples:**
 
-1. He acts **as if** he **knew** everything. (Pero no lo sabe)
-2. She talks **as though** she **had been** there. (Pero no estuvo)
-3. It looks **as if** it **is going to** rain. (Posiblemente sí)
+1. He acts **as if** he **knew** everything. (But he doesn't)
+2. She talks **as though** she **had been** there. (But she wasn't)
+3. It looks **as if** it **is going to** rain. (It probably will)
 4. He behaved **as if** nothing **had happened**.
 
 ### **Provided that / Providing that / As long as / So long as**
 
-Condiciones más formales.
+More formal ways of stating a condition.
 
-**Ejemplos:**
+**Examples:**
 
 1. I'll help you **provided that** you promise to study.
 2. **As long as** you're happy, I'm happy.
@@ -159,7 +159,7 @@ Condiciones más formales.
 
 ### **Unless / Otherwise / Or else**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Unless** you study, you won't pass. (= If you don't study)
 2. Study hard; **otherwise**, you'll fail.
@@ -167,46 +167,46 @@ Condiciones más formales.
 
 ---
 
-## 4. Subjunctive Mood (Subjuntivo)
+## 4. Subjunctive Mood
 
-El subjuntivo expresa deseos, recomendaciones, sugerencias y situaciones hipotéticas.
+The subjunctive expresses wishes, recommendations, suggestions and hypothetical situations.
 
-### **Subjunctive con "Wish"**
+### **Subjunctive with "Wish"**
 
-Ya lo vimos, pero aquí está la versión avanzada:
+We have seen this before; here is the advanced version:
 
-**Ejemplos:**
+**Examples:**
 
-1. I wish I **were** taller. (No "was" - aunque en inglés moderno "was" se acepta)
+1. I wish I **were** taller. (Not "was" - although "was" is accepted in modern informal English)
 2. I wish she **were** here. (Formal: were)
-3. I wish I **had studied** harder. (Pasado)
-4. I wish it **would** stop raining. (Futuro/queja)
+3. I wish I **had studied** harder. (Past)
+4. I wish it **would** stop raining. (Future/complaint)
 
-### **Subjunctive con Verbos de Recomendación**
+### **Subjunctive with Verbs of Recommendation**
 
-Después de verbos como suggest, recommend, insist, demand, require, etc.
+Used after verbs such as suggest, recommend, insist, demand, require, etc.
 
-**Ejemplos:**
+**Examples:**
 
-1. I **suggest** that he **be** present. (No "is")
-2. She **recommended** that I **take** the course. (No "took")
+1. I **suggest** that he **be** present. (Not "is")
+2. She **recommended** that I **take** the course. (Not "took")
 3. They **insisted** that we **stay** longer.
 4. The rules **require** that all students **be** on time.
 5. I **demand** that you **leave** immediately.
 
-### **Subjunctive con "It's important/essential/necessary that"**
+### **Subjunctive with "It's important/essential/necessary that"**
 
-**Ejemplos:**
+**Examples:**
 
 1. **It's important that** he **be** informed.
 2. **It's essential that** we **arrive** on time.
 3. **It's necessary that** all documents **be** signed.
 
-### **Subjunctive con "If I were you" / "If it were not for"**
+### **Subjunctive with "If I were you" / "If it were not for"**
 
-**Ejemplos:**
+**Examples:**
 
-1. **If I were** you, I would accept. (No "was")
+1. **If I were** you, I would accept. (Not "was")
 2. **If it were not for** your help, I would have failed.
 3. **Were I** in your position, I would reconsider.
 
@@ -214,11 +214,11 @@ Después de verbos como suggest, recommend, insist, demand, require, etc.
 
 ## 5. Advanced Passive Structures
 
-### **Passive con "Get"**
+### **Passive with "Get"**
 
-Más informal que "be", enfatiza la acción o el cambio de estado.
+More informal than "be"; it emphasizes the action or the change of state.
 
-**Ejemplos:**
+**Examples:**
 
 1. I **got promoted** last month.
 2. The window **got broken** during the storm.
@@ -227,7 +227,7 @@ Más informal que "be", enfatiza la acción o el cambio de estado.
 
 ### **Passive Infinitive**
 
-**Ejemplos:**
+**Examples:**
 
 1. The project needs **to be completed** by Friday.
 2. This problem has **to be solved** immediately.
@@ -235,7 +235,7 @@ Más informal que "be", enfatiza la acción o el cambio de estado.
 
 ### **Passive Gerund**
 
-**Ejemplos:**
+**Examples:**
 
 1. I don't like **being interrupted**.
 2. She avoided **being seen** by her ex.
@@ -243,19 +243,19 @@ Más informal que "be", enfatiza la acción o el cambio de estado.
 
 ### **Have/Get Something Done (Causative Passive)**
 
-Expresa que alguien hace algo por ti (o que algo te pasa).
+Shows that someone else does something for you (or that something happens to you).
 
-**Ejemplos:**
+**Examples:**
 
-1. I **had** my car **repaired**. (Alguien lo reparó por mí)
-2. She **got** her hair **cut**. (Alguien se lo cortó)
+1. I **had** my car **repaired**. (Someone repaired it for me)
+2. She **got** her hair **cut**. (Someone cut it for her)
 3. We **had** the house **painted** last year.
 4. He **got** his computer **fixed**.
 5. I need **to have** my passport **renewed**.
 
 ### **Passive Reporting Structures**
 
-**Ejemplos:**
+**Examples:**
 
 1. **It is said that** he is very rich. → He **is said to be** very rich.
 2. **It is believed that** the painting is authentic. → The painting **is believed to be** authentic.
@@ -266,20 +266,20 @@ Expresa que alguien hace algo por ti (o que algo te pasa).
 
 ## 6. Ellipsis and Substitution
 
-### **Ellipsis (Omisión de palabras)**
+### **Ellipsis (Leaving Out Words)**
 
-Se omiten palabras que ya se entendieron del contexto.
+Words that are already clear from the context are left out.
 
-**Ejemplos:**
+**Examples:**
 
 1. A: Are you coming? B: Yes, I am [coming].
 2. She can speak French, and he can [speak French] too.
 3. I'll help if you want [me to help].
 4. A: Who called? B: John [called].
 
-### **Substitution con "So", "Not", "Do", "One"**
+### **Substitution with "So", "Not", "Do", "One"**
 
-**Ejemplos:**
+**Examples:**
 
 1. A: Do you think it will rain? B: I think **so**. (= I think it will rain)
 2. A: Will you come? B: I hope **not**. (= I hope I won't come)
@@ -288,9 +288,9 @@ Se omiten palabras que ya se entendieron del contexto.
 5. I need a pen. Do you have **one**? (= a pen)
 6. These shoes are old. I need new **ones**. (= new shoes)
 
-### **Substitution con "That", "Those"**
+### **Substitution with "That", "Those"**
 
-**Ejemplos:**
+**Examples:**
 
 1. The weather in Spain is better than **that** in England. (= the weather)
 2. The prices here are higher than **those** in other shops. (= the prices)

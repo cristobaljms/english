@@ -6,7 +6,7 @@ describe('guide routes', () => {
   it('builds module and chapter hrefs under the guides home', () => {
     expect(GUIDES_HOME_HREF).toBe('/reference/guides');
     expect(guideModuleHref('b1')).toBe('/reference/guides/b1');
-    expect(guideChapterHref('b1', 'modales-basicos')).toBe('/reference/guides/b1/modales-basicos');
+    expect(guideChapterHref('b1', 'basic-modals')).toBe('/reference/guides/b1/basic-modals');
   });
 
   it('produces a href for every manifest chapter', () => {

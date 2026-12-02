@@ -41,9 +41,9 @@ export default async function ModulePage({ params }: ModulePageProps) {
     <div className="min-h-screen bg-[var(--page-bg)] text-[var(--text-primary)]">
       <AppHeader />
       <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
-        <nav aria-label="Ruta de navegación" className="text-sm text-[var(--text-secondary)]">
+        <nav aria-label="Breadcrumb" className="text-sm text-[var(--text-secondary)]">
           <Link href="/" className="font-semibold text-[var(--accent)]">
-            Todos los módulos
+            All modules
           </Link>
           <span aria-hidden="true"> / </span>
           <span aria-current="page" className="text-[var(--text-primary)]">
@@ -53,7 +53,7 @@ export default async function ModulePage({ params }: ModulePageProps) {
 
         <section className="my-8 max-w-4xl">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[var(--accent-text)]">
-            {learningModule.kind === 'cefr' ? `Nivel ${learningModule.level}` : 'Módulo profesional'}
+            {learningModule.kind === 'cefr' ? `Level ${learningModule.level}` : 'Professional module'}
           </p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">{learningModule.title}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">{learningModule.description}</p>
@@ -63,8 +63,8 @@ export default async function ModulePage({ params }: ModulePageProps) {
           <PracticeCatalog sections={sections} topics={topics} />
         ) : (
           <div className="rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--surface)] p-8 text-center">
-            <h2 className="text-lg font-semibold text-[var(--text-primary)]">Próximamente</h2>
-            <p className="mt-2 text-sm text-[var(--text-secondary)]">Estamos preparando las secciones de este módulo.</p>
+            <h2 className="text-lg font-semibold text-[var(--text-primary)]">Coming soon</h2>
+            <p className="mt-2 text-sm text-[var(--text-secondary)]">We are preparing the sections for this module.</p>
           </div>
         )}
       </main>

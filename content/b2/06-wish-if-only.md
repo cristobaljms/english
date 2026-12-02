@@ -1,53 +1,53 @@
-# PARTE VII: WISH / IF ONLY
+# PART VII: WISH / IF ONLY
 
-**Wish** y **If only** se usan para expresar deseos, arrepentimientos y situaciones que quisiéramos que fueran diferentes.
+**Wish** and **If only** are used to express wishes, regrets, and situations we would like to be different.
 
-## Wish + Past Simple (Deseos sobre el Presente)
+## Wish + Past Simple (Wishes About the Present)
 
-Para expresar que quisiéramos que algo fuera diferente ahora.
+Use it to say that you would like something to be different right now.
 
-* **Fórmula:** `I wish + Past Simple`
-* **Ejemplos:**
-1. I **wish** I **had** more time. (Pero no tengo tiempo ahora)
-2. I **wish** I **knew** how to code. (Pero no sé)
-3. I **wish** she **were** here. (Pero no está)
-4. I **wish** it **wasn't** so cold. (Pero hace frío)
-5. I **wish** I **could** speak fluently. (Pero no puedo)
+* **Formula:** `I wish + Past Simple`
+* **Examples:**
+1. I **wish** I **had** more time. (But I don't have time now.)
+2. I **wish** I **knew** how to code. (But I don't know how.)
+3. I **wish** she **were** here. (But she isn't.)
+4. I **wish** it **wasn't** so cold. (But it is cold.)
+5. I **wish** I **could** speak fluently. (But I can't.)
 
-**Nota:** Se usa "were" para todas las personas (aunque "was" también se acepta en inglés moderno).
+**Note:** "Were" is used for every person (although "was" is also accepted in modern English).
 
-## Wish + Past Perfect (Arrepentimientos sobre el Pasado)
+## Wish + Past Perfect (Regrets About the Past)
 
-Para expresar arrepentimiento sobre algo que pasó o no pasó.
+Use it to express regret about something that happened or didn't happen.
 
-* **Fórmula:** `I wish + Past Perfect`
-* **Ejemplos:**
-1. I **wish** I **had studied** harder. (Pero no estudié)
-2. I **wish** I **hadn't said** that. (Pero lo dije)
-3. I **wish** she **had told** me the truth. (Pero no lo hizo)
-4. I **wish** we **hadn't missed** the train. (Pero lo perdimos)
-5. I **wish** I **had taken** that job. (Pero no lo tomé)
+* **Formula:** `I wish + Past Perfect`
+* **Examples:**
+1. I **wish** I **had studied** harder. (But I didn't study.)
+2. I **wish** I **hadn't said** that. (But I said it.)
+3. I **wish** she **had told** me the truth. (But she didn't.)
+4. I **wish** we **hadn't missed** the train. (But we missed it.)
+5. I **wish** I **had taken** that job. (But I didn't take it.)
 
-## Wish + Would (Deseos sobre el Futuro o Quejas)
+## Wish + Would (Wishes About the Future or Complaints)
 
-Para expresar deseos sobre el futuro o quejas sobre situaciones que queremos que cambien.
+Use it to express wishes about the future or to complain about situations you want to change.
 
-* **Fórmula:** `I wish + Would`
-* **Ejemplos:**
-1. I **wish** it **would** stop raining. (Queja sobre el clima)
-2. I **wish** you **would** listen to me. (Queja sobre comportamiento)
-3. I **wish** they **would** arrive soon. (Deseo sobre el futuro)
-4. I **wish** the bus **would** come. (Queja/espera)
+* **Formula:** `I wish + Would`
+* **Examples:**
+1. I **wish** it **would** stop raining. (Complaint about the weather)
+2. I **wish** you **would** listen to me. (Complaint about someone's behavior)
+3. I **wish** they **would** arrive soon. (Wish about the future)
+4. I **wish** the bus **would** come. (Complaint/waiting)
 
-**Nota:** No se usa "I wish I would..." (no tiene sentido desear algo de uno mismo).
+**Note:** We don't say "I wish I would..." (it makes no sense to wish this about your own behavior).
 
 ## If Only
 
-**If only** funciona igual que "wish" pero es más enfático y emocional.
+**If only** works the same way as "wish", but it is more emphatic and emotional.
 
-**Ejemplos:**
+**Examples:**
 
-1. **If only** I **had** more money! (Más enfático que "I wish")
-2. **If only** I **had studied** harder! (Arrepentimiento más fuerte)
-3. **If only** it **would** stop raining! (Queja más intensa)
-4. **If only** she **were** here! (Deseo más emocional)
+1. **If only** I **had** more money! (More emphatic than "I wish")
+2. **If only** I **had studied** harder! (Stronger regret)
+3. **If only** it **would** stop raining! (More intense complaint)
+4. **If only** she **were** here! (More emotional wish)

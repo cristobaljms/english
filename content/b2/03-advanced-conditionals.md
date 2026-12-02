@@ -1,26 +1,26 @@
-# PARTE IV: CONDICIONALES
+# PART IV: CONDITIONALS
 
-## 3. Second Conditional (Hipótesis/Imaginación)
+## 3. Second Conditional (Hypothesis/Imagination)
 
-Situaciones imaginarias en el presente o futuro (Lo que harías si ganaras la lotería).
+Imaginary situations in the present or future (what you would do if you won the lottery).
 
-* **Fórmula:** `If + Past Simple, ... Would + Verbo Base`
-* **Ejemplos:**
+* **Formula:** `If + Past Simple, ... Would + Base verb`
+* **Examples:**
 1. If I **won** the lottery, I **would travel** the world.
-2. If I **were** you, I **would buy** that laptop. (Nota: Se usa "were" para todas las personas).
+2. If I **were** you, I **would buy** that laptop. (Note: "were" is used for every person.)
 3. She **would be** happier if she **lived** near the beach.
 4. If they **had** more time, they **would join** the gym.
 5. What **would** you **do** if you **saw** a ghost?
 
 ---
 
-## 4. Third Conditional (Arrepentimiento/Pasado Imposible)
+## 4. Third Conditional (Regret/Impossible Past)
 
-Cosas que NO pasaron en el pasado y sus consecuencias imaginarias.
+Things that did NOT happen in the past and their imaginary consequences.
 
-* **Fórmula:** `If + Past Perfect, ... Would have + Verbo Participio`
-* **Ejemplos:**
-1. If I **had studied** more, I **would have passed** the test. (Pero no estudié y reprobé).
+* **Formula:** `If + Past Perfect, ... Would have + Past participle`
+* **Examples:**
+1. If I **had studied** more, I **would have passed** the test. (But I didn't study, and I failed.)
 2. We **would have arrived** on time if we **hadn't missed** the bus.
 3. If she **had told** me the truth, I **wouldn't have been** so angry.
 4. If you **had called** me, I **would have helped** you.
@@ -30,43 +30,43 @@ Cosas que NO pasaron en el pasado y sus consecuencias imaginarias.
 
 ## 5. Mixed Conditionals
 
-Combinaciones de diferentes tipos de condicionales para situaciones más complejas.
+Combinations of different conditional types for more complex situations.
 
 ### **Mixed Type 1: Past → Present**
-Si algo hubiera pasado en el pasado, el resultado sería ahora.
+If something had happened in the past, the result would be felt now.
 
-* **Fórmula:** `If + Past Perfect, ... Would + Verbo Base`
-* **Ejemplos:**
+* **Formula:** `If + Past Perfect, ... Would + Base verb`
+* **Examples:**
 1. If I **had studied** harder, I **would be** a doctor now.
 2. If she **hadn't missed** the train, she **would be** here already.
 3. If we **had invested** in Bitcoin, we **would be** rich today.
 
 ### **Mixed Type 2: Present → Past**
-Si algo fuera diferente ahora, algo habría pasado en el pasado.
+If something were different now, something else would have happened in the past.
 
-* **Fórmula:** `If + Past Simple, ... Would have + Verbo Participio`
-* **Ejemplos:**
+* **Formula:** `If + Past Simple, ... Would have + Past participle`
+* **Examples:**
 1. If I **were** better at English, I **would have gotten** that job.
 2. If she **lived** closer, she **would have come** to the party.
 3. If they **had** more money, they **would have bought** that house.
 
 ---
 
-## Resumen de Estructuras para B2
+## B2 Structure Summary
 
-Para que no te líes con tanta fórmula, aquí tienes una tabla comparativa de los condicionales:
+So you don't get lost among all these formulas, here is a comparison table of the conditionals:
 
-| Tipo | Uso | Estructura "If" | Estructura Resultado |
+| Type | Use | "If" Structure | Result Structure |
 | --- | --- | --- | --- |
-| **Zero** | Verdades universales | Present Simple | Present Simple |
-| **1st** | Real / Futuro | Present Simple | Will + infinitivo |
-| **2nd** | Imaginario / Ahora | Past Simple | Would + infinitivo |
-| **3rd** | Pasado / Imposible | Past Perfect | Would have + participio |
-| **Mixed 1** | Pasado → Presente | Past Perfect | Would + infinitivo |
-| **Mixed 2** | Presente → Pasado | Past Simple | Would have + participio |
+| **Zero** | Universal truths | Present Simple | Present Simple |
+| **1st** | Real / Future | Present Simple | Will + base verb |
+| **2nd** | Imaginary / Now | Past Simple | Would + base verb |
+| **3rd** | Past / Impossible | Past Perfect | Would have + past participle |
+| **Mixed 1** | Past → Present | Past Perfect | Would + base verb |
+| **Mixed 2** | Present → Past | Past Simple | Would have + past participle |
 
-### **¿Cómo romper la barrera definitivamente?**
+### **How Do You Break Through the Barrier for Good?**
 
-La clave para el B2 no es solo saber que estas reglas existen, sino **mezclarlas**. Por ejemplo, usar una pasiva dentro de un condicional:
+The key to B2 is not just knowing that these rules exist, but **combining them**. For example, using a passive inside a conditional:
 
-> *"If the code **had been tested** (Pasiva en 3er Condicional), we **wouldn't have had** (Resultado 3er Condicional) so many issues."*
+> *"If the code **had been tested** (passive in a third conditional), we **wouldn't have had** (third conditional result) so many issues."*

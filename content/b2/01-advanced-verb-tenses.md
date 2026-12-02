@@ -1,14 +1,14 @@
-# PARTE I: TIEMPOS VERBALES
+# PART I: VERB TENSES
 
-## 3. Tiempos Perfectos (El "puente" al B2)
+## 3. Perfect Tenses (The "Bridge" to B2)
 
 ### **Past Perfect Simple**
 
-El "pasado del pasado". Para indicar qué ocurrió antes de otra acción pasada.
+The "past of the past". Use it to show that something happened before another past action.
 
-* **Fórmula:** `[Sujeto] + [had] + [Verbo en participio]`
-* **Palabras clave:** already, before, by the time, until, when
-* **Ejemplos:**
+* **Formula:** `[Subject] + [had] + [Past participle]`
+* **Keywords:** already, before, by the time, until, when
+* **Examples:**
 1. When I arrived, the train **had** already **left**.
 2. I realized I **had forgotten** my phone at home.
 3. She **had studied** French before she moved to Paris.
@@ -17,17 +17,17 @@ El "pasado del pasado". Para indicar qué ocurrió antes de otra acción pasada.
 
 ---
 
-## 4. Tiempos Perfect Continuous
+## 4. Perfect Continuous Tenses
 
-Estos tiempos se centran en la **continuidad y la duración** de una acción que causa un resultado.
+These tenses focus on the **continuity and duration** of an action that leads to a result.
 
 ### **Present Perfect Continuous**
 
-Se usa para acciones que empezaron en el pasado y continúan ahora, o que acaban de terminar y tienen un resultado visible.
+Used for actions that started in the past and are still going on now, or that have just finished and have a visible result.
 
-* **Fórmula:** `[Sujeto] + [have/has been] + [Verbo-ing]`
-* **Palabras clave:** for, since, all day/week, lately, recently, how long
-* **Ejemplos:**
+* **Formula:** `[Subject] + [have/has been] + [Verb-ing]`
+* **Keywords:** for, since, all day/week, lately, recently, how long
+* **Examples:**
 1. I **have been coding** for six hours and my eyes are tired.
 2. She **has been learning** English since she was a child.
 3. **Have** you **been waiting** long in the rain?
@@ -36,15 +36,15 @@ Se usa para acciones que empezaron en el pasado y continúan ahora, o que acaban
 
 ### **Past Perfect Continuous**
 
-Se usa para una acción que estuvo ocurriendo hasta que otra acción en el pasado la interrumpió o la terminó.
+Used for an action that had been in progress until another past action interrupted or ended it.
 
-* **Fórmula:** `[Sujeto] + [had been] + [Verbo-ing]`
-* **Palabras clave:** for, since, before, when
-* **Ejemplos:**
+* **Formula:** `[Subject] + [had been] + [Verb-ing]`
+* **Keywords:** for, since, before, when
+* **Examples:**
 1. I **had been working** at that company for years before I got promoted.
 2. We **had been playing** tennis for an hour when it started to rain.
 3. She was exhausted because she **had been running**.
 4. They **hadn't been feeling** well before they went to the doctor.
 5. **Had** you **been studying** long before the exam started?
 
-**Consejo Pro:** En B2, la diferencia entre *"I worked"* y *"I have been working"* es la diferencia entre un programador junior y un senior en su lenguaje. El primero solo dice un hecho, el segundo da contexto de su esfuerzo y tiempo.
+**Pro tip:** At B2, the difference between *"I worked"* and *"I have been working"* is like the difference between how a junior and a senior developer talk. The first simply states a fact; the second adds context about the effort and the time involved.

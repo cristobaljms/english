@@ -1,12 +1,12 @@
-# PARTE VII: PHRASAL VERBS AVANZADOS
+# PART VII: ADVANCED PHRASAL VERBS
 
-## 1. Phrasal Verbs por Categorías
+## 1. Phrasal Verbs by Category
 
-### **Phrasal Verbs de Comunicación**
+### **Communication Phrasal Verbs**
 
-**Bring up** (mencionar), **Come across** (encontrar, dar impresión), **Get across** (comunicar), **Point out** (señalar), **Bring forward** (adelantar), **Put forward** (proponer)
+**Bring up** (mention a topic), **Come across** (find by chance; give an impression), **Get across** (communicate an idea successfully), **Point out** (draw attention to something), **Bring forward** (move to an earlier date or time), **Put forward** (propose or suggest)
 
-**Ejemplos:**
+**Examples:**
 
 1. He **brought up** an interesting point.
 2. She **comes across** as confident.
@@ -14,11 +14,11 @@
 4. He **pointed out** the mistake.
 5. They **put forward** a new proposal.
 
-### **Phrasal Verbs de Relaciones**
+### **Relationship Phrasal Verbs**
 
-**Get along with** (llevarse bien), **Fall out with** (pelearse), **Make up** (reconciliarse), **Look up to** (admirar), **Put up with** (tolerar)
+**Get along with** (have a good relationship with), **Fall out with** (argue and stop being friends), **Make up** (become friends again after an argument), **Look up to** (admire and respect), **Put up with** (tolerate)
 
-**Ejemplos:**
+**Examples:**
 
 1. I **get along with** my colleagues.
 2. They **fell out with** each other.
@@ -26,11 +26,11 @@
 4. I **look up to** my mentor.
 5. I can't **put up with** this noise.
 
-### **Phrasal Verbs de Trabajo y Negocios**
+### **Work and Business Phrasal Verbs**
 
-**Take on** (contratar, asumir), **Carry out** (realizar), **Draw up** (redactar), **Set up** (establecer), **Take over** (tomar control), **Call off** (cancelar)
+**Take on** (hire; accept a responsibility), **Carry out** (perform or conduct), **Draw up** (prepare a written document), **Set up** (establish or create), **Take over** (take control of), **Call off** (cancel)
 
-**Ejemplos:**
+**Examples:**
 
 1. We **took on** three new employees.
 2. They **carried out** the research.
@@ -39,11 +39,11 @@
 5. He **took over** the project.
 6. The meeting was **called off**.
 
-### **Phrasal Verbs de Problemas y Soluciones**
+### **Phrasal Verbs for Problems and Solutions**
 
-**Come up with** (idear), **Figure out** (resolver), **Work out** (resolver, hacer ejercicio), **Sort out** (solucionar), **Deal with** (manejar)
+**Come up with** (think of an idea or plan), **Figure out** (understand or solve), **Work out** (solve; also: exercise), **Sort out** (fix or organize), **Deal with** (handle or manage)
 
-**Ejemplos:**
+**Examples:**
 
 1. We need to **come up with** a solution.
 2. I can't **figure out** this problem.
@@ -57,56 +57,56 @@
 
 ### **Separable Phrasal Verbs**
 
-El objeto puede ir entre el verbo y la partícula, o después.
+The object can go between the verb and the particle, or after the particle.
 
-**Ejemplos:**
+**Examples:**
 
 1. **Turn on** the light / **Turn** the light **on**.
 2. **Put off** the meeting / **Put** the meeting **off**.
 3. **Give up** smoking / **Give** smoking **up**.
 
-**Regla:** Si el objeto es un pronombre, DEBE ir en medio.
-- ✅ **Turn it on** (Correcto)
-- ❌ **Turn on it** (Incorrecto)
+**Rule:** If the object is a pronoun, it MUST go in the middle.
+- ✅ **Turn it on** (Correct)
+- ❌ **Turn on it** (Incorrect)
 
 ### **Inseparable Phrasal Verbs**
 
-El objeto siempre va después de la partícula.
+The object always goes after the particle.
 
-**Ejemplos:**
+**Examples:**
 
-1. **Look after** the children (No: Look the children after)
-2. **Come across** an old friend (No: Come an old friend across)
-3. **Get over** the flu (No: Get the flu over)
+1. **Look after** the children (Not: Look the children after)
+2. **Come across** an old friend (Not: Come an old friend across)
+3. **Get over** the flu (Not: Get the flu over)
 
 ---
 
 ## 3. Three-Part Phrasal Verbs
 
-Phrasal verbs con tres partes (verbo + partícula + partícula).
+Phrasal verbs with three parts (verb + particle + particle).
 
-**Ejemplos:**
+**Examples:**
 
-1. **Look forward to** (esperar con ansias)
+1. **Look forward to** (be excited about something in the future)
    - I'm **looking forward to** seeing you.
 
-2. **Put up with** (tolerar)
+2. **Put up with** (tolerate)
    - I can't **put up with** this noise.
 
-3. **Come up with** (idear)
+3. **Come up with** (think of an idea)
    - We need to **come up with** a solution.
 
-4. **Get away with** (salirse con la suya)
+4. **Get away with** (avoid punishment for something)
    - He **got away with** cheating.
 
-5. **Look down on** (menospreciar)
+5. **Look down on** (think you are better than someone)
    - Don't **look down on** others.
 
-6. **Catch up with** (alcanzar, ponerse al día)
+6. **Catch up with** (reach someone ahead of you; get up to date)
    - I need to **catch up with** my work.
 
-7. **Keep up with** (mantenerse al día)
+7. **Keep up with** (stay up to date; move at the same pace)
    - It's hard to **keep up with** technology.
 
-8. **Run out of** (quedarse sin)
+8. **Run out of** (have none left)
    - We've **run out of** milk.

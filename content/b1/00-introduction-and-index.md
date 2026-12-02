@@ -1,51 +1,51 @@
-# Guía Completa de Inglés: De B1 a B2
+# The Complete English Guide: From B1 to B2
 
-Entiendo perfectamente esa sensación. El nivel B1 es como una "meseta" donde ya te comunicas bien, pero sientes que te falta precisión y fluidez para dar el salto al B2. No te preocupes por los olvidos; la gramática es un músculo que se debilita si no se usa, pero la memoria muscular vuelve rápido.
+I know exactly how that feels. B1 is like a "plateau": you can already communicate well, but you feel you lack the precision and fluency to make the jump to B2. Don't worry about what you've forgotten; grammar is a muscle that weakens when you don't use it, but muscle memory comes back fast.
 
-Para llegar a B2, la clave no es solo conocer la fórmula, sino entender **el matiz** (por qué uso este tiempo y no el otro). Para dar el salto al B2, necesitas dejar de usar frases simples y empezar a conectar ideas. Los tiempos **Perfect Continuous** te permiten explicar el "porqué" de una situación actual basándote en la duración de una actividad, y los **Modales** añaden matices de probabilidad, consejo o arrepentimiento.
+To reach B2, the key isn't just knowing the formula, but understanding **the nuance** (why I use this tense and not the other one). To make the jump to B2, you need to stop using simple sentences and start connecting ideas. The **Perfect Continuous** tenses let you explain the "why" behind a current situation based on how long an activity has lasted, and **Modals** add shades of probability, advice or regret.
 
 ---
 
-## ÍNDICE
+## CONTENTS
 
-**PARTE I: TIEMPOS VERBALES**
-- 1. Tiempos del Presente
-- 2. Tiempos del Pasado
-- 3. Tiempos Perfectos
-- 4. Tiempos Perfect Continuous
-- 5. Tiempos del Futuro
-- 6. Comparaciones Clave entre Tiempos
-- 7. Palabras Clave Temporales
-- 8. Stative Verbs (Verbos de Estado)
+**PART I: VERB TENSES**
+- 1. Present Tenses
+- 2. Past Tenses
+- 3. Perfect Tenses
+- 4. Perfect Continuous Tenses
+- 5. Future Tenses
+- 6. Key Comparisons Between Tenses
+- 7. Time Keywords
+- 8. Stative Verbs (State Verbs)
 
-**PARTE II: MODALES**
-- 1. Modal Verbs Básicos
+**PART II: MODALS**
+- 1. Basic Modal Verbs
 - 2. Modal Perfects
-- 3. Can/Could - Habilidad y Permiso
-- 4. Would - Usos Avanzados
-- 5. Used to / Would - Hábitos Pasados
+- 3. Can/Could - Ability and Permission
+- 4. Would - Advanced Uses
+- 5. Used to / Would - Past Habits
 
-**PARTE III: VOZ PASIVA**
+**PART III: PASSIVE VOICE**
 
-**PARTE IV: CONDICIONALES**
+**PART IV: CONDITIONALS**
 - 1. Zero Conditional
 - 2. First Conditional
 - 3. Second Conditional
 - 4. Third Conditional
 - 5. Mixed Conditionals
 
-**PARTE V: RELATIVE CLAUSES**
+**PART V: RELATIVE CLAUSES**
 
-**PARTE VI: REPORTED SPEECH**
+**PART VI: REPORTED SPEECH**
 
-**PARTE VII: WISH / IF ONLY**
+**PART VII: WISH / IF ONLY**
 
-**PARTE VIII: GERUNDS VS INFINITIVES**
+**PART VIII: GERUNDS VS INFINITIVES**
 
-**PARTE IX: LINKING WORDS / CONNECTORS**
+**PART IX: LINKING WORDS / CONNECTORS**
 
-**PARTE X: TABLAS COMPARATIVAS Y REFERENCIA RÁPIDA**
+**PART X: COMPARISON TABLES AND QUICK REFERENCE**
 
-**PARTE XI: ERRORES COMUNES**
+**PART XI: COMMON MISTAKES**
 
-**PARTE XII: DICCIONARIO**
+**PART XII: DICTIONARY**

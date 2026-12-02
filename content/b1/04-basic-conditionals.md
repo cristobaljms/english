@@ -1,13 +1,13 @@
-# PARTE IV: CONDICIONALES
+# PART IV: CONDITIONALS
 
-Aquí es donde la mayoría de los estudiantes de B1 se quedan trabados. Para B2, el **Second** y **Third Conditional** son obligatorios.
+This is where most B1 students get stuck. For B2, the **Second** and **Third Conditional** are a must.
 
-## 1. Zero Conditional (Verdades Universales)
+## 1. Zero Conditional (Universal Truths)
 
-Situaciones que siempre son ciertas, hechos científicos, verdades generales.
+Situations that are always true: scientific facts and general truths.
 
-* **Fórmula:** `If + Present Simple, ... Present Simple`
-* **Ejemplos:**
+* **Formula:** `If + Present Simple, ... Present Simple`
+* **Examples:**
 1. If you heat water to 100°C, it **boils**.
 2. If I don't sleep well, I **feel** tired.
 3. If you mix red and blue, you **get** purple.
@@ -16,12 +16,12 @@ Situaciones que siempre son ciertas, hechos científicos, verdades generales.
 
 ---
 
-## 2. First Conditional (Realidad/Probabilidad)
+## 2. First Conditional (Reality/Probability)
 
-Situaciones reales o muy probables.
+Real or very likely situations.
 
-* **Fórmula:** `If + Present Simple, ... Will + Verbo Base`
-* **Ejemplos:**
+* **Formula:** `If + Present Simple, ... Will + Base Verb`
+* **Examples:**
 1. If it rains, I will stay at home.
 2. If you study hard, you will pass the B2 exam.
 3. We will be late if we don't hurry.

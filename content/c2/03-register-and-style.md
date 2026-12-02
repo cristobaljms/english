@@ -1,10 +1,10 @@
-# PARTE IX: REGISTRO Y ESTILO
+# PART IX: REGISTER AND STYLE
 
 ## 1. Formal vs Informal
 
 ### **Formal**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Formal:** I would be grateful if you could...
    **Informal:** Can you...?
@@ -21,12 +21,12 @@
 5. **Formal:** Please find attached...
    **Informal:** I've attached...
 
-### **Contracciones**
+### **Contractions**
 
 **Formal:** I am, I will, I have, do not, cannot
 **Informal:** I'm, I'll, I've, don't, can't
 
-### **Vocabulario Formal vs Informal**
+### **Formal vs Informal Vocabulary**
 
 | Formal | Informal |
 | --- | --- |
@@ -43,9 +43,9 @@
 
 ## 2. Academic Writing
 
-### **Estructuras Académicas**
+### **Academic Structures**
 
-**Ejemplos:**
+**Examples:**
 
 1. **It has been argued that** climate change is accelerating.
 2. **Research suggests that** exercise improves mental health.
@@ -53,20 +53,20 @@
 4. **According to** recent findings,...
 5. **It is widely accepted that**...
 
-### **Hedging en Escritura Académica**
+### **Hedging in Academic Writing**
 
-**Ejemplos:**
+**Examples:**
 
 1. **It appears that** the results are inconclusive.
 2. **It seems likely that** further research is needed.
 3. **It could be argued that** the methodology was flawed.
 4. **To some extent**, the theory holds true.
 
-### **Conectores Académicos**
+### **Academic Connectors**
 
 **Furthermore, Moreover, In addition, Nevertheless, Conversely, In contrast, Similarly, Likewise**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Furthermore**, the data supports our hypothesis.
 2. **Nevertheless**, there are limitations to this study.
@@ -77,11 +77,11 @@
 
 ## 3. Business English
 
-### **Expresiones de Negocios**
+### **Business Expressions**
 
-**Bottom line** (resultado final), **Ballpark figure** (cifra aproximada), **Think outside the box** (pensar de forma creativa), **Get down to business** (ir al grano), **Touch base** (ponerse en contacto)
+**Bottom line** (the most important fact; the final result), **Ballpark figure** (a rough estimate), **Think outside the box** (think creatively), **Get down to business** (start the serious work), **Touch base** (briefly get in contact)
 
-**Ejemplos:**
+**Examples:**
 
 1. The **bottom line** is we need more sales.
 2. Can you give me a **ballpark figure**?
@@ -89,9 +89,9 @@
 4. Let's **get down to business**.
 5. Let's **touch base** next week.
 
-### **Email Formal de Negocios**
+### **Formal Business Email**
 
-**Estructura:**
+**Structure:**
 
 - **Subject line:** Clear and specific
 - **Opening:** Dear [Name], / Dear Sir/Madam,

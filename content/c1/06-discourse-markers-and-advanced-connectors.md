@@ -1,12 +1,12 @@
-# PARTE VI: DISCOURSE MARKERS Y CONECTORS AVANZADOS
+# PART VI: DISCOURSE MARKERS AND ADVANCED CONNECTORS
 
 ## 1. Advanced Linking Words
 
-### **Conectores de Contraste Avanzados**
+### **Advanced Contrast Connectors**
 
 **Nevertheless, Nonetheless, Notwithstanding, Albeit, Albeit that**
 
-**Ejemplos:**
+**Examples:**
 
 1. It was difficult. **Nevertheless**, I succeeded.
 2. The weather was bad. **Nonetheless**, we went out.
@@ -14,21 +14,21 @@
 4. It was a good plan, **albeit** expensive.
 5. He accepted, **albeit** reluctantly.
 
-### **Conectores de Causa Avanzados**
+### **Advanced Cause Connectors**
 
 **Inasmuch as, Insofar as, Given that, Seeing that**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Inasmuch as** you're here, let's start.
 2. **Given that** it's late, we should leave.
 3. **Seeing that** you're tired, I'll drive.
 
-### **Conectores de Condición Avanzados**
+### **Advanced Condition Connectors**
 
 **Provided that, Providing that, On condition that, As long as, So long as**
 
-**Ejemplos:**
+**Examples:**
 
 1. I'll help **provided that** you promise to study.
 2. You can come **on condition that** you're quiet.
@@ -38,45 +38,45 @@
 
 ## 2. Discourse Markers
 
-Palabras que organizan el discurso y muestran la actitud del hablante.
+Words that organize what we say and show the speaker's attitude.
 
-### **Markers de Inicio de Tema**
+### **Topic-Opening Markers**
 
 **Well, So, Right, Now, Okay**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Well**, let's get started.
 2. **So**, what do you think?
 3. **Right**, let's move on.
 
-### **Markers de Continuación**
+### **Continuation Markers**
 
 **I mean, You know, Like, Actually, Basically**
 
-**Ejemplos:**
+**Examples:**
 
 1. **I mean**, it's not that difficult.
 2. **You know**, I've been thinking about it.
 3. **Actually**, I disagree.
 4. **Basically**, we need more time.
 
-### **Markers de Conclusión**
+### **Concluding Markers**
 
 **So, Therefore, Thus, Hence, Accordingly**
 
-**Ejemplos:**
+**Examples:**
 
 1. **So**, we decided to leave.
 2. **Therefore**, we must act now.
 3. **Thus**, the problem was solved.
 4. **Hence**, the conclusion is clear.
 
-### **Markers de Reformulación**
+### **Reformulation Markers**
 
 **In other words, That is to say, To put it differently, Namely**
 
-**Ejemplos:**
+**Examples:**
 
 1. **In other words**, we need more funding.
 2. **That is to say**, the project is delayed.
@@ -86,22 +86,22 @@ Palabras que organizan el discurso y muestran la actitud del hablante.
 
 ## 3. Hedging and Boosting
 
-### **Hedging (Suavizar afirmaciones)**
+### **Hedging (Softening Claims)**
 
 **Perhaps, Possibly, Arguably, It could be said that, To some extent**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Perhaps** we should reconsider.
 2. **Arguably**, this is the best solution.
 3. **It could be said that** the system is flawed.
 4. **To some extent**, I agree.
 
-### **Boosting (Reforzar afirmaciones)**
+### **Boosting (Strengthening Claims)**
 
 **Undoubtedly, Clearly, Obviously, It is evident that, Without doubt**
 
-**Ejemplos:**
+**Examples:**
 
 1. **Undoubtedly**, this is important.
 2. **Clearly**, we need to act.

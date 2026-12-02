@@ -24,7 +24,7 @@ export function multipleChoice(
   explanation: string,
   tags: string[],
   referenceId: string,
-  instruction = 'Elige la opción más clara y profesional.',
+  instruction = 'Choose the clearest, most professional option.',
 ): MultipleChoiceExercise {
   const ids = ['option-a', 'option-b', 'option-c', 'option-d'];
   return {
@@ -60,10 +60,10 @@ export function textExercise(
     instruction:
       instruction ??
       (type === 'fill-blank'
-        ? 'Completa la frase.'
+        ? 'Complete the sentence.'
         : type === 'error-correction'
-          ? 'Corrige la frase.'
-          : 'Reescribe la frase con un tono profesional.'),
+          ? 'Correct the sentence.'
+          : 'Rewrite the sentence in a professional tone.'),
     prompt,
     acceptedAnswers,
     explanation,

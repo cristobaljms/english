@@ -1,12 +1,12 @@
-# PARTE IX: LINKING WORDS / CONNECTORS
+# PART IX: LINKING WORDS / CONNECTORS
 
-Los **linking words** (conectores) son esenciales para B2. Te permiten conectar ideas y crear textos fluidos y profesionales.
+**Linking words** (connectors) are essential at B2. They let you connect ideas and write fluent, professional texts.
 
-## Conectores de Adición
+## Addition Connectors
 
 **And, Also, Moreover, Furthermore, In addition, Besides, As well as**
 
-**Ejemplos:**
+**Examples:**
 
 1. I speak English. **Also**, I'm learning French.
 2. The project is complete. **Moreover**, it's under budget.
@@ -14,11 +14,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 4. **In addition** to coding, I enjoy design.
 5. **Besides** working, I study part-time.
 
-## Conectores de Contraste
+## Contrast Connectors
 
 **But, However, Although, Even though, Despite, In spite of, Whereas, While, On the other hand, Nevertheless**
 
-**Ejemplos:**
+**Examples:**
 
 1. I wanted to go, **but** I was too tired.
 2. It was difficult. **However**, I managed to finish it.
@@ -31,11 +31,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 9. **On the other hand**, this solution is cheaper.
 10. It was expensive. **Nevertheless**, it was worth it.
 
-## Conectores de Causa y Efecto
+## Cause and Effect Connectors
 
 **Because, Since, As, Due to, Owing to, As a result, Therefore, So, Consequently, For this reason**
 
-**Ejemplos:**
+**Examples:**
 
 1. I stayed home **because** it was raining.
 2. **Since** you're here, let's start.
@@ -48,11 +48,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 9. He didn't study. **Consequently**, he failed.
 10. **For this reason**, we decided to change our strategy.
 
-## Conectores de Tiempo
+## Time Connectors
 
 **When, While, As, Before, After, Since, Until, As soon as, Once, By the time**
 
-**Ejemplos:**
+**Examples:**
 
 1. **When** I arrived, they were already there.
 2. **While** I was cooking, the phone rang.
@@ -65,11 +65,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 9. **Once** you understand this, it's easy.
 10. **By the time** we arrived, it was too late.
 
-## Conectores de Condición
+## Condition Connectors
 
 **If, Unless, As long as, Provided that, In case, Otherwise**
 
-**Ejemplos:**
+**Examples:**
 
 1. **If** it rains, we'll stay home.
 2. **Unless** you study, you won't pass.
@@ -78,11 +78,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 5. Take an umbrella **in case** it rains.
 6. Study hard; **otherwise**, you'll fail.
 
-## Conectores de Ejemplo y Énfasis
+## Example and Emphasis Connectors
 
 **For example, For instance, Such as, In particular, Especially, Particularly**
 
-**Ejemplos:**
+**Examples:**
 
 1. I like sports, **for example**, football and tennis.
 2. Many languages, **for instance**, Python and JavaScript, are popular.
@@ -91,11 +91,11 @@ Los **linking words** (conectores) son esenciales para B2. Te permiten conectar 
 5. I like all fruits, **especially** apples.
 6. This is important, **particularly** for beginners.
 
-## Conectores de Conclusión
+## Conclusion Connectors
 
 **In conclusion, To sum up, In summary, To conclude, All in all, Overall**
 
-**Ejemplos:**
+**Examples:**
 
 1. **In conclusion**, learning English takes time and practice.
 2. **To sum up**, we need to improve our strategy.

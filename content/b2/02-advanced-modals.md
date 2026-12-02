@@ -1,16 +1,16 @@
-# PARTE II: MODALES
+# PART II: MODALS
 
-## 1. Modal Verbs (Nivel B2)
+## 1. Modal Verbs (B2 Level)
 
-En el nivel B2, los modales se vuelven más específicos. Ya no es solo "can" o "must", sino usarlos para deducción y grados de certeza.
+At B2, modals become more precise. It is no longer just "can" or "must": you use them to make deductions and to express degrees of certainty.
 
-### **Modales de Probabilidad y Deducción**
+### **Modals of Probability and Deduction**
 
-* **Must:** (90% de certeza de que algo es cierto) → *He must be rich.*
-* **Might/May/Could:** (50% o menos de certeza) → *It might rain later.*
-* **Can't:** (Certeza de que algo es imposible) → *That can't be true.*
+* **Must:** (90% sure that something is true) → *He must be rich.*
+* **Might/May/Could:** (50% sure or less) → *It might rain later.*
+* **Can't:** (Sure that something is impossible) → *That can't be true.*
 
-**Ejemplos:**
+**Examples:**
 
 1. You **must be** tired after such a long flight.
 2. She **might join** us later, but she isn't sure yet.
@@ -18,13 +18,13 @@ En el nivel B2, los modales se vuelven más específicos. Ya no es solo "can" o 
 4. It **could be** a mistake in the system.
 5. He **may not have** the password for the database.
 
-### **Modales de Consejo y Obligación**
+### **Modals of Advice and Obligation**
 
-* **Should / Ought to:** Consejo.
-* **Must / Have to:** Obligación (Must es personal, Have to es externa/reglas).
-* **Needn't / Don't have to:** Ausencia de obligación.
+* **Should / Ought to:** Advice.
+* **Must / Have to:** Obligation (must is personal; have to is external, e.g. rules).
+* **Needn't / Don't have to:** No obligation.
 
-**Ejemplos:**
+**Examples:**
 
 1. You **should update** your portfolio regularly.
 2. We **have to submit** the project by Friday.
@@ -34,82 +34,82 @@ En el nivel B2, los modales se vuelven más específicos. Ya no es solo "can" o 
 
 ---
 
-## 2. Modal Perfects (La joya del B2)
+## 2. Modal Perfects (The Crown Jewel of B2)
 
-Para llegar a B2, debes dominar los modales en pasado para hablar de arrepentimientos o deducciones sobre cosas que ya pasaron.
+To reach B2, you need to master past modals so you can talk about regrets and make deductions about things that have already happened.
 
-* **Fórmula:** `[Sujeto] + [Modal] + [have] + [Verbo participio]`
+* **Formula:** `[Subject] + [Modal] + [have] + [Past participle]`
 
-**Ejemplos:**
+**Examples:**
 
-1. I **should have studied** harder for the certification. (Arrepentimiento)
-2. He **must have forgotten** about our meeting. (Deducción lógica del pasado)
-3. You **could have told** me you were coming! (Posibilidad no realizada)
-4. She **can't have stolen** the money; she wasn't even there. (Imposibilidad en pasado)
-5. We **might have lost** the keys at the park. (Incertidumbre en pasado)
+1. I **should have studied** harder for the certification. (Regret)
+2. He **must have forgotten** about our meeting. (Logical deduction about the past)
+3. You **could have told** me you were coming! (Possibility that did not happen)
+4. She **can't have stolen** the money; she wasn't even there. (Past impossibility)
+5. We **might have lost** the keys at the park. (Past uncertainty)
 
-## 4. Would - Usos Avanzados
+## 4. Would - Advanced Uses
 
-### **Usos de Would:**
+### **Uses of Would:**
 
-**1. En Condicionales (Second y Third Conditional)**
+**1. In Conditionals (Second and Third Conditional)**
 - If I had time, I **would** help you.
 
-**2. Hábitos Pasados (Similar a "used to")**
+**2. Past Habits (Similar to "used to")**
 - When I was a child, I **would** play in the park every day.
 
-**3. Cortesía y Peticiones**
+**3. Politeness and Requests**
 - **Would** you mind closing the window?
 - I **would** like a coffee, please.
 
-**4. Preferencias (Would rather / Would prefer)**
+**4. Preferences (Would rather / Would prefer)**
 - I **would rather** stay home than go out.
 - I **would prefer** to work from home.
 
-**5. Ofertas y Invitaciones**
+**5. Offers and Invitations**
 - **Would** you like some tea?
 - I **would** love to join you.
 
-**Ejemplos:**
+**Examples:**
 
-1. **Would** you pass me the salt? (Cortesía)
-2. When I lived in London, I **would** visit museums every weekend. (Hábito pasado)
-3. I **would rather** not discuss this now. (Preferencia)
-4. **Would** you like to come to the party? (Invitación)
-5. If I won the lottery, I **would** travel the world. (Condicional)
+1. **Would** you pass me the salt? (Politeness)
+2. When I lived in London, I **would** visit museums every weekend. (Past habit)
+3. I **would rather** not discuss this now. (Preference)
+4. **Would** you like to come to the party? (Invitation)
+5. If I won the lottery, I **would** travel the world. (Conditional)
 
 ---
 
-## 5. Used to / Would - Hábitos Pasados
+## 5. Used to / Would - Past Habits
 
-Ambos se usan para hablar de hábitos o estados en el pasado que ya no existen.
+Both are used to talk about past habits or states that are no longer true.
 
 ### **Used to**
 
-Se usa para **hábitos y estados** pasados.
+Used for past **habits and states**.
 
-* **Fórmula:** `[Sujeto] + [used to] + [Verbo infinitivo]`
-* **Ejemplos:**
-1. I **used to** smoke, but I quit last year. (Hábito pasado)
-2. She **used to** live in Madrid. (Estado pasado)
-3. We **used to** go to the beach every summer. (Hábito pasado)
-4. They **didn't use to** like vegetables. (Negativo)
-5. **Did** you **use to** play the piano? (Interrogativo)
+* **Formula:** `[Subject] + [used to] + [Base verb]`
+* **Examples:**
+1. I **used to** smoke, but I quit last year. (Past habit)
+2. She **used to** live in Madrid. (Past state)
+3. We **used to** go to the beach every summer. (Past habit)
+4. They **didn't use to** like vegetables. (Negative)
+5. **Did** you **use to** play the piano? (Question)
 
 ### **Would**
 
-Solo se usa para **hábitos repetidos** (NO para estados).
+Only used for **repeated habits** (NOT for states).
 
-* **Fórmula:** `[Sujeto] + [would] + [Verbo infinitivo]`
-* **Ejemplos:**
-1. When I was a student, I **would** study until midnight. (Hábito)
-2. Every morning, he **would** go for a run. (Hábito repetido)
-3. They **would** visit their grandparents every Sunday. (Hábito)
+* **Formula:** `[Subject] + [would] + [Base verb]`
+* **Examples:**
+1. When I was a student, I **would** study until midnight. (Habit)
+2. Every morning, he **would** go for a run. (Repeated habit)
+3. They **would** visit their grandparents every Sunday. (Habit)
 
-**Diferencias clave:**
+**Key differences:**
 
-❌ **Incorrecto:** I would live in London. (Estado - no se usa "would")
-✅ **Correcto:** I **used to** live in London. (Estado)
+❌ **Incorrect:** I would live in London. (State - "would" is not used)
+✅ **Correct:** I **used to** live in London. (State)
 
-✅ **Correcto:** I **used to** play tennis. (Hábito - ambos funcionan)
-✅ **Correcto:** I **would** play tennis every weekend. (Hábito repetido)
+✅ **Correct:** I **used to** play tennis. (Habit - both work)
+✅ **Correct:** I **would** play tennis every weekend. (Repeated habit)
