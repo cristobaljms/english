@@ -1,6 +1,26 @@
-export const ENGLISH_LEVELS = ['B2', 'C1', 'C2'] as const;
+export const ENGLISH_LEVELS = ['B1', 'B2', 'C1', 'C2'] as const;
 
 export type EnglishLevel = (typeof ENGLISH_LEVELS)[number];
+
+type LearningModuleBase = {
+  id: string;
+  slug: string;
+  title: string;
+  description: string;
+  order: number;
+  version: number;
+};
+
+export type CefrLearningModule = LearningModuleBase & {
+  kind: 'cefr';
+  level: EnglishLevel;
+};
+
+export type DomainLearningModule = LearningModuleBase & {
+  kind: 'domain';
+};
+
+export type LearningModule = CefrLearningModule | DomainLearningModule;
 
 export type Topic = {
   id: string;
@@ -12,10 +32,11 @@ export type Topic = {
 
 export type LearningReference = {
   id: string;
-  slug: string;
+  moduleId: string;
+  chapterSlug: string;
+  anchorId?: string;
   title: string;
   summary: string;
-  content: string;
   version: number;
 };
 
@@ -24,6 +45,7 @@ export type PracticeSection = {
   slug: string;
   title: string;
   description: string;
+  moduleId: string;
   level: EnglishLevel;
   topicId: string;
   objectives: string[];
@@ -85,6 +107,7 @@ export type Exercise =
   | RewriteExercise;
 
 export type PracticeContent = {
+  modules: LearningModule[];
   topics: Topic[];
   references: LearningReference[];
   sections: PracticeSection[];

@@ -1,9 +1,24 @@
 import { z } from 'zod';
 
-import type { PracticeContent } from './types';
+import { ENGLISH_LEVELS, type LearningModule, type PracticeContent } from './types';
 
 const idSchema = z.string().min(1).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const versionSchema = z.number().int().positive();
+const levelSchema = z.enum(ENGLISH_LEVELS);
+
+const moduleBaseShape = {
+  id: idSchema,
+  slug: idSchema,
+  title: z.string().min(1),
+  description: z.string().min(1),
+  order: z.number().int().positive(),
+  version: versionSchema,
+};
+
+const moduleSchema = z.discriminatedUnion('kind', [
+  z.object({ ...moduleBaseShape, kind: z.literal('cefr'), level: levelSchema }),
+  z.object({ ...moduleBaseShape, kind: z.literal('domain') }),
+]);
 
 const topicSchema = z.object({
   id: idSchema,
@@ -15,10 +30,11 @@ const topicSchema = z.object({
 
 const referenceSchema = z.object({
   id: idSchema,
-  slug: idSchema,
+  moduleId: idSchema,
+  chapterSlug: idSchema,
+  anchorId: idSchema.optional(),
   title: z.string().min(1),
   summary: z.string().min(1),
-  content: z.string().min(1),
   version: versionSchema,
 });
 
@@ -27,7 +43,8 @@ const sectionSchema = z.object({
   slug: idSchema,
   title: z.string().min(1),
   description: z.string().min(1),
-  level: z.enum(['B2', 'C1', 'C2']),
+  moduleId: idSchema,
+  level: levelSchema,
   topicId: idSchema,
   objectives: z.array(z.string().min(1)).min(1),
   estimatedMinutes: z.number().int().positive(),
@@ -76,6 +93,7 @@ const exerciseSchema = z.discriminatedUnion('type', [
 ]);
 
 const contentSchema = z.object({
+  modules: z.array(moduleSchema).min(1),
   topics: z.array(topicSchema).min(1),
   references: z.array(referenceSchema),
   sections: z.array(sectionSchema).min(1),
@@ -92,6 +110,19 @@ function assertUnique(values: string[], label: string) {
   }
 }
 
+function assertCurriculumModules(modules: LearningModule[]) {
+  for (const level of ENGLISH_LEVELS) {
+    const count = modules.filter((learningModule) => learningModule.kind === 'cefr' && learningModule.level === level).length;
+    if (count !== 1) {
+      throw new Error(`Module level ${level}: expected exactly one CEFR module, found ${count}`);
+    }
+  }
+  const domainCount = modules.filter((learningModule) => learningModule.kind === 'domain').length;
+  if (domainCount !== 1) {
+    throw new Error(`Modules: expected exactly one domain module, found ${domainCount}`);
+  }
+}
+
 export function loadPracticeContent(input: unknown): PracticeContent {
   const result = contentSchema.safeParse(input);
   if (!result.success) {
@@ -100,19 +131,32 @@ export function loadPracticeContent(input: unknown): PracticeContent {
   }
 
   const content = result.data;
+  assertCurriculumModules(content.modules);
+  assertUnique(content.modules.map((learningModule) => learningModule.id), 'Module id');
+  assertUnique(content.modules.map((learningModule) => learningModule.slug), 'Module slug');
+  assertUnique(content.modules.map((learningModule) => String(learningModule.order)), 'Module order');
   assertUnique(content.topics.map((topic) => topic.id), 'Topic id');
   assertUnique(content.topics.map((topic) => topic.slug), 'Topic slug');
   assertUnique(content.references.map((reference) => reference.id), 'Reference id');
-  assertUnique(content.references.map((reference) => reference.slug), 'Reference slug');
   assertUnique(content.sections.map((section) => section.id), 'Section id');
   assertUnique(content.sections.map((section) => section.slug), 'Section slug');
   assertUnique(content.exercises.map((exercise) => exercise.id), 'Exercise id');
 
+  const modulesById = new Map(content.modules.map((learningModule) => [learningModule.id, learningModule]));
   const topicIds = new Set(content.topics.map((topic) => topic.id));
   const referenceIds = new Set(content.references.map((reference) => reference.id));
   const exercisesById = new Map(content.exercises.map((exercise) => [exercise.id, exercise]));
 
   for (const section of content.sections) {
+    const learningModule = modulesById.get(section.moduleId);
+    if (!learningModule) {
+      throw new Error(`Section "${section.id}" references missing module "${section.moduleId}"`);
+    }
+    if (learningModule.kind === 'cefr' && learningModule.level !== section.level) {
+      throw new Error(
+        `Section "${section.id}" declares level ${section.level} but module "${learningModule.id}" is ${learningModule.level}`,
+      );
+    }
     if (!topicIds.has(section.topicId)) {
       throw new Error(`Section "${section.id}" references missing topic "${section.topicId}"`);
     }

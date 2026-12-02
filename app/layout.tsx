@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fluent Engineer | English practice for software professionals",
+  title: "DevLingo | English practice for software professionals",
   description: "Práctica contextual de inglés B2-C1 para profesionales de software",
 };
 

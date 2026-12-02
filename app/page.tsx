@@ -1,5 +1,5 @@
 import { AppHeader } from './components/app-header';
-import { PracticeCatalog } from './components/practice-catalog';
+import { PracticeModuleCards } from './components/practice-module-cards';
 import { practiceContent } from './data/practice-content';
 
 export default function Home() {
@@ -15,11 +15,16 @@ export default function Home() {
             Practica el inglés que usas para construir software.
           </h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[var(--text-secondary)]">
-            Sesiones B2–C1 sobre dailies, code reviews y arquitectura. Sin vidas, rachas ni ruido:
-            responde, entiende el feedback y comprueba tu precisión.
+            Ejercicios de B1 a C2 y de Software Engineering: tiempos verbales, modales, voz pasiva y
+            comunicación técnica. Sin vidas, rachas ni ruido: responde, entiende el feedback y revisa la teoría enlazada.
           </p>
         </section>
-        <PracticeCatalog sections={practiceContent.sections} topics={practiceContent.topics} />
+        <section aria-labelledby="modules-title">
+          <h2 id="modules-title" className="mb-5 text-2xl font-semibold text-[var(--text-primary)]">
+            Elige un módulo
+          </h2>
+          <PracticeModuleCards modules={practiceContent.modules} sections={practiceContent.sections} />
+        </section>
       </main>
     </div>
   );

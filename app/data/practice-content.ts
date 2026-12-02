@@ -1,80 +1,14 @@
-import { DEFAULT_NORMALIZATION } from '@/app/lib/practice/engine';
 import { loadPracticeContent } from '@/app/lib/practice/schemas';
-import type {
-  ErrorCorrectionExercise,
-  Exercise,
-  FillBlankExercise,
-  MultipleChoiceExercise,
-  PracticeSection,
-  RewriteExercise,
-} from '@/app/lib/practice/types';
+import type { Exercise } from '@/app/lib/practice/types';
 
-const POINTS = 100;
+import { assertCurriculumQuality } from '@/app/lib/practice/curriculum-rules';
 
-function exerciseId(sectionId: string, index: number) {
-  return `${sectionId}-${String(index).padStart(2, '0')}`;
-}
-
-function multipleChoice(
-  sectionId: string,
-  index: number,
-  prompt: string,
-  options: [string, string, string, string],
-  correctIndex: number,
-  explanation: string,
-  tags: string[],
-  referenceId: string,
-): MultipleChoiceExercise {
-  const ids = ['option-a', 'option-b', 'option-c', 'option-d'];
-  return {
-    id: exerciseId(sectionId, index),
-    sectionId,
-    type: 'multiple-choice',
-    instruction: 'Elige la opción más clara y profesional.',
-    prompt,
-    options: options.map((text, optionIndex) => ({ id: ids[optionIndex], text })),
-    correctOptionId: ids[correctIndex],
-    explanation,
-    points: POINTS,
-    tags,
-    referenceIds: [referenceId],
-    version: 1,
-  };
-}
-
-function textExercise(
-  type: 'fill-blank' | 'error-correction' | 'rewrite',
-  sectionId: string,
-  index: number,
-  prompt: string,
-  acceptedAnswers: string[],
-  explanation: string,
-  tags: string[],
-  referenceId: string,
-): FillBlankExercise | ErrorCorrectionExercise | RewriteExercise {
-  const base = {
-    id: exerciseId(sectionId, index),
-    sectionId,
-    instruction:
-      type === 'fill-blank'
-        ? 'Completa la frase.'
-        : type === 'error-correction'
-          ? 'Corrige la frase.'
-          : 'Reescribe la frase con un tono profesional.',
-    prompt,
-    acceptedAnswers,
-    explanation,
-    points: POINTS,
-    tags,
-    referenceIds: [referenceId],
-    normalization: DEFAULT_NORMALIZATION,
-    version: 1,
-  };
-
-  if (type === 'fill-blank') return { ...base, type };
-  if (type === 'error-correction') return { ...base, type };
-  return { ...base, type };
-}
+import { b1Exercises, b1References, b1Sections, b1Topics } from './practice-b1';
+import { b2Exercises, b2References, b2Sections, b2Topics } from './practice-b2';
+import { c1Exercises, c1References, c1Sections, c1Topics } from './practice-c1';
+import { c2Exercises, c2References, c2Sections, c2Topics } from './practice-c2';
+import { seExercises, seReferences, seSections, seTopics } from './practice-se';
+import { multipleChoice, section, textExercise } from './practice-builders';
 
 const agileBlockersId = 'agile-blockers-b2';
 const agilePlanningId = 'agile-planning-c1';
@@ -790,33 +724,64 @@ const exercises = [
   ...architectureTradeoffs,
 ];
 
-function section(
-  id: string,
-  title: string,
-  description: string,
-  level: 'B2' | 'C1',
-  topicId: string,
-  objectives: string[],
-  referenceIds: string[],
-  sectionExercises: Exercise[],
-): PracticeSection {
-  return {
-    id,
-    slug: id,
-    title,
-    description,
-    level,
-    topicId,
-    objectives,
-    estimatedMinutes: 12,
-    exerciseIds: sectionExercises.map((exercise) => exercise.id),
-    referenceIds,
-    version: 1,
-  };
-}
-
 export const practiceContent = loadPracticeContent({
+  modules: [
+    {
+      id: 'b1',
+      slug: 'b1',
+      title: 'B1',
+      description: 'Práctica de inglés general de nivel intermedio.',
+      kind: 'cefr',
+      level: 'B1',
+      order: 1,
+      version: 1,
+    },
+    {
+      id: 'b2',
+      slug: 'b2',
+      title: 'B2',
+      description: 'Práctica de gramática y uso del inglés de nivel intermedio alto.',
+      kind: 'cefr',
+      level: 'B2',
+      order: 2,
+      version: 1,
+    },
+    {
+      id: 'c1',
+      slug: 'c1',
+      title: 'C1',
+      description: 'Práctica de inglés avanzado con matices, registro y estructuras complejas.',
+      kind: 'cefr',
+      level: 'C1',
+      order: 3,
+      version: 1,
+    },
+    {
+      id: 'c2',
+      slug: 'c2',
+      title: 'C2',
+      description: 'Práctica de dominio del inglés con precisión y estilo.',
+      kind: 'cefr',
+      level: 'C2',
+      order: 4,
+      version: 1,
+    },
+    {
+      id: 'software-engineering',
+      slug: 'software-engineering',
+      title: 'Software Engineering',
+      description: 'Práctica de inglés profesional para equipos de software, en niveles B1 a C2.',
+      kind: 'domain',
+      order: 5,
+      version: 1,
+    },
+  ],
   topics: [
+    ...b1Topics,
+    ...b2Topics,
+    ...c1Topics,
+    ...c2Topics,
+    ...seTopics,
     {
       id: 'agile-communication',
       slug: 'agile-communication',
@@ -840,66 +805,77 @@ export const practiceContent = loadPracticeContent({
     },
   ],
   references: [
+    ...b1References,
+    ...b2References,
+    ...c1References,
+    ...c2References,
+    ...seReferences,
     {
       id: 'ref-agile-status',
-      slug: 'agile-status-updates',
+      moduleId: 'software-engineering',
+      chapterSlug: 'comunicacion-agile',
+      anchorId: 'frases-para-blockers',
       title: 'Status updates and blockers',
       summary: 'Estructuras para dailies, bloqueos y siguientes pasos.',
-      content:
-        '# Status updates and blockers\n\nUna actualización eficaz responde tres preguntas: qué ocurrió, qué sigue y qué impide avanzar.\n\n## Patrón\n\n`Yesterday, I...` · `Today, I will...` · `I am blocked by...`\n\nEvita culpar a personas. Describe la dependencia y la acción necesaria.',
       version: 1,
     },
     {
       id: 'ref-agile-planning',
-      slug: 'planning-scope-and-risk',
+      moduleId: 'software-engineering',
+      chapterSlug: 'comunicacion-agile',
+      anchorId: '4-sprint-planning-y-refinement',
       title: 'Planning, scope and risk',
       summary: 'Lenguaje para alcance, dependencias, incertidumbre y riesgos.',
-      content:
-        '# Planning, scope and risk\n\nUsa preguntas y modales para explorar opciones: `Could we...?`, `We may need...`, `What should happen if...?`\n\n## Principio\n\nUna observación útil incluye el riesgo y una propuesta para reducirlo.',
       version: 1,
     },
     {
       id: 'ref-code-review',
-      slug: 'constructive-code-review',
+      moduleId: 'software-engineering',
+      chapterSlug: 'comunicacion-agile',
+      anchorId: '3-code-review-feedback',
       title: 'Constructive code review',
       summary: 'Peticiones específicas, accionables y respetuosas.',
-      content:
-        '# Constructive code review\n\nUn buen comentario identifica el punto, explica su impacto y propone el siguiente paso.\n\n## Patrón\n\n`This may fail when... Could you add...?`\n\nDistingue requisitos, sugerencias y observaciones menores.',
       version: 1,
     },
     {
       id: 'ref-review-nuance',
-      slug: 'hedging-in-code-review',
+      moduleId: 'software-engineering',
+      chapterSlug: 'comunicacion-agile',
+      anchorId: 'dar-sugerencias-suaves',
       title: 'Hedging in technical feedback',
       summary: 'Cómo expresar dudas y recomendaciones sin perder precisión.',
-      content:
-        '# Hedging in technical feedback\n\n`May`, `might`, `I wonder if` y `I would consider` calibran el nivel de certeza.\n\nNo debilitan el comentario: muestran qué es un hecho, qué es un riesgo y qué es una preferencia.',
       version: 1,
     },
     {
       id: 'ref-architecture-flows',
-      slug: 'describing-system-flows',
+      moduleId: 'software-engineering',
+      chapterSlug: 'arquitectura-y-flujos-logicos',
+      anchorId: '3-formulas-para-explicar-flujos',
       title: 'Describing system flows',
       summary: 'Secuencia, voz pasiva y vocabulario para explicar sistemas.',
-      content:
-        '# Describing system flows\n\nIdentifica actores y acciones con verbos precisos: `sends`, `validates`, `publishes`, `consumes`, `returns`.\n\n## Secuencia\n\nUsa `first`, `then`, `after`, `if` y `finally` para hacer visible el orden.',
       version: 1,
     },
     {
       id: 'ref-architecture-tradeoffs',
-      slug: 'explaining-architecture-tradeoffs',
+      moduleId: 'software-engineering',
+      chapterSlug: 'arquitectura-y-flujos-logicos',
+      anchorId: 'explicar-trade-offs',
       title: 'Explaining architecture trade-offs',
       summary: 'Contrasta beneficios, costes, riesgos y restricciones.',
-      content:
-        '# Explaining architecture trade-offs\n\nUna decisión técnica depende del contexto. Explica qué optimiza cada opción y qué coste introduce.\n\n## Patrón\n\n`Given our constraints...` · `This favors X over Y.` · `The main drawback is...`',
       version: 1,
     },
   ],
   sections: [
+    ...b1Sections,
+    ...b2Sections,
+    ...c1Sections,
+    ...c2Sections,
+    ...seSections,
     section(
       agileBlockersId,
       'Communicating blockers clearly',
       'Da actualizaciones concretas y explica dependencias sin atribuir culpas.',
+      'software-engineering',
       'B2',
       'agile-communication',
       ['Comunicar estado y siguiente paso', 'Describir bloqueos y dependencias'],
@@ -910,6 +886,7 @@ export const practiceContent = loadPracticeContent({
       agilePlanningId,
       'Planning scope and risk',
       'Negocia alcance, incertidumbre y riesgos durante planning y refinement.',
+      'software-engineering',
       'C1',
       'agile-communication',
       ['Reducir alcance de forma colaborativa', 'Expresar riesgo e incertidumbre'],
@@ -920,6 +897,7 @@ export const practiceContent = loadPracticeContent({
       reviewFeedbackId,
       'Constructive review feedback',
       'Escribe comentarios específicos, accionables y respetuosos.',
+      'software-engineering',
       'B2',
       'code-review',
       ['Pedir cambios con claridad', 'Distinguir sugerencias de requisitos'],
@@ -930,6 +908,7 @@ export const practiceContent = loadPracticeContent({
       reviewNuanceId,
       'Nuance and uncertainty in reviews',
       'Calibra certeza, riesgo y preferencia en discusiones técnicas.',
+      'software-engineering',
       'C1',
       'code-review',
       ['Usar hedging con precisión', 'Cuestionar decisiones sin sonar absoluto'],
@@ -940,6 +919,7 @@ export const practiceContent = loadPracticeContent({
       architectureFlowsId,
       'Explaining system flows',
       'Describe peticiones, datos, eventos y errores en una secuencia clara.',
+      'software-engineering',
       'B2',
       'software-architecture',
       ['Ordenar un flujo técnico', 'Usar verbos de arquitectura precisos'],
@@ -950,6 +930,7 @@ export const practiceContent = loadPracticeContent({
       architectureTradeoffsId,
       'Defending architecture trade-offs',
       'Explica beneficios, costes y condiciones detrás de una decisión.',
+      'software-engineering',
       'C1',
       'software-architecture',
       ['Contrastar alternativas', 'Recomendar según restricciones'],
@@ -957,13 +938,21 @@ export const practiceContent = loadPracticeContent({
       architectureTradeoffs,
     ),
   ],
-  exercises,
+  exercises: [...b1Exercises, ...b2Exercises, ...c1Exercises, ...c2Exercises, ...seExercises, ...exercises],
 });
+
+const legacySectionIds = new Set([
+  agileBlockersId,
+  agilePlanningId,
+  reviewFeedbackId,
+  reviewNuanceId,
+  architectureFlowsId,
+  architectureTradeoffsId,
+]);
+
+assertCurriculumQuality(practiceContent, legacySectionIds);
 
 export function getSectionBySlug(slug: string) {
   return practiceContent.sections.find((section) => section.slug === slug);
 }
 
-export function getReferenceBySlug(slug: string) {
-  return practiceContent.references.find((reference) => reference.slug === slug);
-}

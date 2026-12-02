@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PracticePageProps): Promise<M
   const { slug } = await params;
   const section = getSectionBySlug(slug);
   return section
-    ? { title: `${section.title} | Fluent Engineer`, description: section.description }
+    ? { title: `${section.title} | DevLingo`, description: section.description }
     : {};
 }
 

@@ -1,4 +1,4 @@
-# Fluent Engineer
+# DevLingo
 
 Aplicación Next.js para practicar inglés B2-C1 en situaciones reales de software engineering. Incluye sesiones sin autenticación ni progreso persistente, feedback inmediato, puntuación final y guías de referencia.
 

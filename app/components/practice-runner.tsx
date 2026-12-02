@@ -9,6 +9,7 @@ import {
   evaluateExercise,
   registerAttempt,
 } from '@/app/lib/practice/engine';
+import { referenceHref } from '@/app/lib/guide-links';
 import type {
   Exercise,
   ExerciseEvaluation,
@@ -31,7 +32,7 @@ function ReferenceLinks({ references }: { references: LearningReference[] }) {
       {references.map((reference) => (
         <Link
           key={reference.id}
-          href={`/reference/${reference.slug}`}
+          href={referenceHref(reference)}
           target="_blank"
           rel="noreferrer"
           className="text-sm font-semibold text-[var(--accent)] underline underline-offset-4"

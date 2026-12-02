@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 
+import { getSectionLevels, hasMixedLevels } from '@/app/lib/practice/catalog';
 import type { PracticeSection, Topic } from '@/app/lib/practice/types';
 
 type PracticeCatalogProps = {
@@ -14,6 +15,8 @@ export function PracticeCatalog({ sections, topics }: PracticeCatalogProps) {
   const [level, setLevel] = useState('');
   const [topicId, setTopicId] = useState('');
   const topicsById = useMemo(() => new Map(topics.map((topic) => [topic.id, topic])), [topics]);
+  const levels = useMemo(() => getSectionLevels(sections), [sections]);
+  const showLevelFilter = hasMixedLevels(sections);
   const visibleSections = sections.filter(
     (section) => (!level || section.level === level) && (!topicId || section.topicId === topicId),
   );
@@ -28,7 +31,7 @@ export function PracticeCatalog({ sections, topics }: PracticeCatalogProps) {
       <div className="flex flex-col gap-5 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-[0_20px_60px_rgb(var(--shadow-rgb)/0.08)] sm:rounded-[1.75rem] sm:p-7">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent-text)]">
-            Catálogo
+            Secciones del módulo
           </p>
           <h2 id="catalog-title" className="mt-2 text-2xl font-semibold text-[var(--text-primary)]">
             Elige qué necesitas practicar
@@ -36,19 +39,23 @@ export function PracticeCatalog({ sections, topics }: PracticeCatalogProps) {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2" aria-label="Filtros de secciones">
-          <label className="grid gap-2 text-sm font-medium text-[var(--text-secondary)]">
-            Nivel
-            <select
-              value={level}
-              onChange={(event) => setLevel(event.target.value)}
-              className="rounded-xl border border-[var(--border)] bg-[var(--surface-subtle)] px-3 py-2.5 text-[var(--text-primary)]"
-            >
-              <option value="">Todos los niveles</option>
-              <option value="B2">B2</option>
-              <option value="C1">C1</option>
-              <option value="C2">C2</option>
-            </select>
-          </label>
+          {showLevelFilter ? (
+            <label className="grid gap-2 text-sm font-medium text-[var(--text-secondary)]">
+              Nivel
+              <select
+                value={level}
+                onChange={(event) => setLevel(event.target.value)}
+                className="rounded-xl border border-[var(--border)] bg-[var(--surface-subtle)] px-3 py-2.5 text-[var(--text-primary)]"
+              >
+                <option value="">Todos los niveles</option>
+                {levels.map((option) => (
+                  <option key={option} value={option}>
+                    {option}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ) : null}
           <label className="grid gap-2 text-sm font-medium text-[var(--text-secondary)]">
             Tópico
             <select
